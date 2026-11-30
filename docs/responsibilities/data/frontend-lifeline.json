@@ -1,0 +1,251 @@
+{
+  "id": "frontend-lifeline",
+  "title": "前端研发岗位生命线",
+  "notice": "按入职、定岗、交接、熟悉、考核、转正、月度/年度考核、离职八个阶段，查阅前端研发岗位的执行事项和相关文档。",
+  "stages": [
+    {
+      "id": "onboarding",
+      "title": "入职",
+      "actions": [
+        "确认直属负责人、项目联系人以及产品、后端、测试等协作人员。",
+        "按项目需要准备开发工具，申请代码仓库、项目文档、任务表及 Apifox 等工作权限。",
+        "阅读前端标准、研发流程和考核指标，记录不清楚的要求并向负责人确认。"
+      ],
+      "documents": [
+        {
+          "title": "前端开发标准",
+          "url": "/frontend/standards/",
+          "purpose": "了解规范范围、强制 / 推荐 / 参考等级和规约编号。"
+        },
+        {
+          "title": "需求流程",
+          "url": "/workflow/",
+          "purpose": "了解需求从评审、开发、测试到发布的整体路径。"
+        },
+        {
+          "title": "前端绩效考核",
+          "url": "/performance/performance-frontend",
+          "purpose": "提前了解交付质量、进度时效、流程合规和协作评价要求。"
+        }
+      ]
+    },
+    {
+      "id": "assignment",
+      "title": "定岗",
+      "actions": [
+        "与负责人确认负责的项目和模块、主要技术栈、交付范围及协作人员。",
+        "明确前端承担页面与交互实现、接口联调、自测文档、缺陷修复和版本交付等工作。",
+        "区分需求、优化与 BUG 三类任务，确认各类任务的接收、评审及闭环方式。",
+        "明确发布分工：非生产环境由研发操作；生产环境由项目负责人确认安排、研发交付、研发运维部署。"
+      ],
+      "documents": [
+        {
+          "title": "需求流程",
+          "url": "/workflow/",
+          "purpose": "明确需求任务中的前端参与环节和交付要求。"
+        },
+        {
+          "title": "优化流程",
+          "url": "/workflow/optimization",
+          "purpose": "了解优化事项的评审、开发、测试与发布要求。"
+        },
+        {
+          "title": "BUG 处理流程",
+          "url": "/workflow/bug",
+          "purpose": "了解问题登记、定责、修复、验证及闭环要求。"
+        }
+      ]
+    },
+    {
+      "id": "handover",
+      "title": "交接",
+      "actions": [
+        "与移交人员核对代码仓库、开发分支、环境说明、启动构建方式及所需访问权限。",
+        "接收需求与原型、功能清单、接口资料、已有技术方案和自测文档，并确认资料维护位置。",
+        "核对当前发布版本、Version.md、发布记录、在办任务、遗留缺陷及已知风险。",
+        "逐项记录资料缺失和待解决问题，明确补充人员、接收人员及后续处理安排。"
+      ],
+      "documents": [
+        {
+          "title": "Vue 3 项目结构标准",
+          "url": "/frontend/other/project-structure",
+          "purpose": "核对源码组织、接口封装及组件位置。",
+          "reading": "project"
+        },
+        {
+          "title": "接口文档标准",
+          "url": "/backend/other/api-standard",
+          "purpose": "检查 Apifox 接口资料、参数、响应和权限说明是否齐全。"
+        },
+        {
+          "title": "技术方案标准",
+          "url": "/frontend/other/technical-design",
+          "purpose": "了解已有方案应说明的业务逻辑、输入输出和异常处理。"
+        },
+        {
+          "title": "自测标准",
+          "url": "/frontend/other/self-test",
+          "purpose": "查阅自测模板，核对已有自测资料。"
+        },
+        {
+          "title": "版本号管理规范",
+          "url": "/changelog/",
+          "purpose": "确认版本基线、任务类型及测试版本与正式版本的关系。"
+        }
+      ]
+    },
+    {
+      "id": "familiarization",
+      "title": "熟悉",
+      "actions": [
+        "完成本地启动与构建，跑通主要菜单、核心业务流程及常用角色的操作路径。",
+        "按可独立验收的功能梳理清单，区分简单、中等和复杂功能，使用项目对接周期估算安排熟悉计划。",
+        "结合实际代码理解路由、接口封装、公共组件、状态管理、权限和异常处理。",
+        "阅读 HTML、CSS、JavaScript 通用规范，并按项目技术栈阅读 Vue 3 或微信小程序规范。",
+        "记录业务规则、代码实现和接口资料中的疑问，与相关人员确认后更新项目资料。"
+      ],
+      "documents": [
+        {
+          "title": "项目对接周期估算",
+          "url": "/performance/quantitativeFormula",
+          "purpose": "按项目背景了解周期与功能复杂度估算所需工作日，作为计划参考。"
+        },
+        {
+          "title": "Vue 3 项目结构标准",
+          "url": "/frontend/other/project-structure",
+          "purpose": "理解接口、组件、路由、状态管理及业务页面的组织方式。",
+          "reading": "project"
+        },
+        {
+          "title": "HTML 开发规范",
+          "url": "/frontend/standards/html",
+          "purpose": "掌握页面结构、标签语义与属性编写要求。"
+        },
+        {
+          "title": "CSS 开发规范",
+          "url": "/frontend/standards/css",
+          "purpose": "掌握样式命名、布局及样式组织要求。"
+        },
+        {
+          "title": "JavaScript 开发规范",
+          "url": "/frontend/standards/javascript",
+          "purpose": "掌握命名、函数、异步处理及通用编码要求。"
+        },
+        {
+          "title": "Vue 3 开发规范",
+          "url": "/frontend/standards/vue3",
+          "purpose": "掌握组件命名、Props、组合式逻辑、样式及组件通信要求。",
+          "reading": "project"
+        },
+        {
+          "title": "微信小程序开发规范",
+          "url": "/frontend/standards/weixin",
+          "purpose": "掌握小程序页面、组件、生命周期、请求及发布要求。",
+          "reading": "project"
+        }
+      ]
+    },
+    {
+      "id": "assessment",
+      "title": "考核",
+      "actions": [
+        "建议由负责人指定实际任务，明确需求范围、验收条件和计划完成时间。",
+        "按照相应流程参与评审，编写技术方案，完成编码与联调，并输出与实际实现一致的自测文档。",
+        "对照原型和功能清单检查页面、交互与业务结果，修复测试缺陷并保留复测结论。",
+        "按任务类型和发布批次核对版本，完成交付、验证及问题闭环，保留任务和过程记录。",
+        "参考现有前端绩效指标汇总质量、时效、流程及协作表现，记录能力差距和改进事项。"
+      ],
+      "documents": [
+        {
+          "title": "前端绩效考核",
+          "url": "/performance/performance-frontend",
+          "purpose": "参考现有考核维度、数据来源和计分口径整理任务证据。"
+        },
+        {
+          "title": "技术方案标准",
+          "url": "/frontend/other/technical-design",
+          "purpose": "编写功能说明、输入条件、处理规则、输出结果和异常处理。"
+        },
+        {
+          "title": "自测标准",
+          "url": "/frontend/other/self-test",
+          "purpose": "使用对应自测模板，记录实际执行结果。"
+        },
+        {
+          "title": "测试缺陷等级量化标准",
+          "url": "/performance/test-defect",
+          "purpose": "统一页面交互偏差及功能缺陷的严重程度判断。"
+        },
+        {
+          "title": "版本号管理规范",
+          "url": "/changelog/",
+          "purpose": "按发布批次及任务类型核对测试版本与正式版本。"
+        }
+      ]
+    },
+    {
+      "id": "confirmation",
+      "title": "转正",
+      "actions": [
+        "整理入职以来承担的任务、交付结果、技术方案、自测文档、缺陷处理及协作反馈。",
+        "对照阶段能力评估记录说明已达成事项、未解决问题和后续改进计划。",
+        "按公司确认的制度提交转正材料，记录正式评估及审批结果。",
+        "确认转正后的项目责任、持续改进目标和月度考核资料维护方式。"
+      ],
+      "documents": [
+        {
+          "title": "前端绩效考核",
+          "url": "/performance/performance-frontend",
+          "purpose": "按质量、进度、流程及协作维度整理工作表现，具体转正条件另行确认。"
+        },
+        {
+          "title": "问题清单类型合并",
+          "url": "/performance/question-list",
+          "purpose": "按现有分类说明阶段问题及整改情况。"
+        }
+      ]
+    },
+    {
+      "id": "periodic-review",
+      "title": "月度/年度考核",
+      "actions": [
+        "日常维护任务进度、工作过程、问题根本原因、自测文档和版本发布记录。",
+        "月度：按前端绩效考核要求收集任务、缺陷、代码扫描和过程文档，完成结果核对与互评。",
+        "月度：复盘质量、时效、流程和协作表现，跟踪上期改进并明确下期行动。",
+        "年度：汇总月度结果、主要交付和改进情况，形成年度回顾与下一年度目标；年度计分及审批方式待确认。"
+      ],
+      "documents": [
+        {
+          "title": "前端绩效考核",
+          "url": "/performance/performance-frontend",
+          "purpose": "查阅四类考核维度、指标权重、计分规则和数据来源。"
+        },
+        {
+          "title": "测试缺陷等级量化标准",
+          "url": "/performance/test-defect",
+          "purpose": "核对 S0—S3 功能缺陷及页面交互问题的判定口径。"
+        },
+        {
+          "title": "问题清单类型合并",
+          "url": "/performance/question-list",
+          "purpose": "核对 Q1—Q9 问题分类；同根本原因问题的合并统计遵循前端绩效原文。"
+        },
+        {
+          "title": "版本号管理规范",
+          "url": "/changelog/",
+          "purpose": "核对任务类型、发布批次及版本记录。"
+        }
+      ]
+    },
+    {
+      "id": "offboarding",
+      "title": "离职",
+      "actions": [
+        "与负责人确认移交范围、接收人员和交接安排，逐项说明负责项目及模块的当前状态。",
+        "移交代码、分支、环境使用说明、接口资料、技术方案、自测文档和实际发布版本记录。",
+        "逐项说明未完成任务、遗留缺陷、已知风险及后续发布安排，明确接收人与处理计划。",
+        "由接收人员验证项目运行及资料可用性；按公司确认的制度办理账号权限处理和离职手续。"
+      ]
+    }
+  ]
+}
