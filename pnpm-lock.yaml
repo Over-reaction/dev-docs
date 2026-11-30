@@ -8,6 +8,9 @@ importers:
 
   .:
     devDependencies:
+      '@lucide/vue':
+        specifier: ^1.84.0
+        version: 1.84.0(vue@3.5.45)
       '@mdit/plugin-stylize':
         specifier: ^1.0.3
         version: 1.0.3
@@ -63,6 +66,11 @@ packages:
 
   '@jridgewell/sourcemap-codec@1.6.0':
     resolution: {integrity: sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==}
+
+  '@lucide/vue@1.84.0':
+    resolution: {integrity: sha512-vZ3zqp8djXeuphloLxcFuQ2ehHdorPBIHXUy6H70Z62zxUoufQOqqo+pFyQRgMiZSvVtr5oCUeF45WynvBJfbw==}
+    peerDependencies:
+      vue: '>=3.0.1'
 
   '@mdit/plugin-stylize@1.0.3':
     resolution: {integrity: sha512-7sNiokh+lw3/tCZgJi80X7dS1iMd2oJIKQ4tkk1ge56UQIqdljCDPA+JwVT4qfmb8GlPtYMsvuiS1TGKDLu36g==}
@@ -765,6 +773,10 @@ snapshots:
   '@iconify/types@2.0.0': {}
 
   '@jridgewell/sourcemap-codec@1.6.0': {}
+
+  '@lucide/vue@1.84.0(vue@3.5.45)':
+    dependencies:
+      vue: 3.5.45
 
   '@mdit/plugin-stylize@1.0.3':
     dependencies:
