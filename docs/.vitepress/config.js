@@ -40,12 +40,24 @@ const backendOtherStandards = [
     link: "/backend/other/project-structure",
     collapsed: true,
     items: [
-      { text: "单体项目结构标准", link: "/backend/other/monolith-project-structure" },
-      { text: "微服务项目结构标准", link: "/backend/other/microservice-project-structure" },
-      { text: "客户端项目结构标准", link: "/backend/other/client-project-structure" },
+      {
+        text: "单体项目结构标准",
+        link: "/backend/other/monolith-project-structure",
+      },
+      {
+        text: "微服务项目结构标准",
+        link: "/backend/other/microservice-project-structure",
+      },
+      {
+        text: "客户端项目结构标准",
+        link: "/backend/other/client-project-structure",
+      },
     ],
   },
-  { text: "服务器运维指标标准", link: "/backend/other/server-operations-standard" },
+  {
+    text: "服务器运维指标标准",
+    link: "/backend/other/server-operations-standard",
+  },
 ];
 
 // 顶部「绩效考核」入口默认打开新人入职页。
@@ -71,7 +83,7 @@ const performanceSidebar = [
 ];
 
 // 顶部「岗位职责」入口默认打开研发运维岗职责页。
-const devopsResponsibilitiesPath = "/responsibilities/devops";
+const devopsResponsibilitiesPath = "/responsibilities/lfeline-backend";
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
@@ -142,8 +154,16 @@ export default defineConfig({
           text: "岗位职责",
           items: [
             {
+              text: "后端研发岗位生命线",
+              link: "/responsibilities/lfeline-backend",
+            },
+            {
+              text: "前端研发岗位生命线",
+              link: "/responsibilities/lfeline-frontend",
+            },
+            {
               text: "研发运维岗",
-              link: devopsResponsibilitiesPath,
+              link: "/responsibilities/devops",
               collapsed: false,
               items: [
                 {
