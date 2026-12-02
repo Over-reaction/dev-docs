@@ -65,8 +65,23 @@
 - `FE-VUE3-M-COMPONENT_NAME-001` 表示前端 Vue 3 标准组件命名主题的第 1 条规约，级别为强制。
 - `BE-JAVA-M-NAME-001` 表示后端 Java 标准命名主题的第 1 条规约，级别为强制。
 
-## 4. 维护说明
+## 4. 接入AI代码审查
 
-- 本标准由前端研发团队统一维护。
-- 规范调整应经过团队讨论或技术评审后实施。
-- 每次正式发布规范变更时，应同步更新版本号及修订记录。
+项目需要创建 `develop`、`gray` 和 `prod` 分支。代码推送到上述任一分支时，将触发 AI 代码审查。
+
+目前，`develop` 和 `gray` 分支的审查结果用于开发人员自查和排查问题；`prod` 分支的审查结果计入绩效考核的[“交付质量”维度](/performance/performance-frontend)。
+
+需在项目根目录创建 `.gitlab-ci.yml` 文件，并写入以下配置：
+
+```yaml
+variables:
+  ENABLE_BACKEND_DEPLOY: "true"
+  NODE_VERSION: "20.20.2"
+  NVM_AUTO_INSTALL: "true"
+
+include:
+  - project: "ci_cd_yqh_server/inner/code_quality/yiqianhe_code_quality_cicd"
+    ref: stable
+    file:
+      - "templates/code-quality/frontend-code-quality.yml"
+```
