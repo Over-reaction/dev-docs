@@ -71,6 +71,7 @@ const performanceSidebar = [
       { text: "项目对接周期估算", link: newcomerFormulaPath },
       { text: "后端绩效考核", link: "/performance/performance-backend" },
       { text: "前端绩效考核", link: "/performance/performance-frontend" },
+      { text: "研发运维绩效考核", link: "/performance/performance-devops" },
     ],
   },
   {

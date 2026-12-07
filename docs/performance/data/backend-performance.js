@@ -110,7 +110,7 @@ export const backendPerformanceGroups = [
       {
         code: "C1",
         name: "技术方案评审质量",
-        weight: 5,
+        weight: 6,
         definition:
           '考核技术方案是否按照<a href="/backend/other/technical-design.html">《技术方案标准》</a>编写。',
         source: "《技术方案驳回记录》",
@@ -121,7 +121,7 @@ export const backendPerformanceGroups = [
       {
         code: "C2",
         name: "技术文档完整性",
-        weight: 6,
+        weight: 8,
         definition:
           "考核研发任务所要求的技术过程文档是否完整输出并归档，包括《技术方案文档》、《接口文档》。",
         source: "《接口文档》",
@@ -130,19 +130,9 @@ export const backendPerformanceGroups = [
         bonus: "/（流程强制要求无加分项）",
       },
       {
-        code: "C3",
-        name: "版本发布规范性",
-        weight: 5,
-        definition:
-          '考核研发版本交付及发布记录是否完整。记录必须包含<a href="/changelog">版本号</a>、代码分支、变更内容、数据库脚本、配置变更及发布说明。',
-        source: "《发布版本记录表》",
-        scoring: "每次发布缺少规定的版本记录，扣10分。",
-        bonus: "/（流程强制要求无加分项）",
-      },
-      {
         code: "C4",
         name: "文档抽查合格率",
-        weight: 4,
+        weight: 6,
         definition:
           "考核《技术方案文档》、《接口文档》等过程文档的实际内容是否符合企业文档模板及规范。重点检查内容完整性、准确性、格式规范性及与实际实现的一致性。",
         source: "《每日异常问题详情》",
