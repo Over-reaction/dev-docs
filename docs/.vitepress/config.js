@@ -86,7 +86,13 @@ const performanceSidebar = [
 // 顶部「岗位职责」入口默认打开研发运维岗职责页。
 const devopsResponsibilitiesPath = "/responsibilities/lfeline-backend";
 
-// 顶部「文档输出」入口与侧边栏一级菜单共用组件文档总览页。
+// 顶部「文档输出」入口默认打开文档输出总览页。
+const outputsPath = "/outputs/";
+
+// 技术规划侧边栏的流程图入口。
+const technicalPlanningPath = "/outputs/technicalPlanning/flowchart";
+
+// 组件文档侧边栏分组保留总览页入口。
 const componentOutputsPath = "/outputs/component/";
 
 // https://vitepress.dev/reference/site-config
@@ -125,7 +131,7 @@ export default defineConfig({
       {
         text: "文档输出",
         activeMatch: "^/outputs/",
-        link: componentOutputsPath,
+        link: outputsPath,
       },
       {
         text: "岗位职责",
@@ -161,6 +167,17 @@ export default defineConfig({
         { text: "专项标准", items: backendOtherStandards },
       ],
       "/outputs/": [
+        {
+          text: "技术规划",
+          link: "/outputs/technicalPlanning/",
+          collapsed: false,
+          items: [
+            {
+              text: "技术路线规划流程",
+              link: technicalPlanningPath,
+            },
+          ],
+        },
         {
           text: "复用与组件沉淀",
           link: componentOutputsPath,
