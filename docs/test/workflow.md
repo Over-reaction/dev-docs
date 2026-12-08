@@ -1,16 +1,18 @@
 ---
 layout: page
-title: 流程图图片预览
+title: 流程图预览
 search: false
 ---
 
 <script setup>
-import { withBase } from "vitepress";
-import ImageViewer from "../.vitepress/components/ImageViewer.vue";
+import ExcalidrawViewer from "../.vitepress/components/ExcalidrawViewer.vue";
+import sceneSource from "/workflow/flow.excalidraw?raw";
+
+const scene = JSON.parse(sceneSource);
 </script>
 
 <main class="workflow-test">
-  <ImageViewer :src="withBase('/flow.png')" alt="任务填写流程图" />
+  <ExcalidrawViewer :scene="scene" />
 </main>
 
 <style scoped>

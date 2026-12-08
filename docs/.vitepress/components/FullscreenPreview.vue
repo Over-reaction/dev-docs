@@ -6,9 +6,9 @@
   </div>
 
   <dialog ref="dialog" class="fullscreen-preview" :aria-label="title" @close="handleClose">
-    <header class="fullscreen-preview__header">
+    <header v-if="!hideHeader" class="fullscreen-preview__header">
       <strong>{{ title }}</strong>
-      <button class="fullscreen-preview-button" type="button" autofocus @click="dialog.close()">
+      <button class="fullscreen-preview-button" type="button" autofocus @click="closePreview">
         退出全屏
       </button>
     </header>
@@ -20,7 +20,7 @@
   </dialog>
 
   <Teleport :to="`#${contentId}`" :disabled="!isOpen" defer>
-    <slot :is-open="isOpen" :open-preview="openPreview" />
+    <slot :is-open="isOpen" :open-preview="openPreview" :close-preview="closePreview" />
   </Teleport>
 </template>
 
@@ -30,8 +30,10 @@ import { nextTick, ref, useId } from "vue";
 defineProps({
   title: { type: String, default: "全屏预览" },
   inlineControls: { type: Boolean, default: false },
+  hideHeader: { type: Boolean, default: false },
 });
 
+const emit = defineEmits(["update:open"]);
 const dialog = ref(null);
 const isOpen = ref(false);
 const contentId = useId();
@@ -41,10 +43,16 @@ function openPreview(event) {
   opener = event.currentTarget;
   dialog.value.showModal();
   isOpen.value = true;
+  emit("update:open", true);
+}
+
+function closePreview() {
+  dialog.value.close();
 }
 
 async function handleClose() {
   isOpen.value = false;
+  emit("update:open", false);
   await nextTick();
   opener?.focus();
 }

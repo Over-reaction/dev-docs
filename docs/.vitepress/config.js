@@ -86,6 +86,9 @@ const performanceSidebar = [
 // 顶部「岗位职责」入口默认打开研发运维岗职责页。
 const devopsResponsibilitiesPath = "/responsibilities/lfeline-backend";
 
+// 顶部「文档输出」入口与侧边栏一级菜单共用组件文档总览页。
+const componentOutputsPath = "/outputs/component/";
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   // 站点的默认语言、标题和描述。
@@ -120,6 +123,11 @@ export default defineConfig({
         link: frontendStandardsPath,
       },
       {
+        text: "文档输出",
+        activeMatch: "^/outputs/",
+        link: componentOutputsPath,
+      },
+      {
         text: "岗位职责",
         activeMatch: "^/responsibilities/",
         link: devopsResponsibilitiesPath,
@@ -151,6 +159,47 @@ export default defineConfig({
           items: backendStandards,
         },
         { text: "专项标准", items: backendOtherStandards },
+      ],
+      "/outputs/": [
+        {
+          text: "复用与组件沉淀",
+          link: componentOutputsPath,
+          collapsed: false,
+          items: [
+            {
+              text: "组件识别与沉淀流程",
+              collapsed: false,
+              items: [
+                {
+                  text: "流程图",
+                  link: "/outputs/component/identification/flowchart",
+                },
+                {
+                  text: "组件说明文档模板",
+                  link: "/outputs/component/identification/template",
+                },
+                {
+                  text: "可复用性判定标准",
+                  link: "/outputs/component/identification/standard",
+                },
+              ],
+            },
+            {
+              text: "组件入库与复用管理流程",
+              collapsed: false,
+              items: [
+                {
+                  text: "流程图",
+                  link: "/outputs/component/repository/flowchart",
+                },
+                {
+                  text: "组件入库申请模板",
+                  link: "/outputs/component/repository/entryTemplate",
+                },
+              ],
+            },
+          ],
+        },
       ],
       "/responsibilities/": [
         {

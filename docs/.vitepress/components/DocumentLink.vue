@@ -1,12 +1,6 @@
 <template>
-  <component
-    :is="href ? 'a' : 'span'"
-    class="document-link"
-    :class="{ 'document-link--clickable': href }"
-    :href="resolvedHref"
-    @pointerenter="handlePointerEnter"
-    @focus="playAnimation"
-  >
+  <component :is="href ? 'a' : 'span'" class="document-link" :class="{ 'document-link--clickable': href }"
+    :href="resolvedHref" @pointerenter="handlePointerEnter" @focus="playAnimation">
     <span ref="icon" class="document-link__icon" aria-hidden="true">
       <component :is="documentIcon" :size="20" :stroke-width="1.75" />
     </span>
