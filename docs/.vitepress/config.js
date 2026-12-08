@@ -141,6 +141,8 @@ export default defineConfig({
           items: frontendStandards,
         },
         { text: "专项标准", items: frontendOtherStandards },
+        // 暂时隐藏工时评估入口，保留页面。
+        // { text: "工时评估", link: "/frontend/effort-estimation" },
       ],
       "/backend/": [
         {
