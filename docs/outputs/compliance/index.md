@@ -12,20 +12,45 @@
 
 ## 快速导航
 
-| 文档 | 什么时候用 |
-| --- | --- |
-| [安全开发规范](/outputs/compliance/secure-development) | 设计、开发、评审或变更依赖时，核对本次需要落实的安全要求 |
-| [漏洞检测与整改流程](/outputs/compliance/vulnerability-remediation) | 检测或收到反馈后，登记、修复并复测安全问题 |
-| [账号与权限管理规范](/outputs/compliance/access-management) | 开通、变更、回收或审查系统访问权限 |
-| [数据安全管理规范](/outputs/compliance/data-security) | 变更数据使用方式，或核对脱敏、加密及数据共享要求 |
-| [等保测评与整改流程](/outputs/compliance/rectification) | 按项目正式要求自查、整改、留证及提交复核 |
-| [信创适配验证流程](/outputs/compliance/adaptation) | 在指定软硬件组合验证部署、业务和数据 |
+### 安全开发管理流程
 
-日常检查和记录随对应页面提供，已有记录可以补充所需字段。公司统一的检测安排、整改时限、权限审查周期和数据分级口径见[待确认事项](/outputs/confirmations)。
+- [安全开发管理流程图](/outputs/compliance/secure-development/flowchart)
+- [安全编码规范](/outputs/compliance/secure-development/coding-standard)
+- [安全编码检查表](/outputs/compliance/secure-development/coding-checklist)
 
-## 等保与信创配套资料
+### 代码安全检测与漏洞整改流程
 
-| 文档 | 主要内容 |
-| --- | --- |
-| [整改与适配判定标准](/outputs/compliance/acceptance-standard) | 整改处理顺序、闭环条件和适配通过依据 |
-| [等保整改与信创适配表](/outputs/compliance/templates) | 整改方案、测评项自查及环境适配验证记录 |
+- [代码安全检测与漏洞整改流程图](/outputs/compliance/vulnerability-remediation/flowchart)
+- [安全漏洞整改记录表](/outputs/compliance/vulnerability-remediation/remediation-template)
+- [漏洞风险等级与整改时限标准](/outputs/compliance/vulnerability-remediation/risk-standard)
+- [第三方依赖安全管理规范](/outputs/compliance/vulnerability-remediation/dependency-standard)
+
+### 系统账号与权限管理流程
+
+- [系统账号权限管理流程图](/outputs/compliance/access-management/flowchart)
+- [系统账号权限申请单](/outputs/compliance/access-management/request-template)
+- [账号、角色与权限管理规范](/outputs/compliance/access-management/access-standard)
+- [系统权限定期审查表](/outputs/compliance/access-management/review-checklist)
+
+### 数据安全管理流程
+
+- [数据安全管理流程图](/outputs/compliance/data-security/flowchart)
+- [数据分类分级管理规范](/outputs/compliance/data-security/classification-standard)
+- [敏感数据脱敏与加密规范](/outputs/compliance/data-security/protection-standard)
+- [数据安全检查表](/outputs/compliance/data-security/security-checklist)
+
+### 等保测评与整改流程
+
+- [等保测评与整改流程图](/outputs/compliance/rectification/flowchart)
+- [等保整改方案模板](/outputs/compliance/rectification/plan-template)
+- [等保测评项自查表](/outputs/compliance/rectification/assessment-checklist)
+- [整改优先级与闭环判定标准](/outputs/compliance/rectification/closure-standard)
+
+### 信创适配验证流程
+
+- [信创适配验证流程图](/outputs/compliance/adaptation/flowchart)
+- [信创软硬件适配验证清单](/outputs/compliance/adaptation/validation-checklist)
+- [适配通过判定标准](/outputs/compliance/adaptation/acceptance-standard)
+- [信创适配测试报告](/outputs/compliance/adaptation/test-report-template)
+
+已有记录可以补充对应表单字段。公司统一的检测安排、整改时限、权限审查周期和数据分级口径见[待确认事项](/outputs/confirmations) C23～C25，等保与信创的项目要求见 C07～C08。

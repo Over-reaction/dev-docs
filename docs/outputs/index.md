@@ -26,7 +26,6 @@
 | [技术资产与知识管理](/outputs/technicalAssets/) | 技术资产沉淀与复用、技术文档管理流程、配套标准和模板 |
 | [信息安全与技术合规](/outputs/compliance/)       | 安全开发、漏洞整改、账号权限、数据安全、等保与信创 |
 | [团队建设与技术创新](/outputs/teamAndInnovation/) | 技术人员分级评定、研发绩效管理与新技术预研引入 |
-| [能力建设与新技术](/outputs/capability/)          | 技术能力评定、预研与技术引入           |
 
 ## 编制与核对
 

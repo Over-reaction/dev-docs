@@ -6,10 +6,10 @@
     {
       "id": "n0",
       "type": "rectangle",
-      "x": 40,
+      "x": 20,
       "y": 20,
-      "width": 360,
-      "height": 74,
+      "width": 252,
+      "height": 54,
       "angle": 0,
       "strokeColor": "#8499b7",
       "backgroundColor": "#eef3fa",
@@ -40,10 +40,10 @@
     {
       "id": "n0-text",
       "type": "text",
-      "x": 52,
-      "y": 44.5,
-      "width": 336,
-      "height": 25.0,
+      "x": 26,
+      "y": 34.5,
+      "width": 240,
+      "height": 25,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -65,8 +65,8 @@
       "locked": false,
       "fontSize": 20,
       "fontFamily": 2,
-      "text": "记录真实问题和研究目标",
-      "originalText": "记录真实问题和研究目标",
+      "text": "梳理数据来源和用途",
+      "originalText": "梳理数据来源和用途",
       "textAlign": "center",
       "verticalAlign": "middle",
       "containerId": "n0",
@@ -76,10 +76,10 @@
     {
       "id": "n1",
       "type": "rectangle",
-      "x": 40,
-      "y": 200,
-      "width": 360,
-      "height": 74,
+      "x": 20,
+      "y": 109,
+      "width": 252,
+      "height": 54,
       "angle": 0,
       "strokeColor": "#8499b7",
       "backgroundColor": "#eef3fa",
@@ -110,10 +110,10 @@
     {
       "id": "n1-text",
       "type": "text",
-      "x": 52,
-      "y": 224.5,
-      "width": 336,
-      "height": 25.0,
+      "x": 26,
+      "y": 123.5,
+      "width": 240,
+      "height": 25,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -135,8 +135,8 @@
       "locked": false,
       "fontSize": 20,
       "fontFamily": 2,
-      "text": "明确投入边界与验证项",
-      "originalText": "明确投入边界与验证项",
+      "text": "确认分级及保护要求",
+      "originalText": "确认分级及保护要求",
       "textAlign": "center",
       "verticalAlign": "middle",
       "containerId": "n1",
@@ -146,10 +146,10 @@
     {
       "id": "n2",
       "type": "rectangle",
-      "x": 40,
-      "y": 380,
-      "width": 360,
-      "height": 74,
+      "x": 20,
+      "y": 198,
+      "width": 252,
+      "height": 54,
       "angle": 0,
       "strokeColor": "#8499b7",
       "backgroundColor": "#eef3fa",
@@ -180,10 +180,10 @@
     {
       "id": "n2-text",
       "type": "text",
-      "x": 52,
-      "y": 404.5,
-      "width": 336,
-      "height": 25.0,
+      "x": 26,
+      "y": 212.5,
+      "width": 240,
+      "height": 25,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -205,8 +205,8 @@
       "locked": false,
       "fontSize": 20,
       "fontFamily": 2,
-      "text": "比较方案并开展验证",
-      "originalText": "比较方案并开展验证",
+      "text": "落实保护措施",
+      "originalText": "落实保护措施",
       "textAlign": "center",
       "verticalAlign": "middle",
       "containerId": "n2",
@@ -215,14 +215,14 @@
     },
     {
       "id": "n3",
-      "type": "diamond",
-      "x": 40,
-      "y": 560,
-      "width": 360,
-      "height": 130,
+      "type": "rectangle",
+      "x": 20,
+      "y": 287,
+      "width": 252,
+      "height": 54,
       "angle": 0,
-      "strokeColor": "#ba8b3c",
-      "backgroundColor": "#fff6e5",
+      "strokeColor": "#8499b7",
+      "backgroundColor": "#eef3fa",
       "fillStyle": "solid",
       "strokeWidth": 2,
       "strokeStyle": "solid",
@@ -230,7 +230,9 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "roundness": null,
+      "roundness": {
+        "type": 3
+      },
       "seed": 7,
       "version": 1,
       "versionNonce": 7,
@@ -248,10 +250,10 @@
     {
       "id": "n3-text",
       "type": "text",
-      "x": 52,
-      "y": 612.5,
-      "width": 336,
-      "height": 25.0,
+      "x": 26,
+      "y": 301.5,
+      "width": 240,
+      "height": 25,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -273,8 +275,8 @@
       "locked": false,
       "fontSize": 20,
       "fontFamily": 2,
-      "text": "是否满足引入条件？",
-      "originalText": "是否满足引入条件？",
+      "text": "检查结果与记录",
+      "originalText": "检查结果与记录",
       "textAlign": "center",
       "verticalAlign": "middle",
       "containerId": "n3",
@@ -283,14 +285,14 @@
     },
     {
       "id": "n4",
-      "type": "rectangle",
-      "x": 40,
-      "y": 740,
-      "width": 360,
-      "height": 74,
+      "type": "diamond",
+      "x": 20,
+      "y": 376,
+      "width": 252,
+      "height": 96,
       "angle": 0,
-      "strokeColor": "#8499b7",
-      "backgroundColor": "#eef3fa",
+      "strokeColor": "#ba8b3c",
+      "backgroundColor": "#fff6e5",
       "fillStyle": "solid",
       "strokeWidth": 2,
       "strokeStyle": "solid",
@@ -298,9 +300,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "roundness": {
-        "type": 3
-      },
+      "roundness": null,
       "seed": 9,
       "version": 1,
       "versionNonce": 9,
@@ -318,10 +318,10 @@
     {
       "id": "n4-text",
       "type": "text",
-      "x": 52,
-      "y": 764.5,
-      "width": 336,
-      "height": 25.0,
+      "x": 26,
+      "y": 411.5,
+      "width": 240,
+      "height": 25,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -343,8 +343,8 @@
       "locked": false,
       "fontSize": 20,
       "fontFamily": 2,
-      "text": "记录试用范围与退出方式",
-      "originalText": "记录试用范围与退出方式",
+      "text": "符合要求？",
+      "originalText": "符合要求？",
       "textAlign": "center",
       "verticalAlign": "middle",
       "containerId": "n4",
@@ -354,10 +354,10 @@
     {
       "id": "n5",
       "type": "rectangle",
-      "x": 40,
-      "y": 920,
-      "width": 360,
-      "height": 74,
+      "x": 20,
+      "y": 514,
+      "width": 252,
+      "height": 54,
       "angle": 0,
       "strokeColor": "#8499b7",
       "backgroundColor": "#eef3fa",
@@ -388,10 +388,10 @@
     {
       "id": "n5-text",
       "type": "text",
-      "x": 52,
-      "y": 944.5,
-      "width": 336,
-      "height": 25.0,
+      "x": 26,
+      "y": 528.5,
+      "width": 240,
+      "height": 25,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -413,8 +413,8 @@
       "locked": false,
       "fontSize": 20,
       "fontFamily": 2,
-      "text": "进入项目方案或停止预研",
-      "originalText": "进入项目方案或停止预研",
+      "text": "记录结果并交接",
+      "originalText": "记录结果并交接",
       "textAlign": "center",
       "verticalAlign": "middle",
       "containerId": "n5",
@@ -424,10 +424,10 @@
     {
       "id": "a0",
       "type": "arrow",
-      "x": 220.0,
-      "y": 98,
-      "width": 0.0,
-      "height": 96,
+      "x": 146,
+      "y": 78,
+      "width": 0,
+      "height": 26,
       "angle": 0,
       "strokeColor": "#64748b",
       "backgroundColor": "transparent",
@@ -449,12 +449,12 @@
       "locked": false,
       "points": [
         [
-          0.0,
+          0,
           0
         ],
         [
-          0.0,
-          96
+          0,
+          26
         ]
       ],
       "startBinding": null,
@@ -466,10 +466,10 @@
     {
       "id": "a1",
       "type": "arrow",
-      "x": 220.0,
-      "y": 278,
-      "width": 0.0,
-      "height": 96,
+      "x": 146,
+      "y": 167,
+      "width": 0,
+      "height": 26,
       "angle": 0,
       "strokeColor": "#64748b",
       "backgroundColor": "transparent",
@@ -491,12 +491,12 @@
       "locked": false,
       "points": [
         [
-          0.0,
+          0,
           0
         ],
         [
-          0.0,
-          96
+          0,
+          26
         ]
       ],
       "startBinding": null,
@@ -508,10 +508,10 @@
     {
       "id": "a2",
       "type": "arrow",
-      "x": 220.0,
-      "y": 458,
-      "width": 0.0,
-      "height": 96,
+      "x": 146,
+      "y": 256,
+      "width": 0,
+      "height": 26,
       "angle": 0,
       "strokeColor": "#64748b",
       "backgroundColor": "transparent",
@@ -533,12 +533,12 @@
       "locked": false,
       "points": [
         [
-          0.0,
+          0,
           0
         ],
         [
-          0.0,
-          96
+          0,
+          26
         ]
       ],
       "startBinding": null,
@@ -550,10 +550,10 @@
     {
       "id": "a3",
       "type": "arrow",
-      "x": 220.0,
-      "y": 694,
-      "width": 0.0,
-      "height": 40,
+      "x": 146,
+      "y": 345,
+      "width": 0,
+      "height": 26,
       "angle": 0,
       "strokeColor": "#64748b",
       "backgroundColor": "transparent",
@@ -575,12 +575,12 @@
       "locked": false,
       "points": [
         [
-          0.0,
+          0,
           0
         ],
         [
-          0.0,
-          40
+          0,
+          26
         ]
       ],
       "startBinding": null,
@@ -590,14 +590,14 @@
       "elbowed": false
     },
     {
-      "id": "success",
-      "type": "text",
-      "x": 228.0,
-      "y": 702,
-      "width": 70,
-      "height": 21.25,
+      "id": "a4",
+      "type": "arrow",
+      "x": 146,
+      "y": 476,
+      "width": 0,
+      "height": 33,
       "angle": 0,
-      "strokeColor": "#1e1e1e",
+      "strokeColor": "#64748b",
       "backgroundColor": "transparent",
       "fillStyle": "solid",
       "strokeWidth": 2,
@@ -615,25 +615,31 @@
       "updated": 0,
       "link": null,
       "locked": false,
-      "fontSize": 17,
-      "fontFamily": 2,
-      "text": "是",
-      "originalText": "是",
-      "textAlign": "center",
-      "verticalAlign": "middle",
-      "containerId": null,
-      "autoResize": false,
-      "lineHeight": 1.25
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          33
+        ]
+      ],
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false
     },
     {
-      "id": "a4",
-      "type": "arrow",
-      "x": 220.0,
-      "y": 818,
-      "width": 0.0,
-      "height": 96,
+      "id": "success",
+      "type": "text",
+      "x": 155,
+      "y": 480,
+      "width": 25,
+      "height": 21.25,
       "angle": 0,
-      "strokeColor": "#64748b",
+      "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
       "fillStyle": "solid",
       "strokeWidth": 2,
@@ -651,29 +657,23 @@
       "updated": 0,
       "link": null,
       "locked": false,
-      "points": [
-        [
-          0.0,
-          0
-        ],
-        [
-          0.0,
-          96
-        ]
-      ],
-      "startBinding": null,
-      "endBinding": null,
-      "startArrowhead": null,
-      "endArrowhead": "arrow",
-      "elbowed": false
+      "fontSize": 17,
+      "fontFamily": 2,
+      "text": "是",
+      "originalText": "是",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": null,
+      "autoResize": false,
+      "lineHeight": 1.25
     },
     {
       "id": "failure",
       "type": "rectangle",
-      "x": 510,
-      "y": 588,
-      "width": 360,
-      "height": 74,
+      "x": 356,
+      "y": 397,
+      "width": 136,
+      "height": 54,
       "angle": 0,
       "strokeColor": "#8499b7",
       "backgroundColor": "#eef3fa",
@@ -704,10 +704,10 @@
     {
       "id": "failure-text",
       "type": "text",
-      "x": 522,
-      "y": 612.5,
-      "width": 336,
-      "height": 25.0,
+      "x": 362,
+      "y": 411.5,
+      "width": 124,
+      "height": 25,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -729,8 +729,8 @@
       "locked": false,
       "fontSize": 20,
       "fontFamily": 2,
-      "text": "补验证、缩小范围或停止",
-      "originalText": "补验证、缩小范围或停止",
+      "text": "补齐措施",
+      "originalText": "补齐措施",
       "textAlign": "center",
       "verticalAlign": "middle",
       "containerId": "failure",
@@ -740,10 +740,10 @@
     {
       "id": "to-failure",
       "type": "arrow",
-      "x": 404,
-      "y": 625.0,
-      "width": 100,
-      "height": 0.0,
+      "x": 276,
+      "y": 424,
+      "width": 75,
+      "height": 0,
       "angle": 0,
       "strokeColor": "#64748b",
       "backgroundColor": "transparent",
@@ -766,11 +766,11 @@
       "points": [
         [
           0,
-          0.0
+          0
         ],
         [
-          100,
-          0.0
+          75,
+          0
         ]
       ],
       "startBinding": null,
@@ -782,9 +782,9 @@
     {
       "id": "failure-label",
       "type": "text",
-      "x": 415,
-      "y": 593.0,
-      "width": 90,
+      "x": 304,
+      "y": 396,
+      "width": 25,
       "height": 21.25,
       "angle": 0,
       "strokeColor": "#1e1e1e",
@@ -818,10 +818,10 @@
     {
       "id": "recheck",
       "type": "arrow",
-      "x": 690.0,
-      "y": 583,
-      "width": 470.0,
-      "height": 418,
+      "x": 424,
+      "y": 393,
+      "width": 147,
+      "height": 168,
       "angle": 0,
       "strokeColor": "#64748b",
       "backgroundColor": "transparent",
@@ -843,20 +843,16 @@
       "locked": false,
       "points": [
         [
-          0.0,
+          0,
           0
         ],
         [
-          0.0,
-          -418
+          0,
+          -168
         ],
         [
-          -470.0,
-          -418
-        ],
-        [
-          -470.0,
-          -389
+          -147,
+          -168
         ]
       ],
       "startBinding": null,

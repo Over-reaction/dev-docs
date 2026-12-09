@@ -1,6 +1,6 @@
 # 研发体系 V1.0 交付说明
 
-本目录按研发部范围维护 11 个业务模块。清单两表的 134 个来源条目均已记录去向或处理方式，重复项合并到同一文档或章节。技术规划与架构演进和技术标准与规范合并为“技术规划与架构治理”。
+本目录按研发部范围维护 10 个业务模块。清单两表中当前保留的来源条目均已记录去向或处理方式，重复项合并到同一文档或章节。技术规划与架构演进和技术标准与规范合并为“技术规划与架构治理”。
 
 根目录及各一级模块均以对应的 `index.md` 概览页作为入口，技术资产模块展示版本信息、职责说明和快速导航。修订人尚未明确的文档统一保留“待确认”。
 
@@ -17,8 +17,8 @@
 | 软件交付与版本管理（32） | [模块概览及 29 项三级入口](/outputs/release/)，另含[运维交接](/outputs/release/handover)和[运维手册模板](/outputs/release/operations-manual-template) |
 | 系统运维与运行保障（28） | [模块概览及 27 项三级入口](/outputs/operations/)，覆盖监控告警、巡检、事件、复盘、备份恢复、容灾和容量管理 |
 | 技术资产与知识管理（9） | [概览 index](/outputs/technicalAssets/)、[识别与沉淀流程图](/outputs/technicalAssets/asset/identification/flowchart)、[入库与复用管理流程图](/outputs/technicalAssets/asset/repository/flowchart)、[分类与可复用性判定标准](/outputs/technicalAssets/asset/identification/standard)、[技术资产说明文档模板](/outputs/technicalAssets/asset/identification/description-template)、[入库申请表](/outputs/technicalAssets/asset/repository/entry-template)、[技术资产使用登记与反馈模板](/outputs/technicalAssets/asset/repository/usage-feedback-template)、[技术文档管理流程图](/outputs/technicalAssets/knowledge/document-management)、[技术文档规范](/outputs/technicalAssets/knowledge/standard) |
-| 信息安全与技术合规（9） | [模块概览](/outputs/compliance/)，新增[安全开发规范](/outputs/compliance/secure-development)、[漏洞检测与整改流程](/outputs/compliance/vulnerability-remediation)、[账号与权限管理规范](/outputs/compliance/access-management)、[数据安全管理规范](/outputs/compliance/data-security)，复用[等保整改](/outputs/compliance/rectification)、[信创适配](/outputs/compliance/adaptation)、[判定标准](/outputs/compliance/acceptance-standard)和[配套表单](/outputs/compliance/templates) |
-| 能力预研（6） | [index](/outputs/capability/)、[assessment](/outputs/capability/assessment)、[capability-standard](/outputs/capability/capability-standard)、[research](/outputs/capability/research)、[admission-standard](/outputs/capability/admission-standard)、[templates](/outputs/capability/templates) |
+| 信息安全与技术合规（24） | [模块概览及 23 项产出物](/outputs/compliance/)。下设安全开发、漏洞检测与整改、账号与权限、数据安全、等保测评与整改、信创适配验证六个流程目录 |
+| 团队建设与技术创新（9） | [模块概览](/outputs/teamAndInnovation/)，包含技术人员分级评定、研发绩效管理、新技术预研与引入及配套标准、模板 |
 
 上表链接对应所在模块下的同名 `.md`，目录链接对应 `index.md`。新增流程图与引用它的流程文档同目录、同名，继续由现有 `ExcalidrawViewer` 展示；技术路线与任务排期复用原图，技术资产的两张流程图已同步改写，增加直接复用、目标项目验证与版本退出分支。
 
@@ -64,7 +64,7 @@
 
 [待确认清单](/outputs/confirmations)有 25 组事项，包含确认权限、需求优先级、技术职级、工时及单价、量化门槛、外包规则和 SLA 计时。信息安全新增的待确认事项为漏洞检测及整改规则、账号权限授权及审查安排、数据分类分级及保护要求。确认前不能把这些初稿内容作为正式定级、奖惩或结算依据。
 
-研发清单条目均已记录去向或明确取消的范围，技术资产模块删除的独立材料见逐项对照。未完成的是公司制度确认、真实项目数据与人员信息填入、项目实操试用及正式发布；产品部文档不在本次范围。等保正式测评、适配证书及项目验收也需实际项目另行完成，不能由模板代替。
+当前保留的研发清单条目均已记录去向或明确取消的范围，技术资产模块删除的独立材料见逐项对照。未完成的是公司制度确认、真实项目数据与人员信息填入、项目实操试用及正式发布；产品部文档不在本次范围。等保正式测评、适配证书及项目验收也需实际项目另行完成，不能由模板代替。
 
 ## 验证情况
 
@@ -76,7 +76,8 @@
 - 核对软件测试与质量管理的六个流程分组、25 个文档入口及迁移后的站内链接。
 - 核对软件交付与版本管理的七个流程分组、29 个文档入口及迁移后的站内链接。
 - 核对系统运维与运行保障的七个流程分组、27 个文档入口及迁移后的站内链接。
-- `pnpm docs:build` 通过，构建仍有第三方组件的 `use client` 和大包提示。
+- 停用模块的文件、导航及清单条目已删除，其他模块的相关引用已清理，未发现旧路径残留。
+- 核对信息安全与技术合规的六个流程分组、23 项产出物、六张流程图和站内链接。原发布及事件响应链接已指向当前页面，`pnpm docs:build` 通过。
 - 依项目约定采用构建及文件检查，页面预览未执行。
 
 验证覆盖文档及站点呈现；公司制度确认、项目实际数据验证和流程试用仍按上方未完成事项处理。

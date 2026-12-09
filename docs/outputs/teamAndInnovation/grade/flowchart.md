@@ -27,7 +27,5 @@ const scene = JSON.parse(sceneSource);
 
 | 文档 | 用途 |
 | --- | --- |
-| [现有能力评定要求](/outputs/capability/assessment) | 核对工作证据、记录分歧及后续实践复核 |
 | [技术等级能力标准](/outputs/teamAndInnovation/grade/capability-standard) | 核对能力表现、掌握程度和工作证据；正式职级对应关系待确认 |
 | [技术等级评定表](/outputs/teamAndInnovation/grade/evaluation-template) | 记录自评、能力评估、审核、反馈复核及提升安排 |
-| [个人能力档案](/outputs/capability/templates#个人能力档案) | 更新能力记录、提升计划及复核结果 |

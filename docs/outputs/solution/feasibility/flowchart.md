@@ -6,7 +6,7 @@ const scene = JSON.parse(sceneSource);
 
 # 技术可行性评估流程图
 
-研发根据已确认范围、目标环境及项目约束，评估是否能实施、需要多少开发工作量，以及哪些风险需要先验证。已有可复用设计和验证证据时，直接在项目记录中引用。涉及新技术时，关联[新技术预研流程](/outputs/capability/research)和[技术选型准入与退出标准](/outputs/technicalPlanning/roadmap/selection-standard)。
+研发根据已确认范围、目标环境及项目约束，评估是否能实施、需要多少开发工作量，以及哪些风险需要先验证。已有可复用设计和验证证据时，直接在项目记录中引用。涉及新技术时，关联[新技术预研与引入流程](/outputs/teamAndInnovation/preResearch/flowchart)和[技术选型准入与退出标准](/outputs/technicalPlanning/roadmap/selection-standard)。
 
 <ExcalidrawViewer :scene="scene" />
 

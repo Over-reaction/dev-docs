@@ -2,7 +2,7 @@
 
 来源：《产品研发部四级体系清单（产品部+研发部）》原工作簿。本次仅取研发部，原表未修改。两个工作表存在归并及名称差异，均保留原名称和行号核对；不因其中“使用说明”的编制顺序而将未确认制度当成已生效要求。
 
-“四级架构”第 72～154 行共 83 项；“文件台账”第 65～115 行共 51 项。合计 134 个来源条目，包含两表间的重复项，不能解释为 134 份独立文件。每项均记录对应文档或处理方式。技术资产模块按当前精简范围执行，取消的独立材料在下表注明。
+以下按原表行号记录当前保留条目的文档去向或处理方式，两表间的重复项可引用同一份文件。技术资产模块按当前精简范围执行，取消的独立材料在下表注明。
 
 独立的模板和检查表可从对应流程进入。集中维护的模板可按需复制章节。需要公司确定的数值及权限见[待确认事项](/outputs/confirmations)。
 
@@ -77,24 +77,13 @@
 
 | 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
-| 99 | 【流程图】等保测评与整改流程图 | [等保测评与整改流程](/outputs/compliance/rectification) | 已提供初稿 / 合并引用 |
-| 100 | 【模板】等保整改方案模板 | [等保整改方案](/outputs/compliance/templates#等保整改方案) | 已提供初稿 / 合并引用 |
-| 101 | 【检查表】等保测评项自查表 | [等保测评项自查表](/outputs/compliance/templates#等保测评项自查表) | 已提供初稿 / 合并引用 |
-| 102 | 【标准】整改优先级与闭环判定标准 | [整改优先级与闭环判定](/outputs/compliance/acceptance-standard#整改优先级与闭环判定) | 已提供初稿 / 合并引用 |
-| 103 | 【流程图】信创适配验证流程图 | [信创适配验证流程](/outputs/compliance/adaptation) | 已提供初稿 / 合并引用 |
-| 104 | 【检查表】信创软硬件适配验证清单 | [信创软硬件适配验证清单](/outputs/compliance/templates#信创软硬件适配验证清单) | 已提供初稿 / 合并引用 |
-| 105 | 【标准】适配通过判定标准 | [适配通过判定](/outputs/compliance/acceptance-standard#适配通过判定) | 已提供初稿 / 合并引用 |
-
-### 能力建设与梯队
-
-| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
-| --- | --- | --- | --- |
-| 106 | 【流程图】技术人员分级评定流程图 | [技术人员分级评定流程](/outputs/capability/assessment) | 已提供初稿 / 合并引用 |
-| 107 | 【模板】技术等级评定表 | [技术等级与能力评定表](/outputs/capability/templates#技术等级与能力评定表) | 已提供初稿 / 合并引用 |
-| 108 | 【标准】技术等级能力标准 | [技术等级能力标准（待确认稿）](/outputs/capability/capability-standard) | 已提供初稿 / 合并引用 |
-| 109 | 【流程图】新技术预研与引入流程图 | [新技术预研与引入流程](/outputs/capability/research) | 已提供初稿 / 合并引用 |
-| 110 | 【模板】预研评估报告模板 | [预研评估报告](/outputs/capability/templates#预研评估报告) | 已提供初稿 / 合并引用 |
-| 111 | 【标准】技术引入准入门槛 | [技术引入准入门槛](/outputs/capability/admission-standard) | 已提供初稿 / 合并引用 |
+| 99 | 【流程图】等保测评与整改流程图 | [等保测评与整改流程图](/outputs/compliance/rectification/flowchart) | 独立页面 |
+| 100 | 【模板】等保整改方案模板 | [等保整改方案模板](/outputs/compliance/rectification/plan-template) | 独立页面 |
+| 101 | 【检查表】等保测评项自查表 | [等保测评项自查表](/outputs/compliance/rectification/assessment-checklist) | 独立页面 |
+| 102 | 【标准】整改优先级与闭环判定标准 | [整改优先级与闭环判定标准](/outputs/compliance/rectification/closure-standard) | 独立页面 |
+| 103 | 【流程图】信创适配验证流程图 | [信创适配验证流程图](/outputs/compliance/adaptation/flowchart) | 独立页面 |
+| 104 | 【检查表】信创软硬件适配验证清单 | [信创软硬件适配验证清单](/outputs/compliance/adaptation/validation-checklist) | 独立页面 |
+| 105 | 【标准】适配通过判定标准 | [适配通过判定标准](/outputs/compliance/adaptation/acceptance-standard) | 独立页面 |
 
 ### 项目研发与进度管理
 
@@ -245,18 +234,6 @@
 | 100 / FM-R05-02 | 标准符合性检查表 | [代码规范检查表](/outputs/technicalPlanning/standards-execution/code-checklist) | 独立页面 |
 | 101 / FM-R05-03 | 技术选型评审记录 | [技术选型对比与评审记录](/outputs/technicalPlanning/roadmap/selection-standard#技术选型对比与评审记录) | 已提供初稿 / 合并引用 |
 
-### ⑥ 能力建设与新技术
-
-| 原表行号 / 编号 | 原文件名称 | 对应文档或章节 | 处理 |
-| --- | --- | --- | --- |
-| 102 / R-06 | 能力评审与新技术评估流程（流程图 + 节点责任表 + 退回规则） | [技术人员分级评定流程](/outputs/capability/assessment)、[新技术预研与引入流程](/outputs/capability/research) | 已提供初稿 / 合并引用 |
-| 103 / WI-R06-01 | 研发能力分级标准 | [技术等级能力标准（待确认稿）](/outputs/capability/capability-standard) | 已提供初稿 / 合并引用 |
-| 104 / WI-R06-02 | 新技术评估作业指导书 | [新技术预研与引入流程](/outputs/capability/research) | 已提供初稿 / 合并引用 |
-| 105 / FM-R06-01 | 能力评审记录表 | [技术等级与能力评定表](/outputs/capability/templates#技术等级与能力评定表) | 已提供初稿 / 合并引用 |
-| 106 / FM-R06-02 | 个人能力档案 | [个人能力档案](/outputs/capability/templates#个人能力档案) | 已提供初稿 / 合并引用 |
-| 107 / FM-R06-03 | 预研立项书 | [预研立项与任务说明](/outputs/capability/templates#预研立项与任务说明) | 已提供初稿 / 合并引用 |
-| 108 / FM-R06-04 | 预研评估报告 | [预研评估报告](/outputs/capability/templates#预研评估报告) | 已提供初稿 / 合并引用 |
-
 ### ⑦ 产能与资源管理
 
 | 原表行号 / 编号 | 原文件名称 | 对应文档或章节 | 处理 |
@@ -271,14 +248,14 @@
 
 ## 信息安全与技术合规补充清单
 
-| 清单内容 | V1.0 去向 |
+| 流程分组 | 配套产出物 |
 | --- | --- |
-| 安全开发管理流程及流程图、安全编码规范及检查表、第三方依赖安全管理、运行环境加固 | [安全开发规范](/outputs/compliance/secure-development)按现有研发和运维节点说明做法，编码检查并入自测和评审 |
-| 代码安全检测与漏洞整改流程及流程图、风险等级与整改时限、整改记录表 | [漏洞检测与整改流程](/outputs/compliance/vulnerability-remediation)内附流程图、风险与期限要求及[整改记录表](/outputs/compliance/vulnerability-remediation#安全漏洞整改记录表) |
-| 系统账号与权限管理流程及流程图、账号角色权限规范、权限申请单及定期审查表 | [账号与权限管理规范](/outputs/compliance/access-management)以步骤表说明处理方式，附[申请单](/outputs/compliance/access-management#系统账号权限申请单)和[审查表](/outputs/compliance/access-management#系统权限定期审查表) |
-| 数据安全管理流程及流程图、分类分级、脱敏加密及数据安全检查表 | [数据安全管理规范](/outputs/compliance/data-security)合并数据处理要求与[检查要点](/outputs/compliance/data-security#数据安全检查要点) |
-| 等保测评与整改流程及流程图、整改方案、自查表、整改优先级与闭环标准 | 复用[等保测评与整改流程](/outputs/compliance/rectification)、[整改表单](/outputs/compliance/templates)和[闭环判定](/outputs/compliance/acceptance-standard#整改优先级与闭环判定) |
-| 信创适配验证流程及流程图、适配验证清单、通过标准、适配测试报告 | 复用[信创适配验证流程](/outputs/compliance/adaptation)和[通过判定](/outputs/compliance/acceptance-standard#适配通过判定)，填写[适配验证清单](/outputs/compliance/templates#信创软硬件适配验证清单)即可形成内部测试报告 |
+| [安全开发管理流程](/outputs/compliance/secure-development/flowchart) | [安全编码规范](/outputs/compliance/secure-development/coding-standard)、[安全编码检查表](/outputs/compliance/secure-development/coding-checklist) |
+| [代码安全检测与漏洞整改流程](/outputs/compliance/vulnerability-remediation/flowchart) | [安全漏洞整改记录表](/outputs/compliance/vulnerability-remediation/remediation-template)、[漏洞风险等级与整改时限标准](/outputs/compliance/vulnerability-remediation/risk-standard)、[第三方依赖安全管理规范](/outputs/compliance/vulnerability-remediation/dependency-standard) |
+| [系统账号与权限管理流程](/outputs/compliance/access-management/flowchart) | [系统账号权限申请单](/outputs/compliance/access-management/request-template)、[账号、角色与权限管理规范](/outputs/compliance/access-management/access-standard)、[系统权限定期审查表](/outputs/compliance/access-management/review-checklist) |
+| [数据安全管理流程](/outputs/compliance/data-security/flowchart) | [数据分类分级管理规范](/outputs/compliance/data-security/classification-standard)、[敏感数据脱敏与加密规范](/outputs/compliance/data-security/protection-standard)、[数据安全检查表](/outputs/compliance/data-security/security-checklist) |
+| [等保测评与整改流程](/outputs/compliance/rectification/flowchart) | [等保整改方案模板](/outputs/compliance/rectification/plan-template)、[等保测评项自查表](/outputs/compliance/rectification/assessment-checklist)、[整改优先级与闭环判定标准](/outputs/compliance/rectification/closure-standard) |
+| [信创适配验证流程](/outputs/compliance/adaptation/flowchart) | [信创软硬件适配验证清单](/outputs/compliance/adaptation/validation-checklist)、[适配通过判定标准](/outputs/compliance/adaptation/acceptance-standard)、[信创适配测试报告](/outputs/compliance/adaptation/test-report-template) |
 
 ## 重点合并说明
 
