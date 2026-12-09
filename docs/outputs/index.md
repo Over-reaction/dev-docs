@@ -18,13 +18,14 @@
 | ------------------------------------------------- | -------------------------------------- |
 | [技术规划与架构演进](/outputs/technicalPlanning/) | 技术路线、选型、架构评审和技术债       |
 | [技术标准与规范](/outputs/standards/)             | 编码、接口、文档、评审规范的制定与检查 |
-| [技术资产与知识管理](/outputs/technicalAssets/asset/identification/flowchart) | 技术资产沉淀与复用、技术文档管理流程、配套标准和模板 |
+| [技术资产与知识管理](/outputs/technicalAssets/) | 技术资产沉淀与复用、技术文档管理流程、配套标准和模板 |
 | [项目技术方案](/outputs/solution/)                | 功能方案、接口设计、方案评审与整改     |
 | [开发实现](/outputs/development/)                 | 任务排期、编码、自测、代码评审与合入   |
 | [测试与质量保障](/outputs/testing/)               | 用例设计、测试执行、缺陷跟踪与回归     |
 | [交付上线与运维响应](/outputs/release/)           | 版本发布、运维交接、事件响应与故障复盘 |
 | [质量与效能度量](/outputs/quality/)               | 缺陷、工期、投入、返工的统计与改进     |
 | [等保与信创适配](/outputs/compliance/)            | 等保整改、目标软硬件验证和证据整理     |
+| [团队建设与技术创新](/outputs/teamAndInnovation/) | 技术人员分级评定、研发绩效管理与新技术预研引入 |
 | [能力建设与新技术](/outputs/capability/)          | 技术能力评定、预研与技术引入           |
 | [产能与结算](/outputs/resources/)                 | 工时测算、资源调配、外包协同与结算     |
 

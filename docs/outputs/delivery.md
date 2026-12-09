@@ -1,8 +1,8 @@
 # 研发体系 V1.0 交付说明
 
-本目录按研发部范围维护 11 个模块的初稿，清单两表的 134 个来源条目均已记录去向或处理方式，重复项合并到同一文档或章节。本次将“复用与组件沉淀”扩展为“技术资产与知识管理”，统一覆盖前端、后端及工程工具；该模块包含 7 份 Markdown 和 3 份配套 Excalidraw 流程图。
+本目录按研发部范围维护 11 个模块的初稿，清单两表的 134 个来源条目均已记录去向或处理方式，重复项合并到同一文档或章节。本次将“复用与组件沉淀”扩展为“技术资产与知识管理”，统一覆盖前端、后端及工程工具；该模块包含 9 份 Markdown 和 3 份配套 Excalidraw 流程图。
 
-根目录及其他一级模块沿用现有概览页，技术资产模块直接以识别与沉淀流程作为入口。修订人尚未明确的文档统一保留“待确认”。
+根目录及各一级模块均以对应的 `index.md` 概览页作为入口，技术资产模块展示版本信息、职责说明和快速导航。修订人尚未明确的文档统一保留“待确认”。
 
 ## 已完成文件
 
@@ -11,7 +11,7 @@
 | 导航与核对（5） | [总览 index](/outputs/)、[使用与模块导航](/outputs/rd-management)、[逐项对照](/outputs/coverage)、[待确认事项](/outputs/confirmations)、本交付说明 |
 | 技术规划与架构（5） | [index](/outputs/technicalPlanning/)、[selection-standard](/outputs/technicalPlanning/selection-standard)、[architecture-review](/outputs/technicalPlanning/architecture-review)、[architecture-standard](/outputs/technicalPlanning/architecture-standard)、[templates](/outputs/technicalPlanning/templates) |
 | 技术规范（5） | [index](/outputs/standards/)、[publishing](/outputs/standards/publishing)、[execution](/outputs/standards/execution)、[document-standard](/outputs/standards/document-standard)、[templates](/outputs/standards/templates) |
-| 技术资产与知识管理（7） | [识别与沉淀流程图](/outputs/technicalAssets/asset/identification/flowchart)、[入库与复用管理流程图](/outputs/technicalAssets/asset/repository/flowchart)、[分类与可复用性判定标准](/outputs/technicalAssets/asset/identification/standard)、[技术资产说明文档模板](/outputs/technicalAssets/asset/identification/description-template)、[入库申请表](/outputs/technicalAssets/asset/repository/entry-template)、[技术资产使用登记与反馈模板](/outputs/technicalAssets/asset/repository/usage-feedback-template)、[技术文档管理流程图](/outputs/technicalAssets/knowledge/document-management) |
+| 技术资产与知识管理（9） | [概览 index](/outputs/technicalAssets/)、[识别与沉淀流程图](/outputs/technicalAssets/asset/identification/flowchart)、[入库与复用管理流程图](/outputs/technicalAssets/asset/repository/flowchart)、[分类与可复用性判定标准](/outputs/technicalAssets/asset/identification/standard)、[技术资产说明文档模板](/outputs/technicalAssets/asset/identification/description-template)、[入库申请表](/outputs/technicalAssets/asset/repository/entry-template)、[技术资产使用登记与反馈模板](/outputs/technicalAssets/asset/repository/usage-feedback-template)、[技术文档管理流程图](/outputs/technicalAssets/knowledge/document-management)、[技术文档规范](/outputs/technicalAssets/knowledge/standard) |
 | 项目方案（5） | [index](/outputs/solution/)、[preparation](/outputs/solution/preparation)、[review](/outputs/solution/review)、[acceptance-standard](/outputs/solution/acceptance-standard)、[templates](/outputs/solution/templates) |
 | 开发（7） | [index](/outputs/development/)、[planning](/outputs/development/planning)、[estimation-standard](/outputs/development/estimation-standard)、[coding](/outputs/development/coding)、[review](/outputs/development/review)、[acceptance-standard](/outputs/development/acceptance-standard)、[templates](/outputs/development/templates) |
 | 测试（7） | [index](/outputs/testing/)、[design](/outputs/testing/design)、[execution](/outputs/testing/execution)、[regression](/outputs/testing/regression)、[defect-standard](/outputs/testing/defect-standard)、[gate-standard](/outputs/testing/gate-standard)、[templates](/outputs/testing/templates) |
@@ -43,7 +43,7 @@
 
 ## 菜单与保留范围
 
-顶部“文档输出”进入根目录 `index.md`；侧边栏一级标题进入对应模块入口，技术资产模块直接进入识别与沉淀流程。右侧箭头单独展开或收起子菜单。其他模块顺序沿用原配置。
+顶部“文档输出”进入根目录 `index.md`；侧边栏一级标题进入对应模块的 `index.md` 概览页。点击“技术资产与知识管理”进入模块概览页，点击其下“技术知识沉淀”仍进入识别与沉淀流程。右侧箭头单独展开或收起子菜单。其他模块顺序沿用原配置。
 
 “技术资产与知识管理”下的“技术知识沉淀”分组保留两张流程图、分类与可复用性判定标准、技术资产说明文档模板、入库申请表和使用登记与反馈模板六个入口。现有资料统一移至 `technicalAssets/asset/`，路由使用 `/outputs/technicalAssets/asset/` 前缀；`technicalAssets/knowledge/` 新增“技术文档管理”分组及流程图，路由为 `/outputs/technicalAssets/knowledge/document-management`。三张图均由现有 `ExcalidrawViewer` 展示，入库申请表沿用 `entry-template.md` 地址。其余配套文件已删除，不改依赖及站点组件。
 
@@ -58,7 +58,7 @@
 本次技术资产模块按精简范围核对保留文件、导航和站内链接，两张流程图源文件保持不变；按项目约定不进行页面预览。
 
 - 覆盖检查：保留原表条目及行号，技术资产模块取消的独立材料已注明处理方式。
-- 菜单检查：技术资产与知识管理模块展示七个页面，模块标题直接进入识别与沉淀流程。
+- 菜单检查：技术资产与知识管理模块标题进入概览页，子菜单展示八个流程、标准和模板页面；概览页快速导航与子菜单对应。
 - 链接检查：删除页面在导航、概览和对照表中的引用已清理。
 - 构建检查：`pnpm docs:build` 通过。存在第三方组件的 `use client` 和大包提示，未关闭链接检查或修改依赖。
 - 页面预览：本次按项目约定不进行页面预览。

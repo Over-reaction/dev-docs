@@ -92,9 +92,8 @@ const outputsPath = "/outputs/";
 // 技术规划侧边栏的流程图入口。
 const technicalPlanningPath = "/outputs/technicalPlanning/flowchart";
 
-// 技术资产与知识管理分组默认进入技术资产识别与沉淀流程。
-const technicalAssetsAndKnowledgePath =
-  "/outputs/technicalAssets/asset/identification/flowchart";
+// 技术资产与知识管理分组默认进入模块概览页。
+const technicalAssetsAndKnowledgePath = "/outputs/technicalAssets/";
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
@@ -169,6 +168,108 @@ export default defineConfig({
       ],
       "/outputs/": [
         {
+          text: "技术资产与知识管理",
+          link: technicalAssetsAndKnowledgePath,
+          collapsed: true,
+          items: [
+            {
+              text: "技术文档管理流程",
+              link: "/outputs/technicalAssets/knowledge/document-management",
+              collapsed: false,
+              items: [
+                {
+                  text: "技术文档管理流程图",
+                  link: "/outputs/technicalAssets/knowledge/document-management",
+                },
+                {
+                  text: "技术文档规范",
+                  link: "/outputs/technicalAssets/knowledge/standard",
+                },
+              ],
+            },
+            {
+              text: "技术知识沉淀流程",
+              link: "/outputs/technicalAssets/asset/identification/flowchart",
+              collapsed: false,
+              items: [
+                {
+                  text: "技术资产识别流程图",
+                  link: "/outputs/technicalAssets/asset/identification/flowchart",
+                },
+                {
+                  text: "技术资产入库与复用流程图",
+                  link: "/outputs/technicalAssets/asset/repository/flowchart",
+                },
+                {
+                  text: "分类与可复用性判定标准",
+                  link: "/outputs/technicalAssets/asset/identification/standard",
+                },
+                {
+                  text: "技术资产说明文档模板",
+                  link: "/outputs/technicalAssets/asset/identification/description-template",
+                },
+                {
+                  text: "技术资产入库申请表",
+                  link: "/outputs/technicalAssets/asset/repository/entry-template",
+                },
+                {
+                  text: "技术资产使用登记与反馈模板",
+                  link: "/outputs/technicalAssets/asset/repository/usage-feedback-template",
+                },
+              ],
+            },
+          ],
+        },
+        {
+          text: "团队建设与技术创新",
+          link: "/outputs/teamAndInnovation/",
+          collapsed: true,
+          items: [
+            {
+              text: "技术人员分级评定流程",
+              link: "/outputs/teamAndInnovation/grade/",
+              collapsed: false,
+              items: [
+                {
+                  text: "分级评定流程说明",
+                  link: "/outputs/teamAndInnovation/grade/",
+                },
+              ],
+            },
+            {
+              text: "研发绩效管理流程",
+              link: "/outputs/teamAndInnovation/performance/flowchart",
+              collapsed: false,
+              items: [
+                {
+                  text: "研发绩效管理流程图",
+                  link: "/outputs/teamAndInnovation/performance/flowchart",
+                },
+              ],
+            },
+            {
+              text: "新技术预研与引入流程",
+              link: "/outputs/teamAndInnovation/preResearch/flowchart",
+              collapsed: false,
+              items: [
+                {
+                  text: "新技术预研与引入流程图",
+                  link: "/outputs/teamAndInnovation/preResearch/flowchart",
+                },
+                {
+                  text: "预研评估报告模板",
+                  link: "/outputs/teamAndInnovation/preResearch/evaluation-report-template",
+                },
+                {
+                  text: "技术引入准入门槛",
+                  link: "/outputs/teamAndInnovation/preResearch/admission-standard",
+                },
+              ],
+            },
+          ],
+        },
+
+        {
           text: "研发体系 V1.0",
           link: outputsPath,
           collapsed: false,
@@ -221,59 +322,6 @@ export default defineConfig({
               link: "/outputs/standards/document-standard",
             },
             { text: "规范模板与检查表", link: "/outputs/standards/templates" },
-          ],
-        },
-        {
-          text: "技术资产与知识管理",
-          link: technicalAssetsAndKnowledgePath,
-          collapsed: true,
-          items: [
-            {
-              text: "技术文档管理",
-              link: "/outputs/technicalAssets/knowledge/document-management",
-              collapsed: false,
-              items: [
-                {
-                  text: "技术文档管理流程图",
-                  link: "/outputs/technicalAssets/knowledge/document-management",
-                },
-                {
-                  text: "技术文档规范",
-                  link: "/outputs/technicalAssets/knowledge/standard",
-                },
-              ],
-            },
-            {
-              text: "技术知识沉淀",
-              link: technicalAssetsAndKnowledgePath,
-              collapsed: false,
-              items: [
-                {
-                  text: "技术资产识别流程图",
-                  link: "/outputs/technicalAssets/asset/identification/flowchart",
-                },
-                {
-                  text: "技术资产入库与复用流程图",
-                  link: "/outputs/technicalAssets/asset/repository/flowchart",
-                },
-                {
-                  text: "分类与可复用性判定标准",
-                  link: "/outputs/technicalAssets/asset/identification/standard",
-                },
-                {
-                  text: "技术资产说明文档模板",
-                  link: "/outputs/technicalAssets/asset/identification/description-template",
-                },
-                {
-                  text: "技术资产入库申请表",
-                  link: "/outputs/technicalAssets/asset/repository/entry-template",
-                },
-                {
-                  text: "技术资产使用登记与反馈模板",
-                  link: "/outputs/technicalAssets/asset/repository/usage-feedback-template",
-                },
-              ],
-            },
           ],
         },
         {

@@ -34,7 +34,7 @@
 
 ### 技术资产与知识管理
 
-原清单模块名为“复用与组件沉淀”，下表保留来源文件原名。现行模块适用于前端、后端及工程工具，保留两张流程图、分类与可复用性判定标准、技术资产说明文档模板、入库申请表及使用登记与反馈模板，入口为[资产识别与沉淀流程](/outputs/technicalAssets/asset/identification/flowchart)。技术资产资料归入 `asset/`，`knowledge/` 下新增[技术文档管理流程图](/outputs/technicalAssets/knowledge/document-management)，记录技术方案上传、审批及驳回整改的过程。
+原清单模块名为“复用与组件沉淀”，下表保留来源文件原名。现行模块适用于前端、后端及工程工具，保留两张流程图、分类与可复用性判定标准、技术资产说明文档模板、入库申请表及使用登记与反馈模板，入口为[技术资产与知识管理](/outputs/technicalAssets/)概览页。技术资产资料归入 `asset/`，`knowledge/` 下新增[技术文档管理流程图](/outputs/technicalAssets/knowledge/document-management)，记录技术方案上传、审批及驳回整改的过程。
 
 | 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
