@@ -1,6 +1,6 @@
 # 研发体系 V1.0 交付说明
 
-本目录按研发部范围维护 11 个模块的初稿，清单两表的 134 个来源条目均已记录去向或处理方式，重复项合并到同一文档或章节。本次将“复用与组件沉淀”扩展为“技术资产与知识管理”，统一覆盖前端、后端及工程工具；该模块包含 9 份 Markdown 和 3 份配套 Excalidraw 流程图。
+本目录按研发部范围维护 10 个业务模块。清单两表的 134 个来源条目均已记录去向或处理方式，重复项合并到同一文档或章节。技术规划与架构演进和技术标准与规范合并为“技术规划与架构治理”。
 
 根目录及各一级模块均以对应的 `index.md` 概览页作为入口，技术资产模块展示版本信息、职责说明和快速导航。修订人尚未明确的文档统一保留“待确认”。
 
@@ -9,17 +9,16 @@
 | 模块 | 新增与补充的 Markdown 文件 |
 | --- | --- |
 | 导航与核对（5） | [总览 index](/outputs/)、[使用与模块导航](/outputs/rd-management)、[逐项对照](/outputs/coverage)、[待确认事项](/outputs/confirmations)、本交付说明 |
-| 技术规划与架构（5） | [index](/outputs/technicalPlanning/)、[selection-standard](/outputs/technicalPlanning/selection-standard)、[architecture-review](/outputs/technicalPlanning/architecture-review)、[architecture-standard](/outputs/technicalPlanning/architecture-standard)、[templates](/outputs/technicalPlanning/templates) |
-| 技术规范（5） | [index](/outputs/standards/)、[publishing](/outputs/standards/publishing)、[execution](/outputs/standards/execution)、[document-standard](/outputs/standards/document-standard)、[templates](/outputs/standards/templates) |
+| 技术规划与架构治理（19） | [模块概览及 18 项产出物](/outputs/technicalPlanning/)。流程资料分别归入技术路线规划、架构设计与评审、技术规范制定与发布、技术规范执行检查 |
+| 需求分析与技术方案（24） | [模块概览及 23 项产出物](/outputs/solution/)。覆盖需求受理、分析确认、变更、技术可行性评估及技术方案编制与评审 |
+| 软件设计与研发实现（25） | [模块概览及 24 项三级入口](/outputs/development/) |
+| 项目研发与进度管理（27） | [模块概览及 24 项三级入口](/outputs/resources/)，另含[外包协同](/outputs/resources/outsourcing)和[外包评价与结算表](/outputs/resources/outsourcing-templates) |
 | 技术资产与知识管理（9） | [概览 index](/outputs/technicalAssets/)、[识别与沉淀流程图](/outputs/technicalAssets/asset/identification/flowchart)、[入库与复用管理流程图](/outputs/technicalAssets/asset/repository/flowchart)、[分类与可复用性判定标准](/outputs/technicalAssets/asset/identification/standard)、[技术资产说明文档模板](/outputs/technicalAssets/asset/identification/description-template)、[入库申请表](/outputs/technicalAssets/asset/repository/entry-template)、[技术资产使用登记与反馈模板](/outputs/technicalAssets/asset/repository/usage-feedback-template)、[技术文档管理流程图](/outputs/technicalAssets/knowledge/document-management)、[技术文档规范](/outputs/technicalAssets/knowledge/standard) |
-| 项目方案（5） | [index](/outputs/solution/)、[preparation](/outputs/solution/preparation)、[review](/outputs/solution/review)、[acceptance-standard](/outputs/solution/acceptance-standard)、[templates](/outputs/solution/templates) |
-| 开发（7） | [index](/outputs/development/)、[planning](/outputs/development/planning)、[estimation-standard](/outputs/development/estimation-standard)、[coding](/outputs/development/coding)、[review](/outputs/development/review)、[acceptance-standard](/outputs/development/acceptance-standard)、[templates](/outputs/development/templates) |
 | 测试（7） | [index](/outputs/testing/)、[design](/outputs/testing/design)、[execution](/outputs/testing/execution)、[regression](/outputs/testing/regression)、[defect-standard](/outputs/testing/defect-standard)、[gate-standard](/outputs/testing/gate-standard)、[templates](/outputs/testing/templates) |
 | 交付运维（8） | [index](/outputs/release/)、[publishing](/outputs/release/publishing)、[release-standard](/outputs/release/release-standard)、[handover](/outputs/release/handover)、[operations](/outputs/release/operations)、[incident-standard](/outputs/release/incident-standard)、[postmortem](/outputs/release/postmortem)、[templates](/outputs/release/templates) |
 | 质量度量（5） | [index](/outputs/quality/)、[collection](/outputs/quality/collection)、[improvement](/outputs/quality/improvement)、[metric-standard](/outputs/quality/metric-standard)、[templates](/outputs/quality/templates) |
 | 合规适配（5） | [index](/outputs/compliance/)、[rectification](/outputs/compliance/rectification)、[adaptation](/outputs/compliance/adaptation)、[acceptance-standard](/outputs/compliance/acceptance-standard)、[templates](/outputs/compliance/templates) |
 | 能力预研（6） | [index](/outputs/capability/)、[assessment](/outputs/capability/assessment)、[capability-standard](/outputs/capability/capability-standard)、[research](/outputs/capability/research)、[admission-standard](/outputs/capability/admission-standard)、[templates](/outputs/capability/templates) |
-| 资源结算（6） | [index](/outputs/resources/)、[allocation](/outputs/resources/allocation)、[estimation-standard](/outputs/resources/estimation-standard)、[outsourcing](/outputs/resources/outsourcing)、[settlement](/outputs/resources/settlement)、[templates](/outputs/resources/templates) |
 
 上表链接对应所在模块下的同名 `.md`，目录链接对应 `index.md`。新增流程图与引用它的流程文档同目录、同名，继续由现有 `ExcalidrawViewer` 展示；技术路线与任务排期复用原图，技术资产的两张流程图已同步改写，增加直接复用、目标项目验证与版本退出分支。
 
@@ -28,7 +27,7 @@
 | 既有资料 | 复用方式 |
 | --- | --- |
 | [需求](/workflow/)、[优化](/workflow/optimization)、[BUG](/workflow/bug)流程 | 保留需求确认、产品与客户测试、任务和问题登记及发布分工 |
-| [技术路线流程图](/outputs/technicalPlanning/flowchart)、[任务分解与排期图](/outputs/development/flowchart) | 新稿补充责任、操作及表单，不重复画原图 |
+| [技术路线流程图](/outputs/technicalPlanning/roadmap/flowchart)、[任务分解与排期图](/outputs/resources/scheduling/flowchart) | 复用原图，补充执行责任、操作及表单 |
 | [资产识别图](/outputs/technicalAssets/asset/identification/flowchart)、[通用判定](/outputs/technicalAssets/asset/identification/standard) | 保留流程图及分类、复用价值与复用能力判定标准 |
 | [资产入库复用图](/outputs/technicalAssets/asset/repository/flowchart)、[入库申请表](/outputs/technicalAssets/asset/repository/entry-template) | 保留流程图，申请表仅记录申请信息 |
 | [HTML](/frontend/standards/html)、[CSS](/frontend/standards/css)、[JavaScript](/frontend/standards/javascript)、[Vue 3](/frontend/standards/vue3)、[微信小程序](/frontend/standards/weixin) | 编码规范按实际技术栈引用，不重写 |
@@ -45,23 +44,30 @@
 
 顶部“文档输出”进入根目录 `index.md`；侧边栏一级标题进入对应模块的 `index.md` 概览页。点击“技术资产与知识管理”进入模块概览页，点击其下“技术知识沉淀”仍进入识别与沉淀流程。右侧箭头单独展开或收起子菜单。其他模块顺序沿用原配置。
 
+“技术规划与架构治理”采用模块、流程、产出物三级菜单。四个流程下的 18 个入口使用各自的文档名称。四张 Excalidraw 流程图随页面迁移，原技术文档规范的通用要求归入[技术文档规范](/outputs/technicalAssets/knowledge/standard)。
+
+“需求分析与技术方案”紧随“技术规划与架构治理”，沿用三级菜单并吸收原“项目技术方案”模块。方案编制和评审流程图随页面迁移，新增需求受理、分析确认、变更管理和可行性评估四张流程图。
+
+“软件设计与研发实现”紧随“需求分析与技术方案”，整合原“开发实现”模块。编码自测与代码评审流程图沿用原图，新增软件详细设计、数据库设计评审、SQL 审核执行和软件集成联调四张流程图。
+
+“项目研发与进度管理”紧随“软件设计与研发实现”，纳入原“产能与结算”及任务分解与排期资料。排期、资源调配和结算评价复用原流程图，新增立项计划、进度风险及验收关闭三张流程图。原外包流程及表单从模块概览进入。
+
 “技术资产与知识管理”下的“技术知识沉淀”分组保留两张流程图、分类与可复用性判定标准、技术资产说明文档模板、入库申请表和使用登记与反馈模板六个入口。现有资料统一移至 `technicalAssets/asset/`，路由使用 `/outputs/technicalAssets/asset/` 前缀；`technicalAssets/knowledge/` 新增“技术文档管理”分组及流程图，路由为 `/outputs/technicalAssets/knowledge/document-management`。三张图均由现有 `ExcalidrawViewer` 展示，入库申请表沿用 `entry-template.md` 地址。其余配套文件已删除，不改依赖及站点组件。
 
 ## 待确认和未完成内容
 
-[待确认清单](/outputs/confirmations)有 21 组事项，主要包括确认权限、技术职级、工时及单价、量化门槛、外包规则和 SLA 计时。确认前不能把这些初稿内容作为正式定级、奖惩或结算依据。
+[待确认清单](/outputs/confirmations)有 22 组事项，主要包括确认权限、需求优先级、技术职级、工时及单价、量化门槛、外包规则和 SLA 计时。确认前不能把这些初稿内容作为正式定级、奖惩或结算依据。
 
 研发清单条目均已记录去向或明确取消的范围，技术资产模块删除的独立材料见逐项对照。未完成的是公司制度确认、真实项目数据与人员信息填入、项目实操试用及正式发布；产品部文档不在本次范围。等保正式测评、适配证书及项目验收也需实际项目另行完成，不能由模板代替。
 
 ## 验证情况
 
-本次技术资产模块按精简范围核对保留文件、导航和站内链接，两张流程图源文件保持不变；按项目约定不进行页面预览。
-
-- 覆盖检查：保留原表条目及行号，技术资产模块取消的独立材料已注明处理方式。
-- 菜单检查：技术资产与知识管理模块标题进入概览页，子菜单展示八个流程、标准和模板页面；概览页快速导航与子菜单对应。
-- 链接检查：删除页面在导航、概览和对照表中的引用已清理。
-- 构建检查：`pnpm docs:build` 通过。存在第三方组件的 `use client` 和大包提示，未关闭链接检查或修改依赖。
-- 页面预览：本次按项目约定不进行页面预览。
-- 保留检查：两张技术资产流程图源文件保持不变，其他研发模块的流程和规范正文保留。
+- 逐项核对原清单行号、站内链接、技术规划与架构治理的四个流程分组及 18 个文档入口。
+- 四张技术规划与架构治理流程图的文件内容与迁移前一致。
+- 核对需求分析与技术方案的六个流程分组、23 个文档入口和六张流程图。
+- 核对软件设计与研发实现的六个流程分组、24 个文档入口和六张流程图。
+- 核对项目研发与进度管理的六个流程分组、24 个文档入口及迁移后的站内链接。
+- `pnpm docs:build` 通过，构建仍有第三方组件的 `use client` 和大包提示。
+- 依项目约定采用构建及文件检查，页面预览未执行。
 
 验证覆盖文档及站点呈现；公司制度确认、项目实际数据验证和流程试用仍按上方未完成事项处理。

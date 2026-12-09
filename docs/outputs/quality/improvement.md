@@ -14,7 +14,7 @@ const scene = JSON.parse(sceneSource);
 2. 回到具体任务和问题样本，核对是需求变化、方案遗漏、开发错误、测试遗漏、外部等待还是其他原因；没有证据时保留待验证。
 3. 只针对有依据的问题提出措施，例如补充一种用例、提前确认接口或调整依赖顺序。写明负责人、计划和验证方法。
 4. 在约定复核点用同口径数据核对，并检查是否带来新的问题；目标未达成时分析原因，修改或停止措施。
-5. 在[效能分析报告](/outputs/quality/templates#效能分析报告)保留依据、结论及后续安排。需要变更规范的进入[规范制定流程](/outputs/standards/publishing)。
+5. 在[效能分析报告](/outputs/quality/templates#效能分析报告)保留依据、结论及后续安排。需要变更规范的进入[规范制定流程](/outputs/technicalPlanning/standards-publishing/flowchart)。
 
 ## 改进怎样判定
 

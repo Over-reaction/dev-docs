@@ -4,33 +4,47 @@
 
 “四级架构”第 72～154 行共 83 项；“文件台账”第 65～115 行共 51 项。合计 134 个来源条目，包含两表间的重复项，不能解释为 134 份独立文件。每项均记录对应文档或处理方式。技术资产模块按当前精简范围执行，取消的独立材料在下表注明。
 
-模板和检查表按模块集中，填写时只复制需要的章节。原有流程图、编码标准等保持原文件；需要公司确定的数值及权限见[待确认事项](/outputs/confirmations)。
+独立的模板和检查表可从对应流程进入。集中维护的模板可按需复制章节。需要公司确定的数值及权限见[待确认事项](/outputs/confirmations)。
 
 ## 四级架构：研发部
 
-### 技术规划与架构演进
+### 技术规划与架构治理
+
+原表的“技术规划与架构演进”和“技术标准与规范体系”归入[技术规划与架构治理](/outputs/technicalPlanning/)，下表沿用原表行号和文件名称。
+
+#### 技术路线规划流程
 
 | 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
-| 72 | 【流程图】技术路线规划流程图 | [技术路线规划流程](/outputs/technicalPlanning/flowchart) | 复用现有 |
-| 73 | 【模板】技术路线规划书模板 | [技术路线规划书](/outputs/technicalPlanning/templates#技术路线规划书) | 已提供初稿 / 合并引用 |
-| 74 | 【标准】技术选型准入与退出标准 | [技术选型准入与退出标准](/outputs/technicalPlanning/selection-standard) | 已提供初稿 / 合并引用 |
-| 75 | 【流程图】架构设计与评审流程图 | [架构设计与评审流程](/outputs/technicalPlanning/architecture-review) | 已提供初稿 / 合并引用 |
-| 76 | 【模板】架构方案说明书模板 | [架构方案说明书](/outputs/technicalPlanning/templates#架构方案说明书) | 已提供初稿 / 合并引用 |
-| 77 | 【模板】架构评审记录表 | [架构评审与整改记录](/outputs/technicalPlanning/templates#架构评审与整改记录) | 已提供初稿 / 合并引用 |
-| 78 | 【标准】架构基线与技术债分级标准 | [架构基线与技术债分级标准](/outputs/technicalPlanning/architecture-standard) | 已提供初稿 / 合并引用 |
-| 79 | 【检查表】架构评审检查表 | [架构评审检查表](/outputs/technicalPlanning/templates#架构评审检查表) | 已提供初稿 / 合并引用 |
+| 72 | 【流程图】技术路线规划流程图 | [技术路线规划流程](/outputs/technicalPlanning/roadmap/flowchart) | 复用现有 |
+| 73 | 【模板】技术路线规划书模板 | [技术路线规划书模板](/outputs/technicalPlanning/roadmap/roadmap-template) | 独立页面 |
+| 74 | 【标准】技术选型准入与退出标准 | [技术选型准入与退出标准](/outputs/technicalPlanning/roadmap/selection-standard) | 独立页面 |
 
-### 技术标准与规范体系
+#### 架构设计与评审流程
 
 | 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
-| 80 | 【流程图】规范制定与发布流程图 | [技术规范制定与发布流程](/outputs/standards/publishing) | 已提供初稿 / 合并引用 |
-| 81 | 【模板】技术规范文件模板 | [技术规范文件模板](/outputs/standards/templates#技术规范文件模板) | 已提供初稿 / 合并引用 |
-| 82 | 【检查表】规范发布前评审检查表 | [规范发布前评审检查表](/outputs/standards/templates#规范发布前评审检查表) | 已提供初稿 / 合并引用 |
-| 83 | 【流程图】规范执行检查流程图 | [技术规范执行检查流程](/outputs/standards/execution) | 已提供初稿 / 合并引用 |
-| 84 | 【标准】规范执行检查频次与判定标准 | [技术规范执行检查流程](/outputs/standards/execution) | 已提供初稿 / 合并引用 |
-| 85 | 【检查表】代码规范检查表 | [代码规范与标准符合性检查表](/outputs/standards/templates#代码规范与标准符合性检查表) | 已提供初稿 / 合并引用 |
+| 75 | 【流程图】架构设计与评审流程图 | [架构设计与评审流程图](/outputs/technicalPlanning/architecture/flowchart) | 复用现有 |
+| 76 | 【模板】架构方案说明书模板 | [架构方案说明书模板](/outputs/technicalPlanning/architecture/design-template) | 独立页面 |
+| 77 | 【模板】架构评审记录表 | [架构评审记录表](/outputs/technicalPlanning/architecture/review-template) | 独立页面 |
+| 78 | 【标准】架构基线与技术债分级标准 | [架构基线与技术债分级标准](/outputs/technicalPlanning/architecture/baseline-standard) | 独立页面 |
+| 79 | 【检查表】架构评审检查表 | [架构评审检查表](/outputs/technicalPlanning/architecture/review-checklist) | 独立页面 |
+
+#### 技术规范制定与发布流程
+
+| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 80 | 【流程图】规范制定与发布流程图 | [技术规范制定与发布流程图](/outputs/technicalPlanning/standards-publishing/flowchart) | 复用现有 |
+| 81 | 【模板】技术规范文件模板 | [技术规范文件模板](/outputs/technicalPlanning/standards-publishing/document-template) | 独立页面 |
+| 82 | 【检查表】规范发布前评审检查表 | [规范发布前评审检查表](/outputs/technicalPlanning/standards-publishing/release-checklist) | 独立页面 |
+
+#### 技术规范执行检查流程
+
+| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 83 | 【流程图】规范执行检查流程图 | [技术规范执行检查流程图](/outputs/technicalPlanning/standards-execution/flowchart) | 复用现有 |
+| 84 | 【标准】规范执行检查频次与判定标准 | [规范执行检查频次与判定标准](/outputs/technicalPlanning/standards-execution/inspection-standard) | 从流程说明拆为独立页面 |
+| 85 | 【检查表】代码规范检查表 | [代码规范检查表](/outputs/technicalPlanning/standards-execution/code-checklist) | 独立页面 |
 
 ### 技术资产与知识管理
 
@@ -80,44 +94,50 @@
 | 110 | 【模板】预研评估报告模板 | [预研评估报告](/outputs/capability/templates#预研评估报告) | 已提供初稿 / 合并引用 |
 | 111 | 【标准】技术引入准入门槛 | [技术引入准入门槛](/outputs/capability/admission-standard) | 已提供初稿 / 合并引用 |
 
-### 产能结算
+### 项目研发与进度管理
+
+原表“产能结算”条目归入[项目研发与进度管理](/outputs/resources/)。同一模块还提供立项计划、任务排期、进度与风险管理及验收结项资料。
 
 | 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
-| 112 | 【流程图】人月测算与资源调配流程图 | [人月测算与资源调配流程](/outputs/resources/allocation) | 已提供初稿 / 合并引用 |
-| 113 | 【模板】人月测算表 | [人月测算表](/outputs/resources/templates#人月测算表) | 已提供初稿 / 合并引用 |
-| 114 | 【标准】人月单价与工时定额标准 | [人月单价与工时定额标准（待确认稿）](/outputs/resources/estimation-standard) | 已提供初稿 / 合并引用 |
-| 115 | 【流程图】项目结算评价流程图 | [项目结算评价流程](/outputs/resources/settlement) | 已提供初稿 / 合并引用 |
-| 116 | 【模板】项目结算单 | [项目结算单](/outputs/resources/templates#项目结算单) | 已提供初稿 / 合并引用 |
-| 117 | 【标准】结算评价与偏差判定标准 | [结算评价与偏差判定](/outputs/resources/settlement#结算评价与偏差判定) | 已提供初稿 / 合并引用 |
+| 112 | 【流程图】人月测算与资源调配流程图 | [人月测算与资源调配流程图](/outputs/resources/allocation/flowchart) | 复用现有 |
+| 113 | 【模板】人月测算表 | [人月测算表](/outputs/resources/allocation/effort-template) | 独立页面 |
+| 114 | 【标准】人月单价与工时定额标准 | [人月单价与工时定额标准](/outputs/resources/allocation/rate-standard) | 独立页面 |
+| 115 | 【流程图】项目结算评价流程图 | [项目结算评价流程图](/outputs/resources/settlement/flowchart) | 复用现有 |
+| 116 | 【模板】项目结算单 | [项目结算单](/outputs/resources/settlement/settlement-template) | 独立页面 |
+| 117 | 【标准】结算评价与偏差判定标准 | [结算评价与偏差判定标准](/outputs/resources/settlement/variance-standard) | 独立页面 |
 
-### 技术方案与架构设计
+### 需求分析与技术方案
 
-| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
-| --- | --- | --- | --- |
-| 118 | 【流程图】技术方案编制流程图 | [技术方案编制流程](/outputs/solution/preparation) | 已提供初稿 / 合并引用 |
-| 119 | 【模板】技术方案模板 | [技术方案模板](/outputs/solution/templates#技术方案模板) | 已提供初稿 / 合并引用 |
-| 120 | 【模板】接口设计说明模板 | [接口设计说明模板](/outputs/solution/templates#接口设计说明模板) | 已提供初稿 / 合并引用 |
-| 121 | 【标准】技术方案编制颗粒度标准 | [技术方案编制颗粒度标准](/outputs/solution/preparation#技术方案编制颗粒度标准) | 已提供初稿 / 合并引用 |
-| 122 | 【流程图】技术方案评审流程图 | [项目技术方案评审流程](/outputs/solution/review) | 已提供初稿 / 合并引用 |
-| 123 | 【模板】方案评审记录表 | [方案评审与整改记录](/outputs/solution/templates#方案评审与整改记录) | 已提供初稿 / 合并引用 |
-| 124 | 【标准】方案评审通过与整改闭环标准 | [方案评审通过与整改闭环标准](/outputs/solution/acceptance-standard) | 已提供初稿 / 合并引用 |
-| 125 | 【检查表】技术方案评审检查表 | [技术方案评审检查表](/outputs/solution/templates#技术方案评审检查表) | 已提供初稿 / 合并引用 |
-
-### 开发实现
+原表“技术方案与架构设计”条目归入[需求分析与技术方案](/outputs/solution/)的方案编制与评审流程。模块概览同时列出需求受理、分析确认、变更及可行性评估的配套资料。
 
 | 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
-| 126 | 【流程图】任务分解与排期流程图 | [开发任务分解与排期流程](/outputs/development/planning) | 已提供初稿 / 合并引用 |
-| 127 | 【模板】任务分解与排期表 | [任务分解与排期表](/outputs/development/templates#任务分解与排期表) | 已提供初稿 / 合并引用 |
-| 128 | 【标准】任务颗粒度与工时估算标准 | [任务颗粒度与工时估算标准](/outputs/development/estimation-standard) | 已提供初稿 / 合并引用 |
-| 129 | 【流程图】编码与自测流程图 | [编码与自测流程](/outputs/development/coding) | 已提供初稿 / 合并引用 |
-| 130 | 【检查表】提交前自测检查表 | [提交前自测检查表](/outputs/development/templates#提交前自测检查表) | 已提供初稿 / 合并引用 |
-| 131 | 【标准】自测通过判定标准 | [自测通过判定](/outputs/development/acceptance-standard#自测通过判定) | 已提供初稿 / 合并引用 |
-| 132 | 【流程图】代码评审与合入流程图 | [代码评审与合入流程](/outputs/development/review) | 已提供初稿 / 合并引用 |
-| 133 | 【模板】评审意见记录模板 | [代码评审记录与检查表](/outputs/development/templates#代码评审记录与检查表) | 已提供初稿 / 合并引用 |
-| 134 | 【标准】代码评审通过与合入标准 | [代码评审通过与合入判定](/outputs/development/acceptance-standard#代码评审通过与合入判定) | 已提供初稿 / 合并引用 |
-| 135 | 【检查表】代码评审检查表 | [代码评审记录与检查表](/outputs/development/templates#代码评审记录与检查表) | 已提供初稿 / 合并引用 |
+| 118 | 【流程图】技术方案编制流程图 | [技术方案编制流程图](/outputs/solution/preparation/flowchart) | 复用现有 |
+| 119 | 【模板】技术方案模板 | [技术方案模板](/outputs/solution/preparation/design-template) | 独立页面 |
+| 120 | 【模板】接口设计说明模板 | [接口设计说明模板](/outputs/solution/preparation/interface-template) | 独立页面 |
+| 121 | 【标准】技术方案编制颗粒度标准 | [技术方案编制颗粒度标准](/outputs/solution/preparation/granularity-standard) | 独立页面 |
+| 122 | 【流程图】技术方案评审流程图 | [项目技术方案评审流程图](/outputs/solution/review/flowchart) | 复用现有 |
+| 123 | 【模板】方案评审记录表 | [方案评审记录表](/outputs/solution/review/record-template) | 独立页面 |
+| 124 | 【标准】方案评审通过与整改闭环标准 | [方案评审通过与整改闭环标准](/outputs/solution/review/acceptance-standard) | 独立页面 |
+| 125 | 【检查表】技术方案评审检查表 | [技术方案评审检查表](/outputs/solution/review/review-checklist) | 独立页面 |
+
+### 软件设计与研发实现
+
+原表“开发实现”的任务分解与排期资料归入[项目研发与进度管理](/outputs/resources/)，编码自测与代码评审资料归入[软件设计与研发实现](/outputs/development/)。原表编号沿用。
+
+| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 126 | 【流程图】任务分解与排期流程图 | [任务分解与排期流程图及执行说明](/outputs/resources/scheduling/flowchart) | 复用现有 |
+| 127 | 【模板】任务分解与排期表 | [任务分解与排期表](/outputs/resources/scheduling/schedule-template) | 独立页面 |
+| 128 | 【标准】任务颗粒度与工时估算标准 | [任务颗粒度与工时估算标准](/outputs/resources/scheduling/estimation-standard) | 独立页面 |
+| 129 | 【流程图】编码与自测流程图 | [编码与自测流程图](/outputs/development/coding/flowchart) | 复用现有 |
+| 130 | 【检查表】提交前自测检查表 | [提交前自测检查表](/outputs/development/coding/self-test-checklist) | 独立页面 |
+| 131 | 【标准】自测通过判定标准 | [自测通过判定标准](/outputs/development/coding/self-test-standard) | 独立页面 |
+| 132 | 【流程图】代码评审与合入流程图 | [代码评审与合入流程图](/outputs/development/review/flowchart) | 复用现有 |
+| 133 | 【模板】评审意见记录模板 | [评审意见记录模板](/outputs/development/review/record-template) | 独立页面 |
+| 134 | 【标准】代码评审通过与合入标准 | [代码评审通过与合入标准](/outputs/development/review/merge-standard) | 独立页面 |
+| 135 | 【检查表】代码评审检查表 | [代码评审检查表](/outputs/development/review/review-checklist) | 独立页面 |
 
 ### 测试与质量保障
 
@@ -156,25 +176,25 @@
 
 | 原表行号 / 编号 | 原文件名称 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
-| 65 / R-01 | 技术方案设计与评审流程（流程图 + 节点责任表 + 退回规则） | [技术方案编制流程](/outputs/solution/preparation)、[项目技术方案评审流程](/outputs/solution/review) | 已提供初稿 / 合并引用 |
-| 66 / WI-R01-01 | 技术方案编写指导书 | [技术方案编制流程](/outputs/solution/preparation) | 已提供初稿 / 合并引用 |
-| 67 / WI-R01-02 | 架构评审作业指导书 | [架构设计与评审流程](/outputs/technicalPlanning/architecture-review) | 已提供初稿 / 合并引用 |
-| 68 / FM-R01-01 | 技术方案（含架构图） | [技术方案模板](/outputs/solution/templates#技术方案模板)、[架构方案说明书](/outputs/technicalPlanning/templates#架构方案说明书) | 已提供初稿 / 合并引用 |
-| 69 / FM-R01-02 | 技术选型对比表 | [技术选型对比与评审记录](/outputs/technicalPlanning/templates#技术选型对比与评审记录) | 已提供初稿 / 合并引用 |
-| 70 / FM-R01-03 | 架构评审检查表 | [架构评审检查表](/outputs/technicalPlanning/templates#架构评审检查表) | 已提供初稿 / 合并引用 |
-| 71 / FM-R01-04 | 整改跟踪表 | [架构评审与整改记录](/outputs/technicalPlanning/templates#架构评审与整改记录) | 已提供初稿 / 合并引用 |
+| 65 / R-01 | 技术方案设计与评审流程（流程图 + 节点责任表 + 退回规则） | [技术方案编制流程图](/outputs/solution/preparation/flowchart)、[项目技术方案评审流程图](/outputs/solution/review/flowchart) | 已提供初稿 / 合并引用 |
+| 66 / WI-R01-01 | 技术方案编写指导书 | [技术方案编制流程图](/outputs/solution/preparation/flowchart)、[技术方案编制颗粒度标准](/outputs/solution/preparation/granularity-standard) | 已提供初稿 / 合并引用 |
+| 67 / WI-R01-02 | 架构评审作业指导书 | [架构设计与评审流程](/outputs/technicalPlanning/architecture/flowchart) | 已提供初稿 / 合并引用 |
+| 68 / FM-R01-01 | 技术方案（含架构图） | [技术方案模板](/outputs/solution/preparation/design-template)、[架构方案说明书](/outputs/technicalPlanning/architecture/design-template) | 已提供初稿 / 合并引用 |
+| 69 / FM-R01-02 | 技术选型对比表 | [技术选型对比与评审记录](/outputs/technicalPlanning/roadmap/selection-standard#技术选型对比与评审记录) | 已提供初稿 / 合并引用 |
+| 70 / FM-R01-03 | 架构评审检查表 | [架构评审检查表](/outputs/technicalPlanning/architecture/review-checklist) | 已提供初稿 / 合并引用 |
+| 71 / FM-R01-04 | 整改跟踪表 | [架构评审与整改记录](/outputs/technicalPlanning/architecture/review-template) | 已提供初稿 / 合并引用 |
 
 ### ② 开发实现
 
 | 原表行号 / 编号 | 原文件名称 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
-| 72 / R-02 | 开发实现与自测流程（流程图 + 节点责任表 + 退回规则） | [开发任务分解与排期流程](/outputs/development/planning)、[编码与自测流程](/outputs/development/coding)、[代码评审与合入流程](/outputs/development/review) | 已提供初稿 / 合并引用 |
+| 72 / R-02 | 开发实现与自测流程（流程图 + 节点责任表 + 退回规则） | [任务分解与排期流程](/outputs/resources/scheduling/flowchart)、[编码与自测流程图](/outputs/development/coding/flowchart)、[代码评审与合入流程图](/outputs/development/review/flowchart) | 已提供初稿 / 合并引用 |
 | 73 / WI-R02-01 | 编码规范（分技术栈） | [前端开发标准](/frontend/standards/)、[后端Java开发标准](/backend/standards/) | 复用现有 |
-| 74 / WI-R02-02 | 代码评审作业指导书 | [代码评审与合入流程](/outputs/development/review) | 已提供初稿 / 合并引用 |
-| 75 / WI-R02-03 | 单元测试指导书 | [单元测试](/backend/standards/unit-testing)、[单元测试怎么执行](/outputs/development/coding#单元测试怎么执行) | 已提供初稿 / 合并引用 |
-| 76 / FM-R02-01 | 开发任务分解表 | [任务分解与排期表](/outputs/development/templates#任务分解与排期表) | 已提供初稿 / 合并引用 |
-| 77 / FM-R02-02 | 编码自检清单 | [提交前自测检查表](/outputs/development/templates#提交前自测检查表) | 已提供初稿 / 合并引用 |
-| 78 / FM-R02-03 | 代码评审记录（MR 模板） | [代码评审记录与检查表](/outputs/development/templates#代码评审记录与检查表) | 已提供初稿 / 合并引用 |
+| 74 / WI-R02-02 | 代码评审作业指导书 | [代码评审与合入流程图](/outputs/development/review/flowchart) | 已提供初稿 / 合并引用 |
+| 75 / WI-R02-03 | 单元测试指导书 | [后端单元测试标准](/backend/standards/unit-testing)、[单元测试编写规范](/outputs/development/coding/unit-testing-standard) | 已提供初稿 / 合并引用 |
+| 76 / FM-R02-01 | 开发任务分解表 | [任务分解与排期表](/outputs/resources/scheduling/schedule-template) | 独立页面 |
+| 77 / FM-R02-02 | 编码自检清单 | [提交前自测检查表](/outputs/development/coding/self-test-checklist) | 独立页面 |
+| 78 / FM-R02-03 | 代码评审记录（MR 模板） | [评审意见记录模板](/outputs/development/review/record-template) | 独立页面 |
 
 ### ③ 测试与质量保障
 
@@ -206,13 +226,13 @@
 
 | 原表行号 / 编号 | 原文件名称 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
-| 95 / R-05 | 技术标准与架构治理流程（流程图 + 节点责任表 + 退回规则） | [技术规范制定与发布流程](/outputs/standards/publishing)、[技术规范执行检查流程](/outputs/standards/execution)、[架构设计与评审流程](/outputs/technicalPlanning/architecture-review) | 已提供初稿 / 合并引用 |
-| 96 / WI-R05-01 | 架构设计规范 | [架构基线与技术债分级标准](/outputs/technicalPlanning/architecture-standard) | 已提供初稿 / 合并引用 |
-| 97 / WI-R05-02 | 技术选型准入标准 | [技术选型准入与退出标准](/outputs/technicalPlanning/selection-standard) | 已提供初稿 / 合并引用 |
-| 98 / WI-R05-03 | 技术文档规范 | [技术文档规范](/outputs/standards/document-standard) | 已提供初稿 / 合并引用 |
-| 99 / FM-R05-01 | 技术债登记表 | [技术债登记表](/outputs/technicalPlanning/templates#技术债登记表) | 已提供初稿 / 合并引用 |
-| 100 / FM-R05-02 | 标准符合性检查表 | [代码规范与标准符合性检查表](/outputs/standards/templates#代码规范与标准符合性检查表) | 已提供初稿 / 合并引用 |
-| 101 / FM-R05-03 | 技术选型评审记录 | [技术选型对比与评审记录](/outputs/technicalPlanning/templates#技术选型对比与评审记录) | 已提供初稿 / 合并引用 |
+| 95 / R-05 | 技术标准与架构治理流程（流程图 + 节点责任表 + 退回规则） | [技术规范制定与发布流程](/outputs/technicalPlanning/standards-publishing/flowchart)、[技术规范执行检查流程](/outputs/technicalPlanning/standards-execution/flowchart)、[架构设计与评审流程](/outputs/technicalPlanning/architecture/flowchart) | 已提供初稿 / 合并引用 |
+| 96 / WI-R05-01 | 架构设计规范 | [架构基线与技术债分级标准](/outputs/technicalPlanning/architecture/baseline-standard) | 已提供初稿 / 合并引用 |
+| 97 / WI-R05-02 | 技术选型准入标准 | [技术选型准入与退出标准](/outputs/technicalPlanning/roadmap/selection-standard) | 已提供初稿 / 合并引用 |
+| 98 / WI-R05-03 | 技术文档规范 | [技术文档规范](/outputs/technicalAssets/knowledge/standard) | 已提供初稿 / 合并引用 |
+| 99 / FM-R05-01 | 技术债登记表 | [技术债登记与整改计划表](/outputs/technicalPlanning/architecture/debt-template) | 独立页面 |
+| 100 / FM-R05-02 | 标准符合性检查表 | [代码规范检查表](/outputs/technicalPlanning/standards-execution/code-checklist) | 独立页面 |
+| 101 / FM-R05-03 | 技术选型评审记录 | [技术选型对比与评审记录](/outputs/technicalPlanning/roadmap/selection-standard#技术选型对比与评审记录) | 已提供初稿 / 合并引用 |
 
 ### ⑥ 能力建设与新技术
 
@@ -230,13 +250,13 @@
 
 | 原表行号 / 编号 | 原文件名称 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
-| 109 / R-07 | 产能测算与外包协同流程（流程图 + 节点责任表 + 退回规则） | [人月测算与资源调配流程](/outputs/resources/allocation)、[外包协同与交付检查流程](/outputs/resources/outsourcing)、[项目结算评价流程](/outputs/resources/settlement) | 已提供初稿 / 合并引用 |
-| 110 / WI-R07-01 | 人月测算作业指导书（标准工时） | [人月单价与工时定额标准（待确认稿）](/outputs/resources/estimation-standard) | 已提供初稿 / 合并引用 |
+| 109 / R-07 | 产能测算与外包协同流程（流程图 + 节点责任表 + 退回规则） | [人月测算与资源调配流程](/outputs/resources/allocation/flowchart)、[外包协同与交付检查流程](/outputs/resources/outsourcing)、[项目结算评价流程](/outputs/resources/settlement/flowchart) | 已提供初稿 / 合并引用 |
+| 110 / WI-R07-01 | 人月测算作业指导书（标准工时） | [人月单价与工时定额标准](/outputs/resources/allocation/rate-standard) | 已提供初稿 / 合并引用 |
 | 111 / WI-R07-02 | 外包管理作业指导书 | [外包协同与交付检查流程](/outputs/resources/outsourcing) | 已提供初稿 / 合并引用 |
-| 112 / FM-R07-01 | 人月测算表 | [人月测算表](/outputs/resources/templates#人月测算表) | 已提供初稿 / 合并引用 |
-| 113 / FM-R07-02 | 产能负荷表 | [产能负荷表](/outputs/resources/templates#产能负荷表) | 已提供初稿 / 合并引用 |
-| 114 / FM-R07-03 | 外包评价表 | [外包评价表](/outputs/resources/templates#外包评价表) | 已提供初稿 / 合并引用 |
-| 115 / FM-R07-04 | 外包结算单 | [外包结算单](/outputs/resources/templates#外包结算单) | 已提供初稿 / 合并引用 |
+| 112 / FM-R07-01 | 人月测算表 | [人月测算表](/outputs/resources/allocation/effort-template) | 独立页面 |
+| 113 / FM-R07-02 | 产能负荷表 | [研发人员资源分配表](/outputs/resources/allocation/allocation-template) | 独立页面 |
+| 114 / FM-R07-03 | 外包评价表 | [外包评价表](/outputs/resources/outsourcing-templates#外包评价表) | 已提供初稿 / 合并引用 |
+| 115 / FM-R07-04 | 外包结算单 | [外包结算单](/outputs/resources/outsourcing-templates#外包结算单) | 已提供初稿 / 合并引用 |
 
 ## 重点合并说明
 

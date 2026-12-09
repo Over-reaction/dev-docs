@@ -1,4 +1,4 @@
-# 项目技术方案
+# 需求分析与技术方案
 
 ## 版本信息
 
@@ -8,19 +8,49 @@
 
 ## 职责说明
 
-依据需求文档输出技术方案与架构，支撑项目需求实现。
+参与业务需求分析，评估技术可行性、开发工作量和技术风险，输出技术实现方案，确保需求具备可实施性。
+
+新增需求、优化和 BUG 的登记入口及客户确认沿用[现有工作流程](/workflow/)。本模块说明各阶段应核对的内容和需要交付的材料。
 
 ## 快速导航
 
-| 流程 | 主要内容 |
-| --- | --- |
-| [技术方案编制流程](/outputs/solution/preparation) | 核对需求，说明前后端实现和接口约定 |
-| [项目技术方案评审流程](/outputs/solution/review) | 检查实现方法、处理评审问题并确认通过版本 |
+### 需求受理与分级流程
 
-## 标准与表单
+- [需求受理与分级流程图](/outputs/solution/intake/flowchart)
+- [需求登记与受理单](/outputs/solution/intake/intake-template)
+- [需求分类与优先级判定标准](/outputs/solution/intake/priority-standard)
+- [需求受理检查表](/outputs/solution/intake/intake-checklist)
 
-| 文档 | 主要内容 |
-| --- | --- |
-| [技术方案编制颗粒度标准](/outputs/solution/preparation#技术方案编制颗粒度标准) | 按可独立实现和验收的功能组织方案 |
-| [方案评审通过与整改闭环标准](/outputs/solution/acceptance-standard) | 判断方案是否可实施、问题是否已复查关闭 |
-| [项目技术方案与评审模板](/outputs/solution/templates) | 方案、接口设计说明、检查表及整改记录 |
+### 需求分析与确认流程
+
+- [需求分析与确认流程图](/outputs/solution/analysis/flowchart)
+- [需求分析说明书模板](/outputs/solution/analysis/analysis-template)
+- [需求确认记录表](/outputs/solution/analysis/confirmation-template)
+- [需求完整性与可实施性标准](/outputs/solution/analysis/readiness-standard)
+
+### 需求变更管理流程
+
+- [需求变更管理流程图](/outputs/solution/change/flowchart)
+- [需求变更申请单](/outputs/solution/change/request-template)
+- [需求变更影响评估标准](/outputs/solution/change/impact-standard)
+- [需求变更记录表](/outputs/solution/change/record-template)
+
+### 技术可行性评估流程
+
+- [技术可行性评估流程图](/outputs/solution/feasibility/flowchart)
+- [技术可行性评估报告](/outputs/solution/feasibility/report-template)
+- [技术风险评估与判定标准](/outputs/solution/feasibility/risk-standard)
+
+### 技术方案编制流程
+
+- [技术方案编制流程图](/outputs/solution/preparation/flowchart)
+- [技术方案模板](/outputs/solution/preparation/design-template)
+- [接口设计说明模板](/outputs/solution/preparation/interface-template)
+- [技术方案编制颗粒度标准](/outputs/solution/preparation/granularity-standard)
+
+### 项目技术方案评审流程
+
+- [项目技术方案评审流程图](/outputs/solution/review/flowchart)
+- [方案评审记录表](/outputs/solution/review/record-template)
+- [方案评审通过与整改闭环标准](/outputs/solution/review/acceptance-standard)
+- [技术方案评审检查表](/outputs/solution/review/review-checklist)

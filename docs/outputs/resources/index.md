@@ -1,4 +1,4 @@
-# 产能与结算
+# 项目研发与进度管理
 
 ## 版本信息
 
@@ -8,19 +8,54 @@
 
 ## 职责说明
 
-负责人月测算、资源调配与结算评价。
+制定研发计划、任务拆分、人员分配、工时测算、进度跟踪及研发风险管理，确保研发任务按期完成。
 
 ## 快速导航
 
-| 流程 | 主要内容 |
-| --- | --- |
-| [人月测算与资源调配流程](/outputs/resources/allocation) | 核对工作量、可用时间和任务冲突，协调分工 |
-| [外包协同与交付检查流程](/outputs/resources/outsourcing) | 对已确认外部协作核对任务、交付和接手条件 |
-| [项目结算评价流程](/outputs/resources/settlement) | 按约定范围、验收、实际投入及合同依据核对结算 |
+### 项目立项与研发计划流程
 
-## 标准与表单
+- [项目立项与研发计划流程图](/outputs/resources/project-planning/flowchart)
+- [项目研发计划表](/outputs/resources/project-planning/plan-template)
+- [项目里程碑计划表](/outputs/resources/project-planning/milestone-template)
+- [项目研发计划编制标准](/outputs/resources/project-planning/planning-standard)
 
-| 文档 | 主要内容 |
-| --- | --- |
-| [人月单价与工时定额标准](/outputs/resources/estimation-standard) | 工时、人月及计价方法，未定参数保留待确认 |
-| [资源测算与结算表](/outputs/resources/templates) | 人月测算、产能负荷、项目结算及外包评价结算 |
+### 任务分解与排期流程
+
+- [任务分解与排期流程图](/outputs/resources/scheduling/flowchart)
+- [任务分解与排期表](/outputs/resources/scheduling/schedule-template)
+- [任务颗粒度与工时估算标准](/outputs/resources/scheduling/estimation-standard)
+
+### 人月测算与资源调配流程
+
+- [人月测算与资源调配流程图](/outputs/resources/allocation/flowchart)
+- [人月测算表](/outputs/resources/allocation/effort-template)
+- [人月单价与工时定额标准](/outputs/resources/allocation/rate-standard)
+- [研发人员资源分配表](/outputs/resources/allocation/allocation-template)
+- [资源调配与产能评估标准](/outputs/resources/allocation/capacity-standard)
+
+### 项目进度与风险管理流程
+
+- [项目进度与风险管理流程图](/outputs/resources/progress/flowchart)
+- [项目进度跟踪表](/outputs/resources/progress/progress-template)
+- [项目风险与问题跟踪表](/outputs/resources/progress/risk-template)
+- [项目进度偏差与预警标准](/outputs/resources/progress/warning-standard)
+
+### 项目结算评价流程
+
+- [项目结算评价流程图](/outputs/resources/settlement/flowchart)
+- [项目结算单](/outputs/resources/settlement/settlement-template)
+- [结算评价与偏差判定标准](/outputs/resources/settlement/variance-standard)
+- [项目研发成本分析表](/outputs/resources/settlement/cost-template)
+
+### 项目验收与关闭流程
+
+- [项目验收与关闭流程图](/outputs/resources/closure/flowchart)
+- [项目验收确认单](/outputs/resources/closure/acceptance-template)
+- [项目结项报告](/outputs/resources/closure/closeout-template)
+- [项目验收与结项判定标准](/outputs/resources/closure/closure-standard)
+
+## 外包协同资料
+
+- [外包协同与交付检查流程](/outputs/resources/outsourcing)
+- [外包评价表](/outputs/resources/outsourcing-templates#外包评价表)
+- [外包结算单](/outputs/resources/outsourcing-templates#外包结算单)

@@ -6,7 +6,7 @@ const scene = JSON.parse(sceneSource);
 
 # 测试执行与缺陷管理流程
 
-研发提交明确版本和[自测记录](/outputs/development/templates#提交前自测检查表)后，测试执行人核对环境、范围及已知问题，再按用例执行。BUG 修复继续沿用[问题登记、前后端定责、研发修复及产品复测](/workflow/bug)的职责。
+研发提交明确版本和[自测记录](/outputs/development/coding/self-test-checklist)后，测试执行人核对环境、范围及已知问题，再按用例执行。BUG 修复继续沿用[问题登记、前后端定责、研发修复及产品复测](/workflow/bug)的职责。
 
 <ExcalidrawViewer :scene="scene" />
 

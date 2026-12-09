@@ -1,4 +1,4 @@
-# 技术规划与架构演进
+# 技术规划与架构治理
 
 ## 版本信息
 
@@ -8,19 +8,36 @@
 
 ## 职责说明
 
-定年度技术路线与选型边界，处理技术债，避免系统越做越难改。
+制定技术发展规划、技术路线和架构标准，负责技术选型、架构演进、技术规范建设及技术债治理。
 
 ## 快速导航
 
-| 流程 | 主要内容 |
-| --- | --- |
-| [技术路线规划流程](/outputs/technicalPlanning/flowchart) | 明确技术方向、验证方案、安排实施并检查效果 |
-| [架构设计与评审流程](/outputs/technicalPlanning/architecture-review) | 核对模块、数据与部署关系，形成架构基线 |
+### 技术路线规划流程
 
-## 标准与表单
+- [技术路线规划流程图](/outputs/technicalPlanning/roadmap/flowchart)
+- [技术路线规划书模板](/outputs/technicalPlanning/roadmap/roadmap-template)
+- [技术选型准入与退出标准](/outputs/technicalPlanning/roadmap/selection-standard)
+- [技术路线评估与调整标准](/outputs/technicalPlanning/roadmap/evaluation-standard)
 
-| 文档 | 主要内容 |
-| --- | --- |
-| [技术选型准入与退出标准](/outputs/technicalPlanning/selection-standard) | 技术引入、替换和退出的检查依据 |
-| [架构基线与技术债分级标准](/outputs/technicalPlanning/architecture-standard) | 基线内容、技术债记录和处理顺序 |
-| [技术规划与架构模板](/outputs/technicalPlanning/templates) | 路线规划、选型对比、架构方案、评审及技术债记录 |
+### 架构设计与评审流程
+
+- [架构设计与评审流程图](/outputs/technicalPlanning/architecture/flowchart)
+- [架构方案说明书模板](/outputs/technicalPlanning/architecture/design-template)
+- [架构评审记录表](/outputs/technicalPlanning/architecture/review-template)
+- [架构基线与技术债分级标准](/outputs/technicalPlanning/architecture/baseline-standard)
+- [技术债登记与整改计划表](/outputs/technicalPlanning/architecture/debt-template)
+- [架构评审检查表](/outputs/technicalPlanning/architecture/review-checklist)
+
+### 技术规范制定与发布流程
+
+- [技术规范制定与发布流程图](/outputs/technicalPlanning/standards-publishing/flowchart)
+- [技术规范文件模板](/outputs/technicalPlanning/standards-publishing/document-template)
+- [规范发布前评审检查表](/outputs/technicalPlanning/standards-publishing/release-checklist)
+- [技术规范版本管理与废止标准](/outputs/technicalPlanning/standards-publishing/version-standard)
+
+### 技术规范执行检查流程
+
+- [技术规范执行检查流程图](/outputs/technicalPlanning/standards-execution/flowchart)
+- [规范执行检查频次与判定标准](/outputs/technicalPlanning/standards-execution/inspection-standard)
+- [代码规范检查表](/outputs/technicalPlanning/standards-execution/code-checklist)
+- [规范执行问题整改记录表](/outputs/technicalPlanning/standards-execution/rectification-template)

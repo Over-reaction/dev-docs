@@ -1,6 +1,6 @@
 # 技术引入准入门槛
 
-预研结果用于正式项目之前，先按[技术选型准入标准](/outputs/technicalPlanning/selection-standard)检查，再核对以下实际接入条件。
+预研结果用于正式项目之前，先按[技术选型准入标准](/outputs/technicalPlanning/roadmap/selection-standard)检查，再核对以下实际接入条件。
 
 | 条件 | 可以检查的依据 |
 | --- | --- |
@@ -14,4 +14,4 @@
 
 公司统一的性能提升比例、最低收益、最大试用周期及最终引入权限待确认。本稿不设打分线；量化验证目标取自该项目已确认的要求，缺少目标时先补确认再作达标结论。
 
-验证记录使用[预研报告](/outputs/capability/templates#预研评估报告)，选型比较和正式确认可直接引用[选型记录](/outputs/technicalPlanning/templates#技术选型对比与评审记录)，不重复填两份结论。
+验证记录使用[预研报告](/outputs/capability/templates#预研评估报告)，选型比较和正式确认可直接引用[选型记录](/outputs/technicalPlanning/roadmap/selection-standard#技术选型对比与评审记录)，不重复填两份结论。

@@ -168,6 +168,266 @@ export default defineConfig({
       ],
       "/outputs/": [
         {
+          text: "研发体系 V1.0",
+          link: outputsPath,
+          collapsed: false,
+          items: [
+            { text: "使用与模块导航", link: "/outputs/rd-management" },
+            { text: "清单逐项对照", link: "/outputs/coverage" },
+            { text: "待确认事项", link: "/outputs/confirmations" },
+            { text: "交付说明", link: "/outputs/delivery" },
+          ],
+        },
+        {
+          text: "技术规划与架构治理",
+          link: "/outputs/technicalPlanning/",
+          collapsed: true,
+          items: [
+            {
+              text: "技术路线规划流程",
+              collapsed: true,
+              items: [
+                { text: "技术路线规划流程图", link: "/outputs/technicalPlanning/roadmap/flowchart" },
+                { text: "技术路线规划书模板", link: "/outputs/technicalPlanning/roadmap/roadmap-template" },
+                { text: "技术选型准入与退出标准", link: "/outputs/technicalPlanning/roadmap/selection-standard" },
+                { text: "技术路线评估与调整标准", link: "/outputs/technicalPlanning/roadmap/evaluation-standard" },
+              ],
+            },
+            {
+              text: "架构设计与评审流程",
+              collapsed: true,
+              items: [
+                { text: "架构设计与评审流程图", link: "/outputs/technicalPlanning/architecture/flowchart" },
+                { text: "架构方案说明书模板", link: "/outputs/technicalPlanning/architecture/design-template" },
+                { text: "架构评审记录表", link: "/outputs/technicalPlanning/architecture/review-template" },
+                { text: "架构基线与技术债分级标准", link: "/outputs/technicalPlanning/architecture/baseline-standard" },
+                { text: "技术债登记与整改计划表", link: "/outputs/technicalPlanning/architecture/debt-template" },
+                { text: "架构评审检查表", link: "/outputs/technicalPlanning/architecture/review-checklist" },
+              ],
+            },
+            {
+              text: "技术规范制定与发布流程",
+              collapsed: true,
+              items: [
+                { text: "技术规范制定与发布流程图", link: "/outputs/technicalPlanning/standards-publishing/flowchart" },
+                { text: "技术规范文件模板", link: "/outputs/technicalPlanning/standards-publishing/document-template" },
+                { text: "规范发布前评审检查表", link: "/outputs/technicalPlanning/standards-publishing/release-checklist" },
+                { text: "技术规范版本管理与废止标准", link: "/outputs/technicalPlanning/standards-publishing/version-standard" },
+              ],
+            },
+            {
+              text: "技术规范执行检查流程",
+              collapsed: true,
+              items: [
+                { text: "技术规范执行检查流程图", link: "/outputs/technicalPlanning/standards-execution/flowchart" },
+                { text: "规范执行检查频次与判定标准", link: "/outputs/technicalPlanning/standards-execution/inspection-standard" },
+                { text: "代码规范检查表", link: "/outputs/technicalPlanning/standards-execution/code-checklist" },
+                { text: "规范执行问题整改记录表", link: "/outputs/technicalPlanning/standards-execution/rectification-template" },
+              ],
+            },
+          ],
+        },
+        {
+          text: "需求分析与技术方案",
+          link: "/outputs/solution/",
+          collapsed: true,
+          items: [
+            {
+              text: "需求受理与分级流程",
+              collapsed: true,
+              items: [
+                { text: "需求受理与分级流程图", link: "/outputs/solution/intake/flowchart" },
+                { text: "需求登记与受理单", link: "/outputs/solution/intake/intake-template" },
+                { text: "需求分类与优先级判定标准", link: "/outputs/solution/intake/priority-standard" },
+                { text: "需求受理检查表", link: "/outputs/solution/intake/intake-checklist" },
+              ],
+            },
+            {
+              text: "需求分析与确认流程",
+              collapsed: true,
+              items: [
+                { text: "需求分析与确认流程图", link: "/outputs/solution/analysis/flowchart" },
+                { text: "需求分析说明书模板", link: "/outputs/solution/analysis/analysis-template" },
+                { text: "需求确认记录表", link: "/outputs/solution/analysis/confirmation-template" },
+                { text: "需求完整性与可实施性标准", link: "/outputs/solution/analysis/readiness-standard" },
+              ],
+            },
+            {
+              text: "需求变更管理流程",
+              collapsed: true,
+              items: [
+                { text: "需求变更管理流程图", link: "/outputs/solution/change/flowchart" },
+                { text: "需求变更申请单", link: "/outputs/solution/change/request-template" },
+                { text: "需求变更影响评估标准", link: "/outputs/solution/change/impact-standard" },
+                { text: "需求变更记录表", link: "/outputs/solution/change/record-template" },
+              ],
+            },
+            {
+              text: "技术可行性评估流程",
+              collapsed: true,
+              items: [
+                { text: "技术可行性评估流程图", link: "/outputs/solution/feasibility/flowchart" },
+                { text: "技术可行性评估报告", link: "/outputs/solution/feasibility/report-template" },
+                { text: "技术风险评估与判定标准", link: "/outputs/solution/feasibility/risk-standard" },
+              ],
+            },
+            {
+              text: "技术方案编制流程",
+              collapsed: true,
+              items: [
+                { text: "技术方案编制流程图", link: "/outputs/solution/preparation/flowchart" },
+                { text: "技术方案模板", link: "/outputs/solution/preparation/design-template" },
+                { text: "接口设计说明模板", link: "/outputs/solution/preparation/interface-template" },
+                { text: "技术方案编制颗粒度标准", link: "/outputs/solution/preparation/granularity-standard" },
+              ],
+            },
+            {
+              text: "项目技术方案评审流程",
+              collapsed: true,
+              items: [
+                { text: "项目技术方案评审流程图", link: "/outputs/solution/review/flowchart" },
+                { text: "方案评审记录表", link: "/outputs/solution/review/record-template" },
+                { text: "方案评审通过与整改闭环标准", link: "/outputs/solution/review/acceptance-standard" },
+                { text: "技术方案评审检查表", link: "/outputs/solution/review/review-checklist" },
+              ],
+            },
+          ],
+        },
+        {
+          text: "软件设计与研发实现",
+          link: "/outputs/development/",
+          collapsed: true,
+          items: [
+            {
+              text: "软件详细设计流程",
+              collapsed: true,
+              items: [
+                { text: "软件详细设计流程图", link: "/outputs/development/detailed-design/flowchart" },
+                { text: "软件详细设计说明书", link: "/outputs/development/detailed-design/design-template" },
+                { text: "软件模块与代码结构设计规范", link: "/outputs/development/detailed-design/structure-standard" },
+                { text: "接口开发与异常处理规范", link: "/outputs/development/detailed-design/interface-standard" },
+              ],
+            },
+            {
+              text: "数据库设计与评审流程",
+              collapsed: true,
+              items: [
+                { text: "数据库设计与评审流程图", link: "/outputs/development/database-design/flowchart" },
+                { text: "数据库设计说明书", link: "/outputs/development/database-design/design-template" },
+                { text: "数据库表结构设计规范", link: "/outputs/development/database-design/schema-standard" },
+                { text: "数据库设计评审检查表", link: "/outputs/development/database-design/review-checklist" },
+              ],
+            },
+            {
+              text: "编码与自测流程",
+              collapsed: true,
+              items: [
+                { text: "编码与自测流程图", link: "/outputs/development/coding/flowchart" },
+                { text: "提交前自测检查表", link: "/outputs/development/coding/self-test-checklist" },
+                { text: "自测通过判定标准", link: "/outputs/development/coding/self-test-standard" },
+                { text: "单元测试编写规范", link: "/outputs/development/coding/unit-testing-standard" },
+              ],
+            },
+            {
+              text: "代码评审与合入流程",
+              collapsed: true,
+              items: [
+                { text: "代码评审与合入流程图", link: "/outputs/development/review/flowchart" },
+                { text: "评审意见记录模板", link: "/outputs/development/review/record-template" },
+                { text: "代码评审通过与合入标准", link: "/outputs/development/review/merge-standard" },
+                { text: "代码评审检查表", link: "/outputs/development/review/review-checklist" },
+              ],
+            },
+            {
+              text: "SQL审核与执行流程",
+              collapsed: true,
+              items: [
+                { text: "SQL审核与执行流程图", link: "/outputs/development/sql/flowchart" },
+                { text: "数据库变更SQL申请单", link: "/outputs/development/sql/change-request-template" },
+                { text: "SQL编写与性能优化规范", link: "/outputs/development/sql/performance-standard" },
+                { text: "SQL上线前检查表", link: "/outputs/development/sql/release-checklist" },
+              ],
+            },
+            {
+              text: "软件集成与联调流程",
+              collapsed: true,
+              items: [
+                { text: "软件集成与联调流程图", link: "/outputs/development/integration/flowchart" },
+                { text: "系统集成联调记录表", link: "/outputs/development/integration/record-template" },
+                { text: "接口联调与集成通过标准", link: "/outputs/development/integration/acceptance-standard" },
+                { text: "系统集成检查表", link: "/outputs/development/integration/integration-checklist" },
+              ],
+            },
+          ],
+        },
+        {
+          text: "项目研发与进度管理",
+          link: "/outputs/resources/",
+          collapsed: true,
+          items: [
+            {
+              text: "项目立项与研发计划流程",
+              collapsed: true,
+              items: [
+                { text: "项目立项与研发计划流程图", link: "/outputs/resources/project-planning/flowchart" },
+                { text: "项目研发计划表", link: "/outputs/resources/project-planning/plan-template" },
+                { text: "项目里程碑计划表", link: "/outputs/resources/project-planning/milestone-template" },
+                { text: "项目研发计划编制标准", link: "/outputs/resources/project-planning/planning-standard" },
+              ],
+            },
+            {
+              text: "任务分解与排期流程",
+              collapsed: true,
+              items: [
+                { text: "任务分解与排期流程图", link: "/outputs/resources/scheduling/flowchart" },
+                { text: "任务分解与排期表", link: "/outputs/resources/scheduling/schedule-template" },
+                { text: "任务颗粒度与工时估算标准", link: "/outputs/resources/scheduling/estimation-standard" },
+              ],
+            },
+            {
+              text: "人月测算与资源调配流程",
+              collapsed: true,
+              items: [
+                { text: "人月测算与资源调配流程图", link: "/outputs/resources/allocation/flowchart" },
+                { text: "人月测算表", link: "/outputs/resources/allocation/effort-template" },
+                { text: "人月单价与工时定额标准", link: "/outputs/resources/allocation/rate-standard" },
+                { text: "研发人员资源分配表", link: "/outputs/resources/allocation/allocation-template" },
+                { text: "资源调配与产能评估标准", link: "/outputs/resources/allocation/capacity-standard" },
+              ],
+            },
+            {
+              text: "项目进度与风险管理流程",
+              collapsed: true,
+              items: [
+                { text: "项目进度与风险管理流程图", link: "/outputs/resources/progress/flowchart" },
+                { text: "项目进度跟踪表", link: "/outputs/resources/progress/progress-template" },
+                { text: "项目风险与问题跟踪表", link: "/outputs/resources/progress/risk-template" },
+                { text: "项目进度偏差与预警标准", link: "/outputs/resources/progress/warning-standard" },
+              ],
+            },
+            {
+              text: "项目结算评价流程",
+              collapsed: true,
+              items: [
+                { text: "项目结算评价流程图", link: "/outputs/resources/settlement/flowchart" },
+                { text: "项目结算单", link: "/outputs/resources/settlement/settlement-template" },
+                { text: "结算评价与偏差判定标准", link: "/outputs/resources/settlement/variance-standard" },
+                { text: "项目研发成本分析表", link: "/outputs/resources/settlement/cost-template" },
+              ],
+            },
+            {
+              text: "项目验收与关闭流程",
+              collapsed: true,
+              items: [
+                { text: "项目验收与关闭流程图", link: "/outputs/resources/closure/flowchart" },
+                { text: "项目验收确认单", link: "/outputs/resources/closure/acceptance-template" },
+                { text: "项目结项报告", link: "/outputs/resources/closure/closeout-template" },
+                { text: "项目验收与结项判定标准", link: "/outputs/resources/closure/closure-standard" },
+              ],
+            },
+          ],
+        },
+        {
           text: "技术资产与知识管理",
           link: technicalAssetsAndKnowledgePath,
           collapsed: true,
@@ -266,62 +526,6 @@ export default defineConfig({
                 },
               ],
             },
-          ],
-        },
-
-        {
-          text: "研发体系 V1.0",
-          link: outputsPath,
-          collapsed: false,
-          items: [
-            { text: "使用与模块导航", link: "/outputs/rd-management" },
-            { text: "清单逐项对照", link: "/outputs/coverage" },
-            { text: "待确认事项", link: "/outputs/confirmations" },
-            { text: "交付说明", link: "/outputs/delivery" },
-          ],
-        },
-        {
-          text: "技术规划与架构演进",
-          link: "/outputs/technicalPlanning/",
-          collapsed: true,
-          items: [
-            {
-              text: "技术路线规划流程图",
-              link: technicalPlanningPath,
-            },
-            {
-              text: "技术选型准入与退出",
-              link: "/outputs/technicalPlanning/selection-standard",
-            },
-            {
-              text: "架构设计与评审流程",
-              link: "/outputs/technicalPlanning/architecture-review",
-            },
-            {
-              text: "架构基线与技术债",
-              link: "/outputs/technicalPlanning/architecture-standard",
-            },
-            {
-              text: "规划与架构模板",
-              link: "/outputs/technicalPlanning/templates",
-            },
-          ],
-        },
-        {
-          text: "技术标准与规范",
-          link: "/outputs/standards/",
-          collapsed: true,
-          items: [
-            {
-              text: "规范制定与发布流程",
-              link: "/outputs/standards/publishing",
-            },
-            { text: "规范执行检查流程", link: "/outputs/standards/execution" },
-            {
-              text: "技术文档规范",
-              link: "/outputs/standards/document-standard",
-            },
-            { text: "规范模板与检查表", link: "/outputs/standards/templates" },
           ],
         },
         {
@@ -465,27 +669,6 @@ export default defineConfig({
               link: "/outputs/capability/admission-standard",
             },
             { text: "能力与预研模板", link: "/outputs/capability/templates" },
-          ],
-        },
-        {
-          text: "产能与结算",
-          link: "/outputs/resources/",
-          collapsed: true,
-          items: [
-            {
-              text: "人月测算与资源调配",
-              link: "/outputs/resources/allocation",
-            },
-            {
-              text: "人月单价与工时定额",
-              link: "/outputs/resources/estimation-standard",
-            },
-            {
-              text: "外包协同与交付检查",
-              link: "/outputs/resources/outsourcing",
-            },
-            { text: "项目结算评价流程", link: "/outputs/resources/settlement" },
-            { text: "资源测算与结算表", link: "/outputs/resources/templates" },
           ],
         },
       ],

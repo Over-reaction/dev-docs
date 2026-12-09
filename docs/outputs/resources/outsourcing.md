@@ -15,9 +15,9 @@ const scene = JSON.parse(sceneSource);
 | 明确任务 | 项目负责人和研发组长给出范围、交付物、依赖、验收方法及时间，不只给口头功能描述 |
 | 核对边界 | 明确内部对接人、合同依据、代码归属、保密及访问范围；未知条款先确认，不自行承诺 |
 | 安排协作 | 将外部交付关联原任务表，按项目已有节奏更新进度、风险和接口变化 |
-| 检查交付 | 内部研发核对源码、文档、测试及接手维护条件；适用的[代码评审](/outputs/development/review)、[测试](/outputs/testing/execution)和[交接](/outputs/release/handover)直接复用 |
-| 验收与评价 | 按约定验收，填写[外包评价](/outputs/resources/templates#外包评价表)，缺失项明确补交与复查 |
-| 核对结算 | 按合同及验收记录填写[外包结算](/outputs/resources/templates#外包结算单)，争议按原合同处理 |
+| 检查交付 | 内部研发核对源码、文档、测试及接手维护条件；适用的[代码评审](/outputs/development/review/flowchart)、[测试](/outputs/testing/execution)和[交接](/outputs/release/handover)直接复用 |
+| 验收与评价 | 按约定验收，填写[外包评价表](/outputs/resources/outsourcing-templates#外包评价表)，缺失项明确补交与复查 |
+| 核对结算 | 按合同及验收记录填写[外包结算单](/outputs/resources/outsourcing-templates#外包结算单)，争议按原合同处理 |
 
 不给外部人员超出任务所需的访问权限，交付结束后按既有权限管理方式处理账户和资料。不能因外包交付而省略内部功能、权限和数据验证。
 
