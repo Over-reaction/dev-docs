@@ -227,12 +227,12 @@ export default defineConfig({
           items: [
             {
               text: "技术人员分级评定流程",
-              link: "/outputs/teamAndInnovation/grade/",
+              link: "/outputs/teamAndInnovation/grade/flowchart",
               collapsed: false,
               items: [
                 {
-                  text: "分级评定流程说明",
-                  link: "/outputs/teamAndInnovation/grade/",
+                  text: "分级评定流程图",
+                  link: "/outputs/teamAndInnovation/grade/flowchart",
                 },
               ],
             },
