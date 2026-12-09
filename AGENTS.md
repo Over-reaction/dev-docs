@@ -31,6 +31,4 @@
 
 - 首次安装依赖时运行 `pnpm install --frozen-lockfile`。
 - 使用 `pnpm docs:dev` 查看开发预览。
-- 修改站点内容、导航或配置后，运行 `pnpm docs:build` 检查构建和站内链接。涉及页面布局或交互时，预览受影响页面。
-- 构建后可用 `pnpm docs:preview` 查看生产构建结果。
-- 当前 `pnpm test` 是占位脚本，站点变更使用 `pnpm docs:build` 验证。
+- 目前暂时不需要预览受影响页面

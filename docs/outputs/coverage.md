@@ -2,7 +2,7 @@
 
 来源：《产品研发部四级体系清单（产品部+研发部）》原工作簿。本次仅取研发部，原表未修改。两个工作表存在归并及名称差异，均保留原名称和行号核对；不因其中“使用说明”的编制顺序而将未确认制度当成已生效要求。
 
-“四级架构”第 72～154 行共 83 项；“文件台账”第 65～115 行共 51 项。合计 134 个来源条目，包含两表间的重复项，不能解释为 134 份独立文件。每项均指向现有文件、新增初稿或合并后的对应章节。流程正文引用配套流程图和表单。
+“四级架构”第 72～154 行共 83 项；“文件台账”第 65～115 行共 51 项。合计 134 个来源条目，包含两表间的重复项，不能解释为 134 份独立文件。每项均记录对应文档或处理方式。技术资产模块按当前精简范围执行，取消的独立材料在下表注明。
 
 模板和检查表按模块集中，填写时只复制需要的章节。原有流程图、编码标准等保持原文件；需要公司确定的数值及权限见[待确认事项](/outputs/confirmations)。
 
@@ -32,17 +32,19 @@
 | 84 | 【标准】规范执行检查频次与判定标准 | [技术规范执行检查流程](/outputs/standards/execution) | 已提供初稿 / 合并引用 |
 | 85 | 【检查表】代码规范检查表 | [代码规范与标准符合性检查表](/outputs/standards/templates#代码规范与标准符合性检查表) | 已提供初稿 / 合并引用 |
 
-### 复用与组件沉淀
+### 技术资产与知识管理
+
+原清单模块名为“复用与组件沉淀”，下表保留来源文件原名。现行模块适用于前端、后端及工程工具，保留两张流程图、分类与可复用性判定标准、技术资产说明文档模板、入库申请表及使用登记与反馈模板，入口为[资产识别与沉淀流程](/outputs/technicalAssets/asset/identification/flowchart)。技术资产资料归入 `asset/`，`knowledge/` 下新增[技术文档管理流程图](/outputs/technicalAssets/knowledge/document-management)，记录技术方案上传、审批及驳回整改的过程。
 
 | 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
-| 86 | 【流程图】组件识别与沉淀流程图 | [组件识别与沉淀流程](/outputs/component/identification/flowchart) | 复用现有 |
-| 87 | 【模板】组件说明文档模板 | [组件说明文档](/outputs/component/identification/template) | 复用现有 |
-| 88 | 【标准】可复用性判定标准 | [组件可复用性判定标准](/outputs/component/identification/standard) | 复用现有 |
-| 89 | 【流程图】组件入库与复用管理流程图 | [组件入库与复用管理流程](/outputs/component/repository/flowchart) | 复用现有 |
-| 90 | 【模板】组件入库申请单 | [组件入库申请模板](/outputs/component/repository/entryTemplate) | 复用现有 |
-| 91 | 【标准】组件版本与兼容性管理规范 | [组件版本与兼容性管理规范](/outputs/component/version-standard) | 已提供初稿 / 合并引用 |
-| 92 | 【检查表】组件质量准入检查表 | [组件质量准入检查表](/outputs/component/quality-checklist) | 已提供初稿 / 合并引用 |
+| 86 | 【流程图】组件识别与沉淀流程图 | [技术资产识别与沉淀流程](/outputs/technicalAssets/asset/identification/flowchart) | 保留流程图 |
+| 87 | 【模板】组件说明文档模板 | [技术资产说明文档模板](/outputs/technicalAssets/asset/identification/description-template) | 提供通用技术资产说明模板 |
+| 88 | 【标准】可复用性判定标准 | [技术资产分类与可复用性判定标准](/outputs/technicalAssets/asset/identification/standard) | 保留通用标准 |
+| 89 | 【流程图】组件入库与复用管理流程图 | [技术资产入库与复用管理流程](/outputs/technicalAssets/asset/repository/flowchart) | 保留流程图 |
+| 90 | 【模板】组件入库申请单 | [技术资产入库申请表](/outputs/technicalAssets/asset/repository/entry-template) | 仅保留入库申请信息 |
+| 91 | 【标准】组件版本与兼容性管理规范 | 不再单独保留 | 按当前精简范围删除独立规范 |
+| 92 | 【检查表】组件质量准入检查表 | 不再单独保留 | 按当前精简范围删除独立检查表 |
 
 ### 质量与效能度量
 

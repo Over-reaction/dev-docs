@@ -92,8 +92,9 @@ const outputsPath = "/outputs/";
 // 技术规划侧边栏的流程图入口。
 const technicalPlanningPath = "/outputs/technicalPlanning/flowchart";
 
-// 组件文档侧边栏分组保留总览页入口。
-const componentOutputsPath = "/outputs/component/";
+// 技术资产与知识管理分组默认进入技术资产识别与沉淀流程。
+const technicalAssetsAndKnowledgePath =
+  "/outputs/technicalAssets/asset/identification/flowchart";
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
@@ -223,47 +224,53 @@ export default defineConfig({
           ],
         },
         {
-          text: "复用与组件沉淀",
-          link: componentOutputsPath,
+          text: "技术资产与知识管理",
+          link: technicalAssetsAndKnowledgePath,
           collapsed: true,
           items: [
             {
-              text: "组件识别与沉淀流程",
+              text: "技术文档管理",
+              link: "/outputs/technicalAssets/knowledge/document-management",
               collapsed: false,
               items: [
                 {
-                  text: "流程图",
-                  link: "/outputs/component/identification/flowchart",
+                  text: "技术文档管理流程图",
+                  link: "/outputs/technicalAssets/knowledge/document-management",
                 },
                 {
-                  text: "组件说明文档模板",
-                  link: "/outputs/component/identification/template",
-                },
-                {
-                  text: "可复用性判定标准",
-                  link: "/outputs/component/identification/standard",
+                  text: "技术文档规范",
+                  link: "/outputs/technicalAssets/knowledge/standard",
                 },
               ],
             },
             {
-              text: "组件入库与复用管理流程",
+              text: "技术知识沉淀",
+              link: technicalAssetsAndKnowledgePath,
               collapsed: false,
               items: [
                 {
-                  text: "流程图",
-                  link: "/outputs/component/repository/flowchart",
+                  text: "技术资产识别流程图",
+                  link: "/outputs/technicalAssets/asset/identification/flowchart",
                 },
                 {
-                  text: "组件入库申请模板",
-                  link: "/outputs/component/repository/entryTemplate",
+                  text: "技术资产入库与复用流程图",
+                  link: "/outputs/technicalAssets/asset/repository/flowchart",
                 },
                 {
-                  text: "组件版本与兼容性",
-                  link: "/outputs/component/version-standard",
+                  text: "分类与可复用性判定标准",
+                  link: "/outputs/technicalAssets/asset/identification/standard",
                 },
                 {
-                  text: "组件质量准入检查表",
-                  link: "/outputs/component/quality-checklist",
+                  text: "技术资产说明文档模板",
+                  link: "/outputs/technicalAssets/asset/identification/description-template",
+                },
+                {
+                  text: "技术资产入库申请表",
+                  link: "/outputs/technicalAssets/asset/repository/entry-template",
+                },
+                {
+                  text: "技术资产使用登记与反馈模板",
+                  link: "/outputs/technicalAssets/asset/repository/usage-feedback-template",
                 },
               ],
             },

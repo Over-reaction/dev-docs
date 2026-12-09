@@ -24,12 +24,8 @@
     <ol class="role-lifeline__stages" role="list">
       <li v-for="(stage, index) in data.stages" :key="stage.id" class="role-lifeline__stage-item">
         <span class="role-lifeline__stage-number" aria-hidden="true">{{ String(index + 1).padStart(2, '0') }}</span>
-        <article
-          :id="stageId(stage)"
-          class="role-lifeline__stage"
-          :aria-labelledby="`${stageId(stage)}-title`"
-          tabindex="-1"
-        >
+        <article :id="stageId(stage)" class="role-lifeline__stage" :aria-labelledby="`${stageId(stage)}-title`"
+          tabindex="-1">
           <header class="role-lifeline__stage-header">
             <h2 :id="`${stageId(stage)}-title`" class="role-lifeline__stage-title">{{ stage.title }}</h2>
           </header>
@@ -46,12 +42,8 @@
               <h3 class="role-lifeline__section-title">查阅文档</h3>
               <ul class="role-lifeline__documents" role="list">
                 <li v-for="document in stage.documents" :key="document.url" class="role-lifeline__document">
-                  <DocumentLink
-                    class="role-lifeline__document-link"
-                    :name="document.title"
-                    :href="document.url"
-                    :title="document.reading === 'project' ? `按项目阅读：${document.purpose}` : document.purpose"
-                  />
+                  <DocumentLink class="role-lifeline__document-link" :name="document.title" :href="document.url"
+                    :title="document.reading === 'project' ? `按项目阅读：${document.purpose}` : document.purpose" />
                 </li>
               </ul>
             </section>
@@ -118,7 +110,7 @@ function stageId(stage) {
   gap: 4px 12px;
 }
 
-.role-lifeline__navigation-intro > strong {
+.role-lifeline__navigation-intro>strong {
   font-size: 15px;
   font-weight: 600;
 }
@@ -306,7 +298,7 @@ function stageId(stage) {
   list-style: none;
 }
 
-.role-lifeline__list > li {
+.role-lifeline__list>li {
   position: relative;
   margin: 0;
   padding-inline-start: 18px;
@@ -314,11 +306,11 @@ function stageId(stage) {
   overflow-wrap: anywhere;
 }
 
-.role-lifeline__list > li + li {
+.role-lifeline__list>li+li {
   margin-top: 8px;
 }
 
-.role-lifeline__list > li::before {
+.role-lifeline__list>li::before {
   position: absolute;
   top: 0.8em;
   inset-inline-start: 2px;
@@ -447,6 +439,7 @@ function stageId(stage) {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .role-lifeline__navigation-link,
   .role-lifeline__navigation-number {
     transition: none;
