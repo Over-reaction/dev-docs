@@ -1,0 +1,246 @@
+# 研发清单逐项对照
+
+来源：《产品研发部四级体系清单（产品部+研发部）》原工作簿。本次仅取研发部，原表未修改。两个工作表存在归并及名称差异，均保留原名称和行号核对；不因其中“使用说明”的编制顺序而将未确认制度当成已生效要求。
+
+“四级架构”第 72～154 行共 83 项；“文件台账”第 65～115 行共 51 项。合计 134 个来源条目，包含两表间的重复项，不能解释为 134 份独立文件。每项均指向现有文件、新增初稿或合并后的对应章节。流程正文引用配套流程图和表单。
+
+模板和检查表按模块集中，填写时只复制需要的章节。原有流程图、编码标准等保持原文件；需要公司确定的数值及权限见[待确认事项](/outputs/confirmations)。
+
+## 四级架构：研发部
+
+### 技术规划与架构演进
+
+| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 72 | 【流程图】技术路线规划流程图 | [技术路线规划流程](/outputs/technicalPlanning/roadmap) | 已提供初稿 / 合并引用 |
+| 73 | 【模板】技术路线规划书模板 | [技术路线规划书](/outputs/technicalPlanning/templates#技术路线规划书) | 已提供初稿 / 合并引用 |
+| 74 | 【标准】技术选型准入与退出标准 | [技术选型准入与退出标准](/outputs/technicalPlanning/selection-standard) | 已提供初稿 / 合并引用 |
+| 75 | 【流程图】架构设计与评审流程图 | [架构设计与评审流程](/outputs/technicalPlanning/architecture-review) | 已提供初稿 / 合并引用 |
+| 76 | 【模板】架构方案说明书模板 | [架构方案说明书](/outputs/technicalPlanning/templates#架构方案说明书) | 已提供初稿 / 合并引用 |
+| 77 | 【模板】架构评审记录表 | [架构评审与整改记录](/outputs/technicalPlanning/templates#架构评审与整改记录) | 已提供初稿 / 合并引用 |
+| 78 | 【标准】架构基线与技术债分级标准 | [架构基线与技术债分级标准](/outputs/technicalPlanning/architecture-standard) | 已提供初稿 / 合并引用 |
+| 79 | 【检查表】架构评审检查表 | [架构评审检查表](/outputs/technicalPlanning/templates#架构评审检查表) | 已提供初稿 / 合并引用 |
+
+### 技术标准与规范体系
+
+| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 80 | 【流程图】规范制定与发布流程图 | [技术规范制定与发布流程](/outputs/standards/publishing) | 已提供初稿 / 合并引用 |
+| 81 | 【模板】技术规范文件模板 | [技术规范文件模板](/outputs/standards/templates#技术规范文件模板) | 已提供初稿 / 合并引用 |
+| 82 | 【检查表】规范发布前评审检查表 | [规范发布前评审检查表](/outputs/standards/templates#规范发布前评审检查表) | 已提供初稿 / 合并引用 |
+| 83 | 【流程图】规范执行检查流程图 | [技术规范执行检查流程](/outputs/standards/execution) | 已提供初稿 / 合并引用 |
+| 84 | 【标准】规范执行检查频次与判定标准 | [技术规范执行检查流程](/outputs/standards/execution) | 已提供初稿 / 合并引用 |
+| 85 | 【检查表】代码规范检查表 | [代码规范与标准符合性检查表](/outputs/standards/templates#代码规范与标准符合性检查表) | 已提供初稿 / 合并引用 |
+
+### 复用与组件沉淀
+
+| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 86 | 【流程图】组件识别与沉淀流程图 | [组件识别与沉淀流程](/outputs/component/identification/flowchart) | 复用现有 |
+| 87 | 【模板】组件说明文档模板 | [组件说明文档](/outputs/component/identification/template) | 复用现有 |
+| 88 | 【标准】可复用性判定标准 | [组件可复用性判定标准](/outputs/component/identification/standard) | 复用现有 |
+| 89 | 【流程图】组件入库与复用管理流程图 | [组件入库与复用管理流程](/outputs/component/repository/flowchart) | 复用现有 |
+| 90 | 【模板】组件入库申请单 | [组件入库申请模板](/outputs/component/repository/entryTemplate) | 复用现有 |
+| 91 | 【标准】组件版本与兼容性管理规范 | [组件版本与兼容性管理规范](/outputs/component/version-standard) | 已提供初稿 / 合并引用 |
+| 92 | 【检查表】组件质量准入检查表 | [组件质量准入检查表](/outputs/component/quality-checklist) | 已提供初稿 / 合并引用 |
+
+### 质量与效能度量
+
+| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 93 | 【流程图】质量数据采集与统计流程图 | [质量数据采集与统计流程](/outputs/quality/collection) | 已提供初稿 / 合并引用 |
+| 94 | 【模板】缺陷与工时数据统计表 | [缺陷与工时数据统计表](/outputs/quality/templates#缺陷与工时数据统计表) | 已提供初稿 / 合并引用 |
+| 95 | 【标准】缺陷分级与统计口径 | [缺陷、工期、投入与返工统计口径](/outputs/quality/metric-standard) | 已提供初稿 / 合并引用 |
+| 96 | 【流程图】效能分析与改进流程图 | [效能分析与改进流程](/outputs/quality/improvement) | 已提供初稿 / 合并引用 |
+| 97 | 【模板】效能分析报告模板 | [效能分析报告](/outputs/quality/templates#效能分析报告) | 已提供初稿 / 合并引用 |
+| 98 | 【标准】效能指标基线与改进判定标准 | [改进怎样判定](/outputs/quality/improvement#改进怎样判定) | 已提供初稿 / 合并引用 |
+
+### 等保与信创合规适配
+
+| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 99 | 【流程图】等保测评与整改流程图 | [等保测评与整改流程](/outputs/compliance/rectification) | 已提供初稿 / 合并引用 |
+| 100 | 【模板】等保整改方案模板 | [等保整改方案](/outputs/compliance/templates#等保整改方案) | 已提供初稿 / 合并引用 |
+| 101 | 【检查表】等保测评项自查表 | [等保测评项自查表](/outputs/compliance/templates#等保测评项自查表) | 已提供初稿 / 合并引用 |
+| 102 | 【标准】整改优先级与闭环判定标准 | [整改优先级与闭环判定](/outputs/compliance/acceptance-standard#整改优先级与闭环判定) | 已提供初稿 / 合并引用 |
+| 103 | 【流程图】信创适配验证流程图 | [信创适配验证流程](/outputs/compliance/adaptation) | 已提供初稿 / 合并引用 |
+| 104 | 【检查表】信创软硬件适配验证清单 | [信创软硬件适配验证清单](/outputs/compliance/templates#信创软硬件适配验证清单) | 已提供初稿 / 合并引用 |
+| 105 | 【标准】适配通过判定标准 | [适配通过判定](/outputs/compliance/acceptance-standard#适配通过判定) | 已提供初稿 / 合并引用 |
+
+### 能力建设与梯队
+
+| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 106 | 【流程图】技术人员分级评定流程图 | [技术人员分级评定流程](/outputs/capability/assessment) | 已提供初稿 / 合并引用 |
+| 107 | 【模板】技术等级评定表 | [技术等级与能力评定表](/outputs/capability/templates#技术等级与能力评定表) | 已提供初稿 / 合并引用 |
+| 108 | 【标准】技术等级能力标准 | [技术等级能力标准（待确认稿）](/outputs/capability/capability-standard) | 已提供初稿 / 合并引用 |
+| 109 | 【流程图】新技术预研与引入流程图 | [新技术预研与引入流程](/outputs/capability/research) | 已提供初稿 / 合并引用 |
+| 110 | 【模板】预研评估报告模板 | [预研评估报告](/outputs/capability/templates#预研评估报告) | 已提供初稿 / 合并引用 |
+| 111 | 【标准】技术引入准入门槛 | [技术引入准入门槛](/outputs/capability/admission-standard) | 已提供初稿 / 合并引用 |
+
+### 产能结算
+
+| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 112 | 【流程图】人月测算与资源调配流程图 | [人月测算与资源调配流程](/outputs/resources/allocation) | 已提供初稿 / 合并引用 |
+| 113 | 【模板】人月测算表 | [人月测算表](/outputs/resources/templates#人月测算表) | 已提供初稿 / 合并引用 |
+| 114 | 【标准】人月单价与工时定额标准 | [人月单价与工时定额标准（待确认稿）](/outputs/resources/estimation-standard) | 已提供初稿 / 合并引用 |
+| 115 | 【流程图】项目结算评价流程图 | [项目结算评价流程](/outputs/resources/settlement) | 已提供初稿 / 合并引用 |
+| 116 | 【模板】项目结算单 | [项目结算单](/outputs/resources/templates#项目结算单) | 已提供初稿 / 合并引用 |
+| 117 | 【标准】结算评价与偏差判定标准 | [结算评价与偏差判定](/outputs/resources/settlement#结算评价与偏差判定) | 已提供初稿 / 合并引用 |
+
+### 技术方案与架构设计
+
+| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 118 | 【流程图】技术方案编制流程图 | [技术方案编制流程](/outputs/solution/preparation) | 已提供初稿 / 合并引用 |
+| 119 | 【模板】技术方案模板 | [技术方案模板](/outputs/solution/templates#技术方案模板) | 已提供初稿 / 合并引用 |
+| 120 | 【模板】接口设计说明模板 | [接口设计说明模板](/outputs/solution/templates#接口设计说明模板) | 已提供初稿 / 合并引用 |
+| 121 | 【标准】技术方案编制颗粒度标准 | [技术方案编制颗粒度标准](/outputs/solution/preparation#技术方案编制颗粒度标准) | 已提供初稿 / 合并引用 |
+| 122 | 【流程图】技术方案评审流程图 | [项目技术方案评审流程](/outputs/solution/review) | 已提供初稿 / 合并引用 |
+| 123 | 【模板】方案评审记录表 | [方案评审与整改记录](/outputs/solution/templates#方案评审与整改记录) | 已提供初稿 / 合并引用 |
+| 124 | 【标准】方案评审通过与整改闭环标准 | [方案评审通过与整改闭环标准](/outputs/solution/acceptance-standard) | 已提供初稿 / 合并引用 |
+| 125 | 【检查表】技术方案评审检查表 | [技术方案评审检查表](/outputs/solution/templates#技术方案评审检查表) | 已提供初稿 / 合并引用 |
+
+### 开发实现
+
+| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 126 | 【流程图】任务分解与排期流程图 | [开发任务分解与排期流程](/outputs/development/planning) | 已提供初稿 / 合并引用 |
+| 127 | 【模板】任务分解与排期表 | [任务分解与排期表](/outputs/development/templates#任务分解与排期表) | 已提供初稿 / 合并引用 |
+| 128 | 【标准】任务颗粒度与工时估算标准 | [任务颗粒度与工时估算标准](/outputs/development/estimation-standard) | 已提供初稿 / 合并引用 |
+| 129 | 【流程图】编码与自测流程图 | [编码与自测流程](/outputs/development/coding) | 已提供初稿 / 合并引用 |
+| 130 | 【检查表】提交前自测检查表 | [提交前自测检查表](/outputs/development/templates#提交前自测检查表) | 已提供初稿 / 合并引用 |
+| 131 | 【标准】自测通过判定标准 | [自测通过判定](/outputs/development/acceptance-standard#自测通过判定) | 已提供初稿 / 合并引用 |
+| 132 | 【流程图】代码评审与合入流程图 | [代码评审与合入流程](/outputs/development/review) | 已提供初稿 / 合并引用 |
+| 133 | 【模板】评审意见记录模板 | [代码评审记录与检查表](/outputs/development/templates#代码评审记录与检查表) | 已提供初稿 / 合并引用 |
+| 134 | 【标准】代码评审通过与合入标准 | [代码评审通过与合入判定](/outputs/development/acceptance-standard#代码评审通过与合入判定) | 已提供初稿 / 合并引用 |
+| 135 | 【检查表】代码评审检查表 | [代码评审记录与检查表](/outputs/development/templates#代码评审记录与检查表) | 已提供初稿 / 合并引用 |
+
+### 测试与质量保障
+
+| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 136 | 【流程图】测试设计与用例评审流程图 | [测试设计与用例评审流程](/outputs/testing/design) | 已提供初稿 / 合并引用 |
+| 137 | 【模板】测试用例模板 | [测试用例](/outputs/testing/templates#测试用例) | 已提供初稿 / 合并引用 |
+| 138 | 【检查表】用例评审检查表 | [用例评审检查表](/outputs/testing/templates#用例评审检查表) | 已提供初稿 / 合并引用 |
+| 139 | 【流程图】测试执行与缺陷管理流程图 | [测试执行与缺陷管理流程](/outputs/testing/execution) | 已提供初稿 / 合并引用 |
+| 140 | 【模板】缺陷单模板 | [缺陷单](/outputs/testing/templates#缺陷单) | 已提供初稿 / 合并引用 |
+| 141 | 【标准】缺陷分级与关闭标准 | [缺陷分级与关闭标准](/outputs/testing/defect-standard) | 已提供初稿 / 合并引用 |
+| 142 | 【流程图】回归测试与质量门禁流程图 | [回归测试与质量门禁流程](/outputs/testing/regression) | 已提供初稿 / 合并引用 |
+| 143 | 【标准】质量门禁指标标准 | [质量门禁指标标准](/outputs/testing/gate-standard) | 已提供初稿 / 合并引用 |
+| 144 | 【检查表】上线前测试检查表 | [上线前测试检查表](/outputs/testing/templates#上线前测试检查表) | 已提供初稿 / 合并引用 |
+
+### 交付上线与运维响应
+
+| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 145 | 【流程图】版本发布与上线流程图 | [版本发布与上线流程](/outputs/release/publishing) | 已提供初稿 / 合并引用 |
+| 146 | 【模板】发布申请单 | [发布申请与安排确认](/outputs/release/templates#发布申请与安排确认) | 已提供初稿 / 合并引用 |
+| 147 | 【标准】发布准入与回滚判定标准 | [发布准入与回滚判定标准](/outputs/release/release-standard) | 已提供初稿 / 合并引用 |
+| 148 | 【检查表】上线前检查表 | [上线前检查表](/outputs/release/templates#上线前检查表) | 已提供初稿 / 合并引用 |
+| 149 | 【流程图】运维事件响应流程图 | [运维事件响应流程](/outputs/release/operations) | 已提供初稿 / 合并引用 |
+| 150 | 【模板】运维事件工单 | [运维事件工单](/outputs/release/templates#运维事件工单) | 已提供初稿 / 合并引用 |
+| 151 | 【标准】事件分级与响应时限标准 | [事件分级与响应时限标准](/outputs/release/incident-standard) | 已提供初稿 / 合并引用 |
+| 152 | 【流程图】故障复盘与整改流程图 | [故障复盘与整改流程](/outputs/release/postmortem) | 已提供初稿 / 合并引用 |
+| 153 | 【模板】故障复盘报告模板 | [故障复盘报告](/outputs/release/templates#故障复盘报告) | 已提供初稿 / 合并引用 |
+| 154 | 【标准】故障定级与整改闭环标准 | [故障定级与整改闭环标准](/outputs/release/postmortem#故障定级与整改闭环标准) | 已提供初稿 / 合并引用 |
+
+## 文件台账：研发部
+
+台账中 R-01～R-07 是较粗的流程归并，不再各写一套与上表重复的流程。编号仅用于追溯原表；同一表单已映射到同一处内容。
+
+### ① 技术方案与评审
+
+| 原表行号 / 编号 | 原文件名称 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 65 / R-01 | 技术方案设计与评审流程（流程图 + 节点责任表 + 退回规则） | [技术方案编制流程](/outputs/solution/preparation)、[项目技术方案评审流程](/outputs/solution/review) | 已提供初稿 / 合并引用 |
+| 66 / WI-R01-01 | 技术方案编写指导书 | [技术方案编制流程](/outputs/solution/preparation) | 已提供初稿 / 合并引用 |
+| 67 / WI-R01-02 | 架构评审作业指导书 | [架构设计与评审流程](/outputs/technicalPlanning/architecture-review) | 已提供初稿 / 合并引用 |
+| 68 / FM-R01-01 | 技术方案（含架构图） | [技术方案模板](/outputs/solution/templates#技术方案模板)、[架构方案说明书](/outputs/technicalPlanning/templates#架构方案说明书) | 已提供初稿 / 合并引用 |
+| 69 / FM-R01-02 | 技术选型对比表 | [技术选型对比与评审记录](/outputs/technicalPlanning/templates#技术选型对比与评审记录) | 已提供初稿 / 合并引用 |
+| 70 / FM-R01-03 | 架构评审检查表 | [架构评审检查表](/outputs/technicalPlanning/templates#架构评审检查表) | 已提供初稿 / 合并引用 |
+| 71 / FM-R01-04 | 整改跟踪表 | [架构评审与整改记录](/outputs/technicalPlanning/templates#架构评审与整改记录) | 已提供初稿 / 合并引用 |
+
+### ② 开发实现
+
+| 原表行号 / 编号 | 原文件名称 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 72 / R-02 | 开发实现与自测流程（流程图 + 节点责任表 + 退回规则） | [开发任务分解与排期流程](/outputs/development/planning)、[编码与自测流程](/outputs/development/coding)、[代码评审与合入流程](/outputs/development/review) | 已提供初稿 / 合并引用 |
+| 73 / WI-R02-01 | 编码规范（分技术栈） | [前端开发标准](/frontend/standards/)、[后端Java开发标准](/backend/standards/) | 复用现有 |
+| 74 / WI-R02-02 | 代码评审作业指导书 | [代码评审与合入流程](/outputs/development/review) | 已提供初稿 / 合并引用 |
+| 75 / WI-R02-03 | 单元测试指导书 | [单元测试](/backend/standards/unit-testing)、[单元测试怎么执行](/outputs/development/coding#单元测试怎么执行) | 已提供初稿 / 合并引用 |
+| 76 / FM-R02-01 | 开发任务分解表 | [任务分解与排期表](/outputs/development/templates#任务分解与排期表) | 已提供初稿 / 合并引用 |
+| 77 / FM-R02-02 | 编码自检清单 | [提交前自测检查表](/outputs/development/templates#提交前自测检查表) | 已提供初稿 / 合并引用 |
+| 78 / FM-R02-03 | 代码评审记录（MR 模板） | [代码评审记录与检查表](/outputs/development/templates#代码评审记录与检查表) | 已提供初稿 / 合并引用 |
+
+### ③ 测试与质量保障
+
+| 原表行号 / 编号 | 原文件名称 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 79 / R-03 | 测试与缺陷管理流程（流程图 + 节点责任表 + 退回规则） | [测试设计与用例评审流程](/outputs/testing/design)、[测试执行与缺陷管理流程](/outputs/testing/execution)、[回归测试与质量门禁流程](/outputs/testing/regression) | 已提供初稿 / 合并引用 |
+| 80 / WI-R03-01 | 测试设计作业指导书 | [测试设计与用例评审流程](/outputs/testing/design) | 已提供初稿 / 合并引用 |
+| 81 / WI-R03-02 | 缺陷管理规范（含等级定义） | [缺陷分级与关闭标准](/outputs/testing/defect-standard) | 已提供初稿 / 合并引用 |
+| 82 / FM-R03-01 | 测试计划 | [测试计划](/outputs/testing/templates#测试计划) | 已提供初稿 / 合并引用 |
+| 83 / FM-R03-02 | 测试用例 | [测试用例](/outputs/testing/templates#测试用例) | 已提供初稿 / 合并引用 |
+| 84 / FM-R03-03 | 缺陷单 | [缺陷单](/outputs/testing/templates#缺陷单) | 已提供初稿 / 合并引用 |
+| 85 / FM-R03-04 | 回归测试清单 | [回归测试清单](/outputs/testing/templates#回归测试清单) | 已提供初稿 / 合并引用 |
+| 86 / FM-R03-05 | 测试报告 | [测试报告](/outputs/testing/templates#测试报告) | 已提供初稿 / 合并引用 |
+
+### ④ 交付与上线
+
+| 原表行号 / 编号 | 原文件名称 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 87 / R-04 | 上线发布与运维交接流程（流程图 + 节点责任表 + 退回规则） | [版本发布与上线流程](/outputs/release/publishing)、[运维交接流程](/outputs/release/handover) | 已提供初稿 / 合并引用 |
+| 88 / WI-R04-01 | 上线发布作业指导书 | [版本发布与上线流程](/outputs/release/publishing) | 已提供初稿 / 合并引用 |
+| 89 / WI-R04-02 | 运维交接作业指导书 | [运维交接流程](/outputs/release/handover) | 已提供初稿 / 合并引用 |
+| 90 / WI-R04-03 | 故障响应规范 | [运维事件响应流程](/outputs/release/operations) | 已提供初稿 / 合并引用 |
+| 91 / FM-R04-01 | 部署方案与回滚预案 | [部署方案与回滚预案](/outputs/release/templates#部署方案与回滚预案) | 已提供初稿 / 合并引用 |
+| 92 / FM-R04-02 | 上线审批单 | [发布申请与安排确认](/outputs/release/templates#发布申请与安排确认) | 已提供初稿 / 合并引用 |
+| 93 / FM-R04-03 | 运维交接清单 | [运维交接清单](/outputs/release/templates#运维交接清单) | 已提供初稿 / 合并引用 |
+| 94 / FM-R04-04 | 运维手册 | [运维手册模板](/outputs/release/templates#运维手册模板) | 已提供初稿 / 合并引用 |
+
+### ⑤ 技术标准与架构
+
+| 原表行号 / 编号 | 原文件名称 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 95 / R-05 | 技术标准与架构治理流程（流程图 + 节点责任表 + 退回规则） | [技术规范制定与发布流程](/outputs/standards/publishing)、[技术规范执行检查流程](/outputs/standards/execution)、[架构设计与评审流程](/outputs/technicalPlanning/architecture-review) | 已提供初稿 / 合并引用 |
+| 96 / WI-R05-01 | 架构设计规范 | [架构基线与技术债分级标准](/outputs/technicalPlanning/architecture-standard) | 已提供初稿 / 合并引用 |
+| 97 / WI-R05-02 | 技术选型准入标准 | [技术选型准入与退出标准](/outputs/technicalPlanning/selection-standard) | 已提供初稿 / 合并引用 |
+| 98 / WI-R05-03 | 技术文档规范 | [技术文档规范](/outputs/standards/document-standard) | 已提供初稿 / 合并引用 |
+| 99 / FM-R05-01 | 技术债登记表 | [技术债登记表](/outputs/technicalPlanning/templates#技术债登记表) | 已提供初稿 / 合并引用 |
+| 100 / FM-R05-02 | 标准符合性检查表 | [代码规范与标准符合性检查表](/outputs/standards/templates#代码规范与标准符合性检查表) | 已提供初稿 / 合并引用 |
+| 101 / FM-R05-03 | 技术选型评审记录 | [技术选型对比与评审记录](/outputs/technicalPlanning/templates#技术选型对比与评审记录) | 已提供初稿 / 合并引用 |
+
+### ⑥ 能力建设与新技术
+
+| 原表行号 / 编号 | 原文件名称 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 102 / R-06 | 能力评审与新技术评估流程（流程图 + 节点责任表 + 退回规则） | [技术人员分级评定流程](/outputs/capability/assessment)、[新技术预研与引入流程](/outputs/capability/research) | 已提供初稿 / 合并引用 |
+| 103 / WI-R06-01 | 研发能力分级标准 | [技术等级能力标准（待确认稿）](/outputs/capability/capability-standard) | 已提供初稿 / 合并引用 |
+| 104 / WI-R06-02 | 新技术评估作业指导书 | [新技术预研与引入流程](/outputs/capability/research) | 已提供初稿 / 合并引用 |
+| 105 / FM-R06-01 | 能力评审记录表 | [技术等级与能力评定表](/outputs/capability/templates#技术等级与能力评定表) | 已提供初稿 / 合并引用 |
+| 106 / FM-R06-02 | 个人能力档案 | [个人能力档案](/outputs/capability/templates#个人能力档案) | 已提供初稿 / 合并引用 |
+| 107 / FM-R06-03 | 预研立项书 | [预研立项与任务说明](/outputs/capability/templates#预研立项与任务说明) | 已提供初稿 / 合并引用 |
+| 108 / FM-R06-04 | 预研评估报告 | [预研评估报告](/outputs/capability/templates#预研评估报告) | 已提供初稿 / 合并引用 |
+
+### ⑦ 产能与资源管理
+
+| 原表行号 / 编号 | 原文件名称 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 109 / R-07 | 产能测算与外包协同流程（流程图 + 节点责任表 + 退回规则） | [人月测算与资源调配流程](/outputs/resources/allocation)、[外包协同与交付检查流程](/outputs/resources/outsourcing)、[项目结算评价流程](/outputs/resources/settlement) | 已提供初稿 / 合并引用 |
+| 110 / WI-R07-01 | 人月测算作业指导书（标准工时） | [人月单价与工时定额标准（待确认稿）](/outputs/resources/estimation-standard) | 已提供初稿 / 合并引用 |
+| 111 / WI-R07-02 | 外包管理作业指导书 | [外包协同与交付检查流程](/outputs/resources/outsourcing) | 已提供初稿 / 合并引用 |
+| 112 / FM-R07-01 | 人月测算表 | [人月测算表](/outputs/resources/templates#人月测算表) | 已提供初稿 / 合并引用 |
+| 113 / FM-R07-02 | 产能负荷表 | [产能负荷表](/outputs/resources/templates#产能负荷表) | 已提供初稿 / 合并引用 |
+| 114 / FM-R07-03 | 外包评价表 | [外包评价表](/outputs/resources/templates#外包评价表) | 已提供初稿 / 合并引用 |
+| 115 / FM-R07-04 | 外包结算单 | [外包结算单](/outputs/resources/templates#外包结算单) | 已提供初稿 / 合并引用 |
+
+## 重点合并说明
+
+- 架构评审和项目功能方案评审分别说明适用范围，涉及同次变更可合并评审及整改记录。
+- 代码检查、MR 模板和评审意见共用一份代码评审记录；规范检查可直接引用。
+- 发布申请单与上线审批单共用已有发布安排确认；不增加审批层级。
+- 缺陷等级、运维等级和时限直接引用原标准；质量分析口径不覆盖绩效原规则。
+- 人月测算与产能、项目结算与外包结算在同模块提供，使用同一来源数据，分别保留适用依据。
+- 产品部条目不在本次范围；涉及产品及客户的接口继续引用原工作流程。
