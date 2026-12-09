@@ -10,6 +10,6 @@
 | 联调与关联功能 | 前后端联调通过，受本次修改影响的已有功能已验证 |
 | 记录与版本 | 自测记录可定位到测试环境、提交 / 产物及执行人 |
 
-关键项未通过、未执行或无法说明结果时继续修复和自测。移交时写明已知问题、影响和实际结果。正式发布按[发布准入与回滚判定标准](/outputs/release/release-standard)执行。
+关键项未通过、未执行或无法说明结果时继续修复和自测。移交时写明已知问题、影响和实际结果。正式发布按[发布准入与回滚判定标准](/outputs/release/publishing/release-standard)执行。
 
 前端完整 / 轻量自测适用范围沿用项目安排，原表入口见[前端自测标准](/frontend/other/self-test)。后端核心增量单测按[单元测试编写规范](/outputs/development/coding/unit-testing-standard)执行。

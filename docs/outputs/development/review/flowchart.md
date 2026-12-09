@@ -18,4 +18,4 @@ const scene = JSON.parse(sceneSource);
 
 `dev`、`test`、`gray`、`prod` 环境分支沿用[现有流程](/workflow/)。功能分支命名、最少评审人数、合入及紧急合入权限见[待确认事项](/outputs/confirmations)中的 C15，当前按实际仓库权限处理。
 
-代码评审通过只表示本次代码满足合入要求，正式上线还需完成测试、客户测试及[发布安排](/outputs/release/publishing)。
+代码评审通过只表示本次代码满足合入要求，正式上线还需完成测试、客户测试及[发布安排](/outputs/release/publishing/flowchart)。

@@ -428,6 +428,228 @@ export default defineConfig({
           ],
         },
         {
+          text: "软件测试与质量管理",
+          link: "/outputs/testing/",
+          collapsed: true,
+          items: [
+            {
+              text: "测试计划与用例设计流程",
+              collapsed: true,
+              items: [
+                { text: "测试计划与用例设计流程图", link: "/outputs/testing/design/flowchart" },
+                { text: "测试计划模板", link: "/outputs/testing/design/plan-template" },
+                { text: "测试用例模板", link: "/outputs/testing/design/case-template" },
+                { text: "用例评审检查表", link: "/outputs/testing/design/review-checklist" },
+                { text: "测试用例覆盖率标准", link: "/outputs/testing/design/coverage-standard" },
+              ],
+            },
+            {
+              text: "测试执行与缺陷管理流程",
+              collapsed: true,
+              items: [
+                { text: "测试执行与缺陷管理流程图", link: "/outputs/testing/execution/flowchart" },
+                { text: "缺陷单模板", link: "/outputs/testing/execution/defect-template" },
+                { text: "缺陷分级与关闭标准", link: "/outputs/testing/execution/defect-standard" },
+                { text: "缺陷修复与回归时限标准", link: "/outputs/testing/execution/timing-standard" },
+              ],
+            },
+            {
+              text: "回归测试与质量门禁流程",
+              collapsed: true,
+              items: [
+                { text: "回归测试与质量门禁流程图", link: "/outputs/testing/regression/flowchart" },
+                { text: "质量门禁指标标准", link: "/outputs/testing/regression/gate-standard" },
+                { text: "上线前测试检查表", link: "/outputs/testing/regression/release-checklist" },
+                { text: "回归测试报告模板", link: "/outputs/testing/regression/report-template" },
+              ],
+            },
+            {
+              text: "性能与稳定性测试流程",
+              collapsed: true,
+              items: [
+                { text: "性能与稳定性测试流程图", link: "/outputs/testing/performance/flowchart" },
+                { text: "性能测试方案模板", link: "/outputs/testing/performance/plan-template" },
+                { text: "性能测试报告模板", link: "/outputs/testing/performance/report-template" },
+                { text: "性能、兼容性与稳定性测试标准", link: "/outputs/testing/performance/testing-standard" },
+              ],
+            },
+            {
+              text: "质量数据采集与统计流程",
+              collapsed: true,
+              items: [
+                { text: "质量数据采集与统计流程图", link: "/outputs/testing/collection/flowchart" },
+                { text: "缺陷与工时数据统计表", link: "/outputs/testing/collection/statistics-template" },
+                { text: "缺陷分级与统计口径", link: "/outputs/testing/collection/defect-statistics-standard" },
+                { text: "BUG率与返工率统计标准", link: "/outputs/testing/collection/rate-standard" },
+              ],
+            },
+            {
+              text: "效能分析与改进流程",
+              collapsed: true,
+              items: [
+                { text: "效能分析与改进流程图", link: "/outputs/testing/improvement/flowchart" },
+                { text: "效能分析报告模板", link: "/outputs/testing/improvement/report-template" },
+                { text: "效能指标基线与改进判定标准", link: "/outputs/testing/improvement/baseline-standard" },
+                { text: "质量改进跟踪记录表", link: "/outputs/testing/improvement/tracking-template" },
+              ],
+            },
+          ],
+        },
+        {
+          text: "软件交付与版本管理",
+          link: "/outputs/release/",
+          collapsed: true,
+          items: [
+            {
+              text: "Git分支与代码版本管理流程",
+              collapsed: true,
+              items: [
+                { text: "Git分支管理流程图", link: "/outputs/release/git/flowchart" },
+                { text: "Git分支命名与合并规范", link: "/outputs/release/git/branch-standard" },
+                { text: "代码提交信息规范", link: "/outputs/release/git/commit-standard" },
+                { text: "分支保护与合并权限规范", link: "/outputs/release/git/protection-standard" },
+              ],
+            },
+            {
+              text: "软件版本管理流程",
+              collapsed: true,
+              items: [
+                { text: "软件版本管理流程图", link: "/outputs/release/versioning/flowchart" },
+                { text: "版本号命名与升级规范", link: "/outputs/release/versioning/number-standard" },
+                { text: "版本变更记录表", link: "/outputs/release/versioning/change-template" },
+                { text: "版本基线管理规范", link: "/outputs/release/versioning/baseline-standard" },
+              ],
+            },
+            {
+              text: "软件构建与制品管理流程",
+              collapsed: true,
+              items: [
+                { text: "软件构建与制品管理流程图", link: "/outputs/release/artifacts/flowchart" },
+                { text: "制品命名、存储与保留规范", link: "/outputs/release/artifacts/storage-standard" },
+                { text: "构建产物完整性校验标准", link: "/outputs/release/artifacts/integrity-standard" },
+                { text: "项目构建配置登记表", link: "/outputs/release/artifacts/build-config-template" },
+              ],
+            },
+            {
+              text: "环境配置管理流程",
+              collapsed: true,
+              items: [
+                { text: "环境配置管理流程图", link: "/outputs/release/environments/flowchart" },
+                { text: "环境配置登记表", link: "/outputs/release/environments/config-template" },
+                { text: "开发、测试、生产环境配置规范", link: "/outputs/release/environments/config-standard" },
+                { text: "环境配置变更检查表", link: "/outputs/release/environments/change-checklist" },
+              ],
+            },
+            {
+              text: "CI/CD流水线管理流程",
+              collapsed: true,
+              items: [
+                { text: "CI/CD流水线管理流程图", link: "/outputs/release/pipeline/flowchart" },
+                { text: "项目流水线配置模板", link: "/outputs/release/pipeline/config-template" },
+                { text: "自动化构建与部署规范", link: "/outputs/release/pipeline/automation-standard" },
+                { text: "流水线运行检查表", link: "/outputs/release/pipeline/run-checklist" },
+              ],
+            },
+            {
+              text: "版本发布与上线流程",
+              collapsed: true,
+              items: [
+                { text: "版本发布与上线流程图", link: "/outputs/release/publishing/flowchart" },
+                { text: "发布申请单", link: "/outputs/release/publishing/request-template" },
+                { text: "发布准入与回滚判定标准", link: "/outputs/release/publishing/release-standard" },
+                { text: "上线前检查表", link: "/outputs/release/publishing/preflight-checklist" },
+                { text: "版本发布记录表", link: "/outputs/release/publishing/record-template" },
+              ],
+            },
+            {
+              text: "交付移交与回滚流程",
+              collapsed: true,
+              items: [
+                { text: "软件交付与回滚流程图", link: "/outputs/release/handoff/flowchart" },
+                { text: "软件交付移交清单", link: "/outputs/release/handoff/handoff-checklist" },
+                { text: "版本回滚操作规范", link: "/outputs/release/handoff/rollback-standard" },
+                { text: "部署执行与验证记录表", link: "/outputs/release/handoff/deployment-record-template" },
+              ],
+            },
+          ],
+        },
+        {
+          text: "系统运维与运行保障",
+          link: "/outputs/operations/",
+          collapsed: true,
+          items: [
+            {
+              text: "系统运行监控与告警管理流程",
+              collapsed: true,
+              items: [
+                { text: "运行监控与告警管理流程图", link: "/outputs/operations/monitoring/flowchart" },
+                { text: "服务器运行监控指标标准", link: "/outputs/operations/monitoring/metric-standard" },
+                { text: "告警分级与通知规则", link: "/outputs/operations/monitoring/alert-standard" },
+                { text: "监控告警记录表", link: "/outputs/operations/monitoring/alert-record-template" },
+              ],
+            },
+            {
+              text: "日常巡检与维护流程",
+              collapsed: true,
+              items: [
+                { text: "系统日常巡检流程图", link: "/outputs/operations/inspection/flowchart" },
+                { text: "服务器巡检记录表", link: "/outputs/operations/inspection/inspection-record-template" },
+                { text: "系统巡检与维护规范", link: "/outputs/operations/inspection/maintenance-standard" },
+                { text: "服务器巡检检查表", link: "/outputs/operations/inspection/inspection-checklist" },
+              ],
+            },
+            {
+              text: "运维事件响应流程",
+              collapsed: true,
+              items: [
+                { text: "运维事件响应流程图", link: "/outputs/operations/incident/flowchart" },
+                { text: "运维事件工单", link: "/outputs/operations/incident/ticket-template" },
+                { text: "事件分级与响应时限标准", link: "/outputs/operations/incident/response-standard" },
+                { text: "运维故障升级与通知机制", link: "/outputs/operations/incident/escalation-standard" },
+              ],
+            },
+            {
+              text: "故障恢复与复盘整改流程",
+              collapsed: true,
+              items: [
+                { text: "故障复盘与整改流程图", link: "/outputs/operations/postmortem/flowchart" },
+                { text: "故障复盘报告模板", link: "/outputs/operations/postmortem/report-template" },
+                { text: "故障定级与整改闭环标准", link: "/outputs/operations/postmortem/closure-standard" },
+                { text: "故障整改跟踪记录表", link: "/outputs/operations/postmortem/tracking-template" },
+              ],
+            },
+            {
+              text: "数据备份与恢复流程",
+              collapsed: true,
+              items: [
+                { text: "数据备份与恢复流程图", link: "/outputs/operations/backup/flowchart" },
+                { text: "数据库备份策略与保留规范", link: "/outputs/operations/backup/retention-standard" },
+                { text: "数据库恢复验证记录表", link: "/outputs/operations/backup/restore-record-template" },
+                { text: "数据恢复验证与完整性标准", link: "/outputs/operations/backup/integrity-standard" },
+              ],
+            },
+            {
+              text: "容灾管理与应急演练流程",
+              collapsed: true,
+              items: [
+                { text: "容灾管理与应急演练流程图", link: "/outputs/operations/disaster-recovery/flowchart" },
+                { text: "系统应急预案模板", link: "/outputs/operations/disaster-recovery/emergency-plan-template" },
+                { text: "容灾演练记录表", link: "/outputs/operations/disaster-recovery/drill-record-template" },
+                { text: "RTO/RPO目标与恢复判定标准", link: "/outputs/operations/disaster-recovery/recovery-target-standard" },
+              ],
+            },
+            {
+              text: "服务器资源与容量管理流程",
+              collapsed: true,
+              items: [
+                { text: "服务器资源容量管理流程图", link: "/outputs/operations/capacity/flowchart" },
+                { text: "服务器资源使用统计表", link: "/outputs/operations/capacity/usage-template" },
+                { text: "服务器资源预警与扩容标准", link: "/outputs/operations/capacity/scaling-standard" },
+              ],
+            },
+          ],
+        },
+        {
           text: "技术资产与知识管理",
           link: technicalAssetsAndKnowledgePath,
           collapsed: true,
@@ -538,105 +760,6 @@ export default defineConfig({
                 },
               ],
             },
-          ],
-        },
-        {
-          text: "项目技术方案",
-          link: "/outputs/solution/",
-          collapsed: true,
-          items: [
-            { text: "方案编制与颗粒度", link: "/outputs/solution/preparation" },
-            { text: "方案评审流程", link: "/outputs/solution/review" },
-            {
-              text: "通过与整改闭环标准",
-              link: "/outputs/solution/acceptance-standard",
-            },
-            { text: "方案模板与检查表", link: "/outputs/solution/templates" },
-          ],
-        },
-        {
-          text: "开发实现",
-          link: "/outputs/development/",
-          collapsed: true,
-          items: [
-            {
-              text: "任务分解与排期流程",
-              link: "/outputs/development/planning",
-            },
-            {
-              text: "任务分解与排期流程图（已有）",
-              link: "/outputs/development/flowchart",
-            },
-            {
-              text: "任务颗粒度与工时估算",
-              link: "/outputs/development/estimation-standard",
-            },
-            {
-              text: "编码、自测与单元测试",
-              link: "/outputs/development/coding",
-            },
-            { text: "代码评审与合入流程", link: "/outputs/development/review" },
-            {
-              text: "自测与合入判定标准",
-              link: "/outputs/development/acceptance-standard",
-            },
-            {
-              text: "任务、自测与评审表",
-              link: "/outputs/development/templates",
-            },
-          ],
-        },
-        {
-          text: "测试与质量保障",
-          link: "/outputs/testing/",
-          collapsed: true,
-          items: [
-            { text: "测试设计与用例评审", link: "/outputs/testing/design" },
-            { text: "测试执行与缺陷管理", link: "/outputs/testing/execution" },
-            { text: "回归测试与质量门禁", link: "/outputs/testing/regression" },
-            {
-              text: "缺陷分级与关闭标准",
-              link: "/outputs/testing/defect-standard",
-            },
-            { text: "质量门禁标准", link: "/outputs/testing/gate-standard" },
-            { text: "测试表单与检查表", link: "/outputs/testing/templates" },
-          ],
-        },
-        {
-          text: "交付上线与运维响应",
-          link: "/outputs/release/",
-          collapsed: true,
-          items: [
-            { text: "版本发布与上线流程", link: "/outputs/release/publishing" },
-            {
-              text: "发布准入与回滚标准",
-              link: "/outputs/release/release-standard",
-            },
-            { text: "运维交接流程", link: "/outputs/release/handover" },
-            { text: "运维事件响应流程", link: "/outputs/release/operations" },
-            {
-              text: "事件等级与响应时限",
-              link: "/outputs/release/incident-standard",
-            },
-            { text: "故障复盘与整改流程", link: "/outputs/release/postmortem" },
-            {
-              text: "发布、交接与故障表单",
-              link: "/outputs/release/templates",
-            },
-          ],
-        },
-        {
-          text: "质量与效能度量",
-          link: "/outputs/quality/",
-          collapsed: true,
-          items: [
-            { text: "质量数据采集与统计", link: "/outputs/quality/collection" },
-            { text: "效能分析与改进", link: "/outputs/quality/improvement" },
-            {
-              text: "缺陷、工期、投入与返工口径",
-              link: "/outputs/quality/metric-standard",
-            },
-            { text: "统计与改进模板", link: "/outputs/quality/templates" },
           ],
         },
         {

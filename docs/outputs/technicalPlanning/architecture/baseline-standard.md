@@ -7,7 +7,7 @@
 - 前端目录和组件层级按[Vue 3 项目结构](/frontend/other/project-structure)执行。
 - 后端按实际架构选择[单体](/backend/other/monolith-project-structure)、[微服务](/backend/other/microservice-project-structure)或[客户端](/backend/other/client-project-structure)标准，不为套结构拆服务。
 - 每项数据明确由哪个模块维护；接口和权限说明引用 [Apifox 标准](/backend/other/api-standard)及[接口权限规范](/backend/other/api-permission-design)。
-- 涉及生产变更时说明配置、脚本、旧数据处理和回退限制，与[发布方案](/outputs/release/templates#部署方案与回滚预案)一致。
+- 涉及生产变更时说明配置、脚本、旧数据处理和回退限制，与[部署方案与回滚预案](/outputs/release/handoff/deployment-record-template#部署方案与回滚预案)一致。
 
 上述内容缺失或与实际实现冲突时，补充后复查；影响正在交付任务的变更同步更新方案和排期。
 

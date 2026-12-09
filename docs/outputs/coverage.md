@@ -60,16 +60,18 @@
 | 91 | 【标准】组件版本与兼容性管理规范 | 不再单独保留 | 按当前精简范围删除独立规范 |
 | 92 | 【检查表】组件质量准入检查表 | 不再单独保留 | 按当前精简范围删除独立检查表 |
 
-### 质量与效能度量
+### 软件测试与质量管理 · 质量统计与改进
+
+原表“质量与效能度量”条目归入[软件测试与质量管理](/outputs/testing/)的质量数据采集与统计、效能分析与改进流程。
 
 | 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
-| 93 | 【流程图】质量数据采集与统计流程图 | [质量数据采集与统计流程](/outputs/quality/collection) | 已提供初稿 / 合并引用 |
-| 94 | 【模板】缺陷与工时数据统计表 | [缺陷与工时数据统计表](/outputs/quality/templates#缺陷与工时数据统计表) | 已提供初稿 / 合并引用 |
-| 95 | 【标准】缺陷分级与统计口径 | [缺陷、工期、投入与返工统计口径](/outputs/quality/metric-standard) | 已提供初稿 / 合并引用 |
-| 96 | 【流程图】效能分析与改进流程图 | [效能分析与改进流程](/outputs/quality/improvement) | 已提供初稿 / 合并引用 |
-| 97 | 【模板】效能分析报告模板 | [效能分析报告](/outputs/quality/templates#效能分析报告) | 已提供初稿 / 合并引用 |
-| 98 | 【标准】效能指标基线与改进判定标准 | [改进怎样判定](/outputs/quality/improvement#改进怎样判定) | 已提供初稿 / 合并引用 |
+| 93 | 【流程图】质量数据采集与统计流程图 | [质量数据采集与统计流程图](/outputs/testing/collection/flowchart) | 复用现有 |
+| 94 | 【模板】缺陷与工时数据统计表 | [缺陷与工时数据统计表](/outputs/testing/collection/statistics-template) | 独立页面 |
+| 95 | 【标准】缺陷分级与统计口径 | [缺陷分级与统计口径](/outputs/testing/collection/defect-statistics-standard) | 独立页面 |
+| 96 | 【流程图】效能分析与改进流程图 | [效能分析与改进流程图](/outputs/testing/improvement/flowchart) | 复用现有 |
+| 97 | 【模板】效能分析报告模板 | [效能分析报告模板](/outputs/testing/improvement/report-template) | 独立页面 |
+| 98 | 【标准】效能指标基线与改进判定标准 | [效能指标基线与改进判定标准](/outputs/testing/improvement/baseline-standard) | 独立页面 |
 
 ### 等保与信创合规适配
 
@@ -139,34 +141,43 @@
 | 134 | 【标准】代码评审通过与合入标准 | [代码评审通过与合入标准](/outputs/development/review/merge-standard) | 独立页面 |
 | 135 | 【检查表】代码评审检查表 | [代码评审检查表](/outputs/development/review/review-checklist) | 独立页面 |
 
-### 测试与质量保障
+### 软件测试与质量管理 · 测试与回归
+
+原表“测试与质量保障”条目归入[软件测试与质量管理](/outputs/testing/)，新增专项测试和统计材料也可从模块概览进入。
 
 | 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
-| 136 | 【流程图】测试设计与用例评审流程图 | [测试设计与用例评审流程](/outputs/testing/design) | 已提供初稿 / 合并引用 |
-| 137 | 【模板】测试用例模板 | [测试用例](/outputs/testing/templates#测试用例) | 已提供初稿 / 合并引用 |
-| 138 | 【检查表】用例评审检查表 | [用例评审检查表](/outputs/testing/templates#用例评审检查表) | 已提供初稿 / 合并引用 |
-| 139 | 【流程图】测试执行与缺陷管理流程图 | [测试执行与缺陷管理流程](/outputs/testing/execution) | 已提供初稿 / 合并引用 |
-| 140 | 【模板】缺陷单模板 | [缺陷单](/outputs/testing/templates#缺陷单) | 已提供初稿 / 合并引用 |
-| 141 | 【标准】缺陷分级与关闭标准 | [缺陷分级与关闭标准](/outputs/testing/defect-standard) | 已提供初稿 / 合并引用 |
-| 142 | 【流程图】回归测试与质量门禁流程图 | [回归测试与质量门禁流程](/outputs/testing/regression) | 已提供初稿 / 合并引用 |
-| 143 | 【标准】质量门禁指标标准 | [质量门禁指标标准](/outputs/testing/gate-standard) | 已提供初稿 / 合并引用 |
-| 144 | 【检查表】上线前测试检查表 | [上线前测试检查表](/outputs/testing/templates#上线前测试检查表) | 已提供初稿 / 合并引用 |
+| 136 | 【流程图】测试设计与用例评审流程图 | [测试计划与用例设计流程图](/outputs/testing/design/flowchart) | 复用现有 |
+| 137 | 【模板】测试用例模板 | [测试用例模板](/outputs/testing/design/case-template) | 独立页面 |
+| 138 | 【检查表】用例评审检查表 | [用例评审检查表](/outputs/testing/design/review-checklist) | 独立页面 |
+| 139 | 【流程图】测试执行与缺陷管理流程图 | [测试执行与缺陷管理流程图](/outputs/testing/execution/flowchart) | 复用现有 |
+| 140 | 【模板】缺陷单模板 | [缺陷单模板](/outputs/testing/execution/defect-template) | 独立页面 |
+| 141 | 【标准】缺陷分级与关闭标准 | [缺陷分级与关闭标准](/outputs/testing/execution/defect-standard) | 独立页面 |
+| 142 | 【流程图】回归测试与质量门禁流程图 | [回归测试与质量门禁流程图](/outputs/testing/regression/flowchart) | 复用现有 |
+| 143 | 【标准】质量门禁指标标准 | [质量门禁指标标准](/outputs/testing/regression/gate-standard) | 独立页面 |
+| 144 | 【检查表】上线前测试检查表 | [上线前测试检查表](/outputs/testing/regression/release-checklist) | 独立页面 |
 
-### 交付上线与运维响应
+### 软件交付与版本管理
+
+原表“交付上线与运维响应”的发布及交接资料归入[软件交付与版本管理](/outputs/release/)，运维响应及复盘资料归入[系统运维与运行保障](/outputs/operations/)。
 
 | 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
-| 145 | 【流程图】版本发布与上线流程图 | [版本发布与上线流程](/outputs/release/publishing) | 已提供初稿 / 合并引用 |
-| 146 | 【模板】发布申请单 | [发布申请与安排确认](/outputs/release/templates#发布申请与安排确认) | 已提供初稿 / 合并引用 |
-| 147 | 【标准】发布准入与回滚判定标准 | [发布准入与回滚判定标准](/outputs/release/release-standard) | 已提供初稿 / 合并引用 |
-| 148 | 【检查表】上线前检查表 | [上线前检查表](/outputs/release/templates#上线前检查表) | 已提供初稿 / 合并引用 |
-| 149 | 【流程图】运维事件响应流程图 | [运维事件响应流程](/outputs/release/operations) | 已提供初稿 / 合并引用 |
-| 150 | 【模板】运维事件工单 | [运维事件工单](/outputs/release/templates#运维事件工单) | 已提供初稿 / 合并引用 |
-| 151 | 【标准】事件分级与响应时限标准 | [事件分级与响应时限标准](/outputs/release/incident-standard) | 已提供初稿 / 合并引用 |
-| 152 | 【流程图】故障复盘与整改流程图 | [故障复盘与整改流程](/outputs/release/postmortem) | 已提供初稿 / 合并引用 |
-| 153 | 【模板】故障复盘报告模板 | [故障复盘报告](/outputs/release/templates#故障复盘报告) | 已提供初稿 / 合并引用 |
-| 154 | 【标准】故障定级与整改闭环标准 | [故障定级与整改闭环标准](/outputs/release/postmortem#故障定级与整改闭环标准) | 已提供初稿 / 合并引用 |
+| 145 | 【流程图】版本发布与上线流程图 | [版本发布与上线流程图](/outputs/release/publishing/flowchart) | 复用现有 |
+| 146 | 【模板】发布申请单 | [发布申请单](/outputs/release/publishing/request-template) | 独立页面 |
+| 147 | 【标准】发布准入与回滚判定标准 | [发布准入与回滚判定标准](/outputs/release/publishing/release-standard) | 独立页面 |
+| 148 | 【检查表】上线前检查表 | [上线前检查表](/outputs/release/publishing/preflight-checklist) | 独立页面 |
+
+### 系统运维与运行保障
+
+| 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
+| --- | --- | --- | --- |
+| 149 | 【流程图】运维事件响应流程图 | [运维事件响应流程图](/outputs/operations/incident/flowchart) | 复用现有 |
+| 150 | 【模板】运维事件工单 | [运维事件工单](/outputs/operations/incident/ticket-template) | 独立页面 |
+| 151 | 【标准】事件分级与响应时限标准 | [事件分级与响应时限标准](/outputs/operations/incident/response-standard) | 独立页面 |
+| 152 | 【流程图】故障复盘与整改流程图 | [故障复盘与整改流程图](/outputs/operations/postmortem/flowchart) | 复用现有 |
+| 153 | 【模板】故障复盘报告模板 | [故障复盘报告模板](/outputs/operations/postmortem/report-template) | 独立页面 |
+| 154 | 【标准】故障定级与整改闭环标准 | [故障定级与整改闭环标准](/outputs/operations/postmortem/closure-standard) | 独立页面 |
 
 ## 文件台账：研发部
 
@@ -200,27 +211,27 @@
 
 | 原表行号 / 编号 | 原文件名称 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
-| 79 / R-03 | 测试与缺陷管理流程（流程图 + 节点责任表 + 退回规则） | [测试设计与用例评审流程](/outputs/testing/design)、[测试执行与缺陷管理流程](/outputs/testing/execution)、[回归测试与质量门禁流程](/outputs/testing/regression) | 已提供初稿 / 合并引用 |
-| 80 / WI-R03-01 | 测试设计作业指导书 | [测试设计与用例评审流程](/outputs/testing/design) | 已提供初稿 / 合并引用 |
-| 81 / WI-R03-02 | 缺陷管理规范（含等级定义） | [缺陷分级与关闭标准](/outputs/testing/defect-standard) | 已提供初稿 / 合并引用 |
-| 82 / FM-R03-01 | 测试计划 | [测试计划](/outputs/testing/templates#测试计划) | 已提供初稿 / 合并引用 |
-| 83 / FM-R03-02 | 测试用例 | [测试用例](/outputs/testing/templates#测试用例) | 已提供初稿 / 合并引用 |
-| 84 / FM-R03-03 | 缺陷单 | [缺陷单](/outputs/testing/templates#缺陷单) | 已提供初稿 / 合并引用 |
-| 85 / FM-R03-04 | 回归测试清单 | [回归测试清单](/outputs/testing/templates#回归测试清单) | 已提供初稿 / 合并引用 |
-| 86 / FM-R03-05 | 测试报告 | [测试报告](/outputs/testing/templates#测试报告) | 已提供初稿 / 合并引用 |
+| 79 / R-03 | 测试与缺陷管理流程（流程图 + 节点责任表 + 退回规则） | [测试计划与用例设计流程](/outputs/testing/design/flowchart)、[测试执行与缺陷管理流程](/outputs/testing/execution/flowchart)、[回归测试与质量门禁流程](/outputs/testing/regression/flowchart) | 已提供初稿 / 合并引用 |
+| 80 / WI-R03-01 | 测试设计作业指导书 | [测试计划与用例设计流程](/outputs/testing/design/flowchart)、[测试用例覆盖率标准](/outputs/testing/design/coverage-standard) | 已提供初稿 / 合并引用 |
+| 81 / WI-R03-02 | 缺陷管理规范（含等级定义） | [缺陷分级与关闭标准](/outputs/testing/execution/defect-standard) | 已提供初稿 / 合并引用 |
+| 82 / FM-R03-01 | 测试计划 | [测试计划模板](/outputs/testing/design/plan-template) | 独立页面 |
+| 83 / FM-R03-02 | 测试用例 | [测试用例模板](/outputs/testing/design/case-template) | 独立页面 |
+| 84 / FM-R03-03 | 缺陷单 | [缺陷单模板](/outputs/testing/execution/defect-template) | 独立页面 |
+| 85 / FM-R03-04 | 回归测试清单 | [回归测试清单](/outputs/testing/regression/report-template#回归测试清单) | 已提供初稿 / 合并引用 |
+| 86 / FM-R03-05 | 测试报告 | [测试结果与结论](/outputs/testing/regression/report-template#测试结果与结论) | 已提供初稿 / 合并引用 |
 
 ### ④ 交付与上线
 
 | 原表行号 / 编号 | 原文件名称 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
-| 87 / R-04 | 上线发布与运维交接流程（流程图 + 节点责任表 + 退回规则） | [版本发布与上线流程](/outputs/release/publishing)、[运维交接流程](/outputs/release/handover) | 已提供初稿 / 合并引用 |
-| 88 / WI-R04-01 | 上线发布作业指导书 | [版本发布与上线流程](/outputs/release/publishing) | 已提供初稿 / 合并引用 |
+| 87 / R-04 | 上线发布与运维交接流程（流程图 + 节点责任表 + 退回规则） | [版本发布与上线流程](/outputs/release/publishing/flowchart)、[运维交接流程](/outputs/release/handover) | 已提供初稿 / 合并引用 |
+| 88 / WI-R04-01 | 上线发布作业指导书 | [版本发布与上线流程](/outputs/release/publishing/flowchart) | 已提供初稿 / 合并引用 |
 | 89 / WI-R04-02 | 运维交接作业指导书 | [运维交接流程](/outputs/release/handover) | 已提供初稿 / 合并引用 |
-| 90 / WI-R04-03 | 故障响应规范 | [运维事件响应流程](/outputs/release/operations) | 已提供初稿 / 合并引用 |
-| 91 / FM-R04-01 | 部署方案与回滚预案 | [部署方案与回滚预案](/outputs/release/templates#部署方案与回滚预案) | 已提供初稿 / 合并引用 |
-| 92 / FM-R04-02 | 上线审批单 | [发布申请与安排确认](/outputs/release/templates#发布申请与安排确认) | 已提供初稿 / 合并引用 |
-| 93 / FM-R04-03 | 运维交接清单 | [运维交接清单](/outputs/release/templates#运维交接清单) | 已提供初稿 / 合并引用 |
-| 94 / FM-R04-04 | 运维手册 | [运维手册模板](/outputs/release/templates#运维手册模板) | 已提供初稿 / 合并引用 |
+| 90 / WI-R04-03 | 故障响应规范 | [运维事件响应流程](/outputs/operations/incident/flowchart)、[运维故障升级与通知机制](/outputs/operations/incident/escalation-standard) | 已提供初稿 / 合并引用 |
+| 91 / FM-R04-01 | 部署方案与回滚预案 | [部署方案与回滚预案](/outputs/release/handoff/deployment-record-template#部署方案与回滚预案) | 已提供初稿 / 合并引用 |
+| 92 / FM-R04-02 | 上线审批单 | [发布申请单](/outputs/release/publishing/request-template) | 已提供初稿 / 合并引用 |
+| 93 / FM-R04-03 | 运维交接清单 | [软件交付移交清单](/outputs/release/handoff/handoff-checklist) | 独立页面 |
+| 94 / FM-R04-04 | 运维手册 | [运维手册模板](/outputs/release/operations-manual-template) | 已提供初稿 / 合并引用 |
 
 ### ⑤ 技术标准与架构
 

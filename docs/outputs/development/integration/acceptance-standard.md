@@ -10,4 +10,4 @@
 | 失败处理符合约定 | 涉及超时、依赖不可用或下游失败时，错误反馈、重试和恢复行为有证据 |
 | 问题复查完成 | 阻断问题已修复并复测，确认版本清楚。后续改进项写明影响及安排 |
 
-关键场景未验证或未通过时，修正并复测受影响范围。联调通过后按[自测通过判定标准](/outputs/development/coding/self-test-standard)核对剩余验证，再按[测试执行流程](/outputs/testing/execution)移交。
+关键场景未验证或未通过时，修正并复测受影响范围。联调通过后按[自测通过判定标准](/outputs/development/coding/self-test-standard)核对剩余验证，再按[测试执行流程](/outputs/testing/execution/flowchart)移交。

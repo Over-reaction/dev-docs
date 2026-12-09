@@ -1,6 +1,6 @@
 # 研发体系 V1.0 交付说明
 
-本目录按研发部范围维护 10 个业务模块。清单两表的 134 个来源条目均已记录去向或处理方式，重复项合并到同一文档或章节。技术规划与架构演进和技术标准与规范合并为“技术规划与架构治理”。
+本目录按研发部范围维护 11 个业务模块。清单两表的 134 个来源条目均已记录去向或处理方式，重复项合并到同一文档或章节。技术规划与架构演进和技术标准与规范合并为“技术规划与架构治理”。
 
 根目录及各一级模块均以对应的 `index.md` 概览页作为入口，技术资产模块展示版本信息、职责说明和快速导航。修订人尚未明确的文档统一保留“待确认”。
 
@@ -13,10 +13,10 @@
 | 需求分析与技术方案（24） | [模块概览及 23 项产出物](/outputs/solution/)。覆盖需求受理、分析确认、变更、技术可行性评估及技术方案编制与评审 |
 | 软件设计与研发实现（25） | [模块概览及 24 项三级入口](/outputs/development/) |
 | 项目研发与进度管理（27） | [模块概览及 24 项三级入口](/outputs/resources/)，另含[外包协同](/outputs/resources/outsourcing)和[外包评价与结算表](/outputs/resources/outsourcing-templates) |
+| 软件测试与质量管理（26） | [模块概览及 25 项三级入口](/outputs/testing/)，包含测试计划、缺陷管理、回归门禁、性能与稳定性测试、质量统计及效能改进 |
+| 软件交付与版本管理（32） | [模块概览及 29 项三级入口](/outputs/release/)，另含[运维交接](/outputs/release/handover)和[运维手册模板](/outputs/release/operations-manual-template) |
+| 系统运维与运行保障（28） | [模块概览及 27 项三级入口](/outputs/operations/)，覆盖监控告警、巡检、事件、复盘、备份恢复、容灾和容量管理 |
 | 技术资产与知识管理（9） | [概览 index](/outputs/technicalAssets/)、[识别与沉淀流程图](/outputs/technicalAssets/asset/identification/flowchart)、[入库与复用管理流程图](/outputs/technicalAssets/asset/repository/flowchart)、[分类与可复用性判定标准](/outputs/technicalAssets/asset/identification/standard)、[技术资产说明文档模板](/outputs/technicalAssets/asset/identification/description-template)、[入库申请表](/outputs/technicalAssets/asset/repository/entry-template)、[技术资产使用登记与反馈模板](/outputs/technicalAssets/asset/repository/usage-feedback-template)、[技术文档管理流程图](/outputs/technicalAssets/knowledge/document-management)、[技术文档规范](/outputs/technicalAssets/knowledge/standard) |
-| 测试（7） | [index](/outputs/testing/)、[design](/outputs/testing/design)、[execution](/outputs/testing/execution)、[regression](/outputs/testing/regression)、[defect-standard](/outputs/testing/defect-standard)、[gate-standard](/outputs/testing/gate-standard)、[templates](/outputs/testing/templates) |
-| 交付运维（8） | [index](/outputs/release/)、[publishing](/outputs/release/publishing)、[release-standard](/outputs/release/release-standard)、[handover](/outputs/release/handover)、[operations](/outputs/release/operations)、[incident-standard](/outputs/release/incident-standard)、[postmortem](/outputs/release/postmortem)、[templates](/outputs/release/templates) |
-| 质量度量（5） | [index](/outputs/quality/)、[collection](/outputs/quality/collection)、[improvement](/outputs/quality/improvement)、[metric-standard](/outputs/quality/metric-standard)、[templates](/outputs/quality/templates) |
 | 信息安全与技术合规（9） | [模块概览](/outputs/compliance/)，新增[安全开发规范](/outputs/compliance/secure-development)、[漏洞检测与整改流程](/outputs/compliance/vulnerability-remediation)、[账号与权限管理规范](/outputs/compliance/access-management)、[数据安全管理规范](/outputs/compliance/data-security)，复用[等保整改](/outputs/compliance/rectification)、[信创适配](/outputs/compliance/adaptation)、[判定标准](/outputs/compliance/acceptance-standard)和[配套表单](/outputs/compliance/templates) |
 | 能力预研（6） | [index](/outputs/capability/)、[assessment](/outputs/capability/assessment)、[capability-standard](/outputs/capability/capability-standard)、[research](/outputs/capability/research)、[admission-standard](/outputs/capability/admission-standard)、[templates](/outputs/capability/templates) |
 
@@ -52,6 +52,12 @@
 
 “项目研发与进度管理”紧随“软件设计与研发实现”，纳入原“产能与结算”及任务分解与排期资料。排期、资源调配和结算评价复用原流程图，新增立项计划、进度风险及验收关闭三张流程图。原外包流程及表单从模块概览进入。
 
+“软件测试与质量管理”紧随“项目研发与进度管理”，合并原“测试与质量保障”和“质量与效能度量”。复用原有五张流程图，新增性能与稳定性测试流程图及配套资料。原回归清单和测试报告整理在同一报告模板中。
+
+“软件交付与版本管理”紧随“软件测试与质量管理”，承接原发布与交付资料。版本发布与上线复用原图，补充 Git 分支、版本基线、构建制品、环境配置、CI/CD 和交付回滚六张流程图。运维交接和运维手册可从模块概览进入。
+
+“系统运维与运行保障”紧随“软件交付与版本管理”。运维事件响应及故障复盘沿用原图，新增监控告警、日常巡检、备份恢复、应急演练及容量管理五张流程图。监控指标和事件响应时限继续引用已有标准。
+
 “技术资产与知识管理”下的“技术知识沉淀”分组保留两张流程图、分类与可复用性判定标准、技术资产说明文档模板、入库申请表和使用登记与反馈模板六个入口。现有资料统一移至 `technicalAssets/asset/`，路由使用 `/outputs/technicalAssets/asset/` 前缀；`technicalAssets/knowledge/` 新增“技术文档管理”分组及流程图，路由为 `/outputs/technicalAssets/knowledge/document-management`。三张图均由现有 `ExcalidrawViewer` 展示，入库申请表沿用 `entry-template.md` 地址。其余配套文件已删除，不改依赖及站点组件。
 
 ## 待确认和未完成内容
@@ -67,6 +73,9 @@
 - 核对需求分析与技术方案的六个流程分组、23 个文档入口和六张流程图。
 - 核对软件设计与研发实现的六个流程分组、24 个文档入口和六张流程图。
 - 核对项目研发与进度管理的六个流程分组、24 个文档入口及迁移后的站内链接。
+- 核对软件测试与质量管理的六个流程分组、25 个文档入口及迁移后的站内链接。
+- 核对软件交付与版本管理的七个流程分组、29 个文档入口及迁移后的站内链接。
+- 核对系统运维与运行保障的七个流程分组、27 个文档入口及迁移后的站内链接。
 - `pnpm docs:build` 通过，构建仍有第三方组件的 `use client` 和大包提示。
 - 依项目约定采用构建及文件检查，页面预览未执行。
 

@@ -1,4 +1,4 @@
-# 测试与质量保障
+# 软件测试与质量管理
 
 ## 版本信息
 
@@ -8,20 +8,51 @@
 
 ## 职责说明
 
-负责测试设计、执行、缺陷跟踪与回归。
+建立研发质量标准，开展测试设计、代码评审、自测、集成测试、缺陷管理及质量数据分析。
+
+研发环节沿用[代码评审与合入](/outputs/development/review/flowchart)、[编码与自测](/outputs/development/coding/flowchart)及[软件集成与联调](/outputs/development/integration/flowchart)的分工和验证记录。测试执行可引用对应版本的既有证据。
 
 ## 快速导航
 
-| 流程 | 主要内容 |
-| --- | --- |
-| [测试设计与用例评审流程](/outputs/testing/design) | 明确范围、设计用例并核对预期结果 |
-| [测试执行与缺陷管理流程](/outputs/testing/execution) | 执行测试，登记、修复和复测缺陷 |
-| [回归测试与质量门禁流程](/outputs/testing/regression) | 验证修复和关联功能，核对移交发布条件 |
+### 测试计划与用例设计流程
 
-## 标准与表单
+- [测试计划与用例设计流程图](/outputs/testing/design/flowchart)
+- [测试计划模板](/outputs/testing/design/plan-template)
+- [测试用例模板](/outputs/testing/design/case-template)
+- [用例评审检查表](/outputs/testing/design/review-checklist)
+- [测试用例覆盖率标准](/outputs/testing/design/coverage-standard)
 
-| 文档 | 主要内容 |
-| --- | --- |
-| [缺陷分级与关闭标准](/outputs/testing/defect-standard) | 缺陷分级、流转、关闭和重新打开 |
-| [质量门禁指标标准](/outputs/testing/gate-standard) | 检查本次需求及交付条件是否满足 |
-| [测试表单与检查表](/outputs/testing/templates) | 测试计划、用例、缺陷单、回归记录和测试报告 |
+### 测试执行与缺陷管理流程
+
+- [测试执行与缺陷管理流程图](/outputs/testing/execution/flowchart)
+- [缺陷单模板](/outputs/testing/execution/defect-template)
+- [缺陷分级与关闭标准](/outputs/testing/execution/defect-standard)
+- [缺陷修复与回归时限标准](/outputs/testing/execution/timing-standard)
+
+### 回归测试与质量门禁流程
+
+- [回归测试与质量门禁流程图](/outputs/testing/regression/flowchart)
+- [质量门禁指标标准](/outputs/testing/regression/gate-standard)
+- [上线前测试检查表](/outputs/testing/regression/release-checklist)
+- [回归测试报告模板](/outputs/testing/regression/report-template)
+
+### 性能与稳定性测试流程
+
+- [性能与稳定性测试流程图](/outputs/testing/performance/flowchart)
+- [性能测试方案模板](/outputs/testing/performance/plan-template)
+- [性能测试报告模板](/outputs/testing/performance/report-template)
+- [性能、兼容性与稳定性测试标准](/outputs/testing/performance/testing-standard)
+
+### 质量数据采集与统计流程
+
+- [质量数据采集与统计流程图](/outputs/testing/collection/flowchart)
+- [缺陷与工时数据统计表](/outputs/testing/collection/statistics-template)
+- [缺陷分级与统计口径](/outputs/testing/collection/defect-statistics-standard)
+- [BUG率与返工率统计标准](/outputs/testing/collection/rate-standard)
+
+### 效能分析与改进流程
+
+- [效能分析与改进流程图](/outputs/testing/improvement/flowchart)
+- [效能分析报告模板](/outputs/testing/improvement/report-template)
+- [效能指标基线与改进判定标准](/outputs/testing/improvement/baseline-standard)
+- [质量改进跟踪记录表](/outputs/testing/improvement/tracking-template)
