@@ -17,7 +17,7 @@
 | 测试（7） | [index](/outputs/testing/)、[design](/outputs/testing/design)、[execution](/outputs/testing/execution)、[regression](/outputs/testing/regression)、[defect-standard](/outputs/testing/defect-standard)、[gate-standard](/outputs/testing/gate-standard)、[templates](/outputs/testing/templates) |
 | 交付运维（8） | [index](/outputs/release/)、[publishing](/outputs/release/publishing)、[release-standard](/outputs/release/release-standard)、[handover](/outputs/release/handover)、[operations](/outputs/release/operations)、[incident-standard](/outputs/release/incident-standard)、[postmortem](/outputs/release/postmortem)、[templates](/outputs/release/templates) |
 | 质量度量（5） | [index](/outputs/quality/)、[collection](/outputs/quality/collection)、[improvement](/outputs/quality/improvement)、[metric-standard](/outputs/quality/metric-standard)、[templates](/outputs/quality/templates) |
-| 合规适配（5） | [index](/outputs/compliance/)、[rectification](/outputs/compliance/rectification)、[adaptation](/outputs/compliance/adaptation)、[acceptance-standard](/outputs/compliance/acceptance-standard)、[templates](/outputs/compliance/templates) |
+| 信息安全与技术合规（9） | [模块概览](/outputs/compliance/)，新增[安全开发规范](/outputs/compliance/secure-development)、[漏洞检测与整改流程](/outputs/compliance/vulnerability-remediation)、[账号与权限管理规范](/outputs/compliance/access-management)、[数据安全管理规范](/outputs/compliance/data-security)，复用[等保整改](/outputs/compliance/rectification)、[信创适配](/outputs/compliance/adaptation)、[判定标准](/outputs/compliance/acceptance-standard)和[配套表单](/outputs/compliance/templates) |
 | 能力预研（6） | [index](/outputs/capability/)、[assessment](/outputs/capability/assessment)、[capability-standard](/outputs/capability/capability-standard)、[research](/outputs/capability/research)、[admission-standard](/outputs/capability/admission-standard)、[templates](/outputs/capability/templates) |
 
 上表链接对应所在模块下的同名 `.md`，目录链接对应 `index.md`。新增流程图与引用它的流程文档同目录、同名，继续由现有 `ExcalidrawViewer` 展示；技术路线与任务排期复用原图，技术资产的两张流程图已同步改写，增加直接复用、目标项目验证与版本退出分支。
@@ -56,7 +56,7 @@
 
 ## 待确认和未完成内容
 
-[待确认清单](/outputs/confirmations)有 22 组事项，主要包括确认权限、需求优先级、技术职级、工时及单价、量化门槛、外包规则和 SLA 计时。确认前不能把这些初稿内容作为正式定级、奖惩或结算依据。
+[待确认清单](/outputs/confirmations)有 25 组事项，包含确认权限、需求优先级、技术职级、工时及单价、量化门槛、外包规则和 SLA 计时。信息安全新增的待确认事项为漏洞检测及整改规则、账号权限授权及审查安排、数据分类分级及保护要求。确认前不能把这些初稿内容作为正式定级、奖惩或结算依据。
 
 研发清单条目均已记录去向或明确取消的范围，技术资产模块删除的独立材料见逐项对照。未完成的是公司制度确认、真实项目数据与人员信息填入、项目实操试用及正式发布；产品部文档不在本次范围。等保正式测评、适配证书及项目验收也需实际项目另行完成，不能由模板代替。
 

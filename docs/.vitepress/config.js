@@ -494,6 +494,14 @@ export default defineConfig({
                   text: "分级评定流程图",
                   link: "/outputs/teamAndInnovation/grade/flowchart",
                 },
+                {
+                  text: "技术等级评定表",
+                  link: "/outputs/teamAndInnovation/grade/evaluation-template",
+                },
+                {
+                  text: "技术等级能力标准",
+                  link: "/outputs/teamAndInnovation/grade/capability-standard",
+                },
               ],
             },
             {
@@ -504,6 +512,10 @@ export default defineConfig({
                 {
                   text: "研发绩效管理流程图",
                   link: "/outputs/teamAndInnovation/performance/flowchart",
+                },
+                {
+                  text: "研发人员绩效考核标准",
+                  link: "/outputs/teamAndInnovation/performance/standard",
                 },
               ],
             },
@@ -628,10 +640,26 @@ export default defineConfig({
           ],
         },
         {
-          text: "等保与信创适配",
+          text: "信息安全与技术合规",
           link: "/outputs/compliance/",
           collapsed: true,
           items: [
+            {
+              text: "安全开发规范",
+              link: "/outputs/compliance/secure-development",
+            },
+            {
+              text: "漏洞检测与整改流程",
+              link: "/outputs/compliance/vulnerability-remediation",
+            },
+            {
+              text: "账号与权限管理规范",
+              link: "/outputs/compliance/access-management",
+            },
+            {
+              text: "数据安全管理规范",
+              link: "/outputs/compliance/data-security",
+            },
             {
               text: "等保测评与整改流程",
               link: "/outputs/compliance/rectification",
@@ -640,11 +668,6 @@ export default defineConfig({
               text: "信创适配验证流程",
               link: "/outputs/compliance/adaptation",
             },
-            {
-              text: "整改与适配判定标准",
-              link: "/outputs/compliance/acceptance-standard",
-            },
-            { text: "整改与适配表", link: "/outputs/compliance/templates" },
           ],
         },
         {

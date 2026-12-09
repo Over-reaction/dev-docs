@@ -258,6 +258,17 @@
 | 114 / FM-R07-03 | 外包评价表 | [外包评价表](/outputs/resources/outsourcing-templates#外包评价表) | 已提供初稿 / 合并引用 |
 | 115 / FM-R07-04 | 外包结算单 | [外包结算单](/outputs/resources/outsourcing-templates#外包结算单) | 已提供初稿 / 合并引用 |
 
+## 信息安全与技术合规补充清单
+
+| 清单内容 | V1.0 去向 |
+| --- | --- |
+| 安全开发管理流程及流程图、安全编码规范及检查表、第三方依赖安全管理、运行环境加固 | [安全开发规范](/outputs/compliance/secure-development)按现有研发和运维节点说明做法，编码检查并入自测和评审 |
+| 代码安全检测与漏洞整改流程及流程图、风险等级与整改时限、整改记录表 | [漏洞检测与整改流程](/outputs/compliance/vulnerability-remediation)内附流程图、风险与期限要求及[整改记录表](/outputs/compliance/vulnerability-remediation#安全漏洞整改记录表) |
+| 系统账号与权限管理流程及流程图、账号角色权限规范、权限申请单及定期审查表 | [账号与权限管理规范](/outputs/compliance/access-management)以步骤表说明处理方式，附[申请单](/outputs/compliance/access-management#系统账号权限申请单)和[审查表](/outputs/compliance/access-management#系统权限定期审查表) |
+| 数据安全管理流程及流程图、分类分级、脱敏加密及数据安全检查表 | [数据安全管理规范](/outputs/compliance/data-security)合并数据处理要求与[检查要点](/outputs/compliance/data-security#数据安全检查要点) |
+| 等保测评与整改流程及流程图、整改方案、自查表、整改优先级与闭环标准 | 复用[等保测评与整改流程](/outputs/compliance/rectification)、[整改表单](/outputs/compliance/templates)和[闭环判定](/outputs/compliance/acceptance-standard#整改优先级与闭环判定) |
+| 信创适配验证流程及流程图、适配验证清单、通过标准、适配测试报告 | 复用[信创适配验证流程](/outputs/compliance/adaptation)和[通过判定](/outputs/compliance/acceptance-standard#适配通过判定)，填写[适配验证清单](/outputs/compliance/templates#信创软硬件适配验证清单)即可形成内部测试报告 |
+
 ## 重点合并说明
 
 - 架构评审和项目功能方案评审分别说明适用范围，涉及同次变更可合并评审及整改记录。

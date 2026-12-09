@@ -16,7 +16,7 @@
 | 6 | [测试与质量保障](/outputs/testing/) | [用例设计](/outputs/testing/design)、[测试与缺陷处理](/outputs/testing/execution)、[回归与门禁](/outputs/testing/regression) | [测试表单](/outputs/testing/templates) |
 | 7 | [交付上线与运维响应](/outputs/release/) | [发布上线](/outputs/release/publishing)、[运维交接](/outputs/release/handover)、[事件响应](/outputs/release/operations)、[故障复盘](/outputs/release/postmortem) | [发布、交接与故障表单](/outputs/release/templates) |
 | 8 | [质量与效能度量](/outputs/quality/) | [数据采集](/outputs/quality/collection)、[分析改进](/outputs/quality/improvement) | [统计与改进模板](/outputs/quality/templates) |
-| 9 | [等保与信创适配](/outputs/compliance/) | [等保整改](/outputs/compliance/rectification)、[信创验证](/outputs/compliance/adaptation) | [整改与适配表](/outputs/compliance/templates) |
+| 9 | [信息安全与技术合规](/outputs/compliance/) | [安全开发](/outputs/compliance/secure-development)、[漏洞整改](/outputs/compliance/vulnerability-remediation)、[账号权限](/outputs/compliance/access-management)、[数据安全](/outputs/compliance/data-security)，项目有要求时查看[等保整改](/outputs/compliance/rectification)和[信创验证](/outputs/compliance/adaptation) | 日常检查与表单见对应规范或流程，[等保与信创配套表](/outputs/compliance/templates)按项目使用 |
 | 10 | [能力建设与新技术](/outputs/capability/) | [能力评定](/outputs/capability/assessment)、[技术预研](/outputs/capability/research) | [能力与预研模板](/outputs/capability/templates) |
 
 ## 使用约定
