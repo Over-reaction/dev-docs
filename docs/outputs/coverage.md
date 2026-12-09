@@ -12,7 +12,7 @@
 
 | 原表行号 | 原清单文件 | 对应文档或章节 | 处理 |
 | --- | --- | --- | --- |
-| 72 | 【流程图】技术路线规划流程图 | [技术路线规划流程](/outputs/technicalPlanning/roadmap) | 已提供初稿 / 合并引用 |
+| 72 | 【流程图】技术路线规划流程图 | [技术路线规划流程](/outputs/technicalPlanning/flowchart) | 复用现有 |
 | 73 | 【模板】技术路线规划书模板 | [技术路线规划书](/outputs/technicalPlanning/templates#技术路线规划书) | 已提供初稿 / 合并引用 |
 | 74 | 【标准】技术选型准入与退出标准 | [技术选型准入与退出标准](/outputs/technicalPlanning/selection-standard) | 已提供初稿 / 合并引用 |
 | 75 | 【流程图】架构设计与评审流程图 | [架构设计与评审流程](/outputs/technicalPlanning/architecture-review) | 已提供初稿 / 合并引用 |

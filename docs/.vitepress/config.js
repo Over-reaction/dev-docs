@@ -183,15 +183,26 @@ export default defineConfig({
           link: "/outputs/technicalPlanning/",
           collapsed: true,
           items: [
-            { text: "技术路线规划流程", link: "/outputs/technicalPlanning/roadmap" },
             {
-              text: "技术路线规划流程图（已有）",
+              text: "技术路线规划流程图",
               link: technicalPlanningPath,
             },
-            { text: "技术选型准入与退出", link: "/outputs/technicalPlanning/selection-standard" },
-            { text: "架构设计与评审流程", link: "/outputs/technicalPlanning/architecture-review" },
-            { text: "架构基线与技术债", link: "/outputs/technicalPlanning/architecture-standard" },
-            { text: "规划与架构模板", link: "/outputs/technicalPlanning/templates" },
+            {
+              text: "技术选型准入与退出",
+              link: "/outputs/technicalPlanning/selection-standard",
+            },
+            {
+              text: "架构设计与评审流程",
+              link: "/outputs/technicalPlanning/architecture-review",
+            },
+            {
+              text: "架构基线与技术债",
+              link: "/outputs/technicalPlanning/architecture-standard",
+            },
+            {
+              text: "规划与架构模板",
+              link: "/outputs/technicalPlanning/templates",
+            },
           ],
         },
         {
@@ -199,9 +210,15 @@ export default defineConfig({
           link: "/outputs/standards/",
           collapsed: true,
           items: [
-            { text: "规范制定与发布流程", link: "/outputs/standards/publishing" },
+            {
+              text: "规范制定与发布流程",
+              link: "/outputs/standards/publishing",
+            },
             { text: "规范执行检查流程", link: "/outputs/standards/execution" },
-            { text: "技术文档规范", link: "/outputs/standards/document-standard" },
+            {
+              text: "技术文档规范",
+              link: "/outputs/standards/document-standard",
+            },
             { text: "规范模板与检查表", link: "/outputs/standards/templates" },
           ],
         },
@@ -240,8 +257,14 @@ export default defineConfig({
                   text: "组件入库申请模板",
                   link: "/outputs/component/repository/entryTemplate",
                 },
-                { text: "组件版本与兼容性", link: "/outputs/component/version-standard" },
-                { text: "组件质量准入检查表", link: "/outputs/component/quality-checklist" },
+                {
+                  text: "组件版本与兼容性",
+                  link: "/outputs/component/version-standard",
+                },
+                {
+                  text: "组件质量准入检查表",
+                  link: "/outputs/component/quality-checklist",
+                },
               ],
             },
           ],
@@ -253,7 +276,10 @@ export default defineConfig({
           items: [
             { text: "方案编制与颗粒度", link: "/outputs/solution/preparation" },
             { text: "方案评审流程", link: "/outputs/solution/review" },
-            { text: "通过与整改闭环标准", link: "/outputs/solution/acceptance-standard" },
+            {
+              text: "通过与整改闭环标准",
+              link: "/outputs/solution/acceptance-standard",
+            },
             { text: "方案模板与检查表", link: "/outputs/solution/templates" },
           ],
         },
@@ -262,16 +288,31 @@ export default defineConfig({
           link: "/outputs/development/",
           collapsed: true,
           items: [
-            { text: "任务分解与排期流程", link: "/outputs/development/planning" },
+            {
+              text: "任务分解与排期流程",
+              link: "/outputs/development/planning",
+            },
             {
               text: "任务分解与排期流程图（已有）",
               link: "/outputs/development/flowchart",
             },
-            { text: "任务颗粒度与工时估算", link: "/outputs/development/estimation-standard" },
-            { text: "编码、自测与单元测试", link: "/outputs/development/coding" },
+            {
+              text: "任务颗粒度与工时估算",
+              link: "/outputs/development/estimation-standard",
+            },
+            {
+              text: "编码、自测与单元测试",
+              link: "/outputs/development/coding",
+            },
             { text: "代码评审与合入流程", link: "/outputs/development/review" },
-            { text: "自测与合入判定标准", link: "/outputs/development/acceptance-standard" },
-            { text: "任务、自测与评审表", link: "/outputs/development/templates" },
+            {
+              text: "自测与合入判定标准",
+              link: "/outputs/development/acceptance-standard",
+            },
+            {
+              text: "任务、自测与评审表",
+              link: "/outputs/development/templates",
+            },
           ],
         },
         {
@@ -282,7 +323,10 @@ export default defineConfig({
             { text: "测试设计与用例评审", link: "/outputs/testing/design" },
             { text: "测试执行与缺陷管理", link: "/outputs/testing/execution" },
             { text: "回归测试与质量门禁", link: "/outputs/testing/regression" },
-            { text: "缺陷分级与关闭标准", link: "/outputs/testing/defect-standard" },
+            {
+              text: "缺陷分级与关闭标准",
+              link: "/outputs/testing/defect-standard",
+            },
             { text: "质量门禁标准", link: "/outputs/testing/gate-standard" },
             { text: "测试表单与检查表", link: "/outputs/testing/templates" },
           ],
@@ -293,12 +337,21 @@ export default defineConfig({
           collapsed: true,
           items: [
             { text: "版本发布与上线流程", link: "/outputs/release/publishing" },
-            { text: "发布准入与回滚标准", link: "/outputs/release/release-standard" },
+            {
+              text: "发布准入与回滚标准",
+              link: "/outputs/release/release-standard",
+            },
             { text: "运维交接流程", link: "/outputs/release/handover" },
             { text: "运维事件响应流程", link: "/outputs/release/operations" },
-            { text: "事件等级与响应时限", link: "/outputs/release/incident-standard" },
+            {
+              text: "事件等级与响应时限",
+              link: "/outputs/release/incident-standard",
+            },
             { text: "故障复盘与整改流程", link: "/outputs/release/postmortem" },
-            { text: "发布、交接与故障表单", link: "/outputs/release/templates" },
+            {
+              text: "发布、交接与故障表单",
+              link: "/outputs/release/templates",
+            },
           ],
         },
         {
@@ -308,7 +361,10 @@ export default defineConfig({
           items: [
             { text: "质量数据采集与统计", link: "/outputs/quality/collection" },
             { text: "效能分析与改进", link: "/outputs/quality/improvement" },
-            { text: "缺陷、工期、投入与返工口径", link: "/outputs/quality/metric-standard" },
+            {
+              text: "缺陷、工期、投入与返工口径",
+              link: "/outputs/quality/metric-standard",
+            },
             { text: "统计与改进模板", link: "/outputs/quality/templates" },
           ],
         },
@@ -317,9 +373,18 @@ export default defineConfig({
           link: "/outputs/compliance/",
           collapsed: true,
           items: [
-            { text: "等保测评与整改流程", link: "/outputs/compliance/rectification" },
-            { text: "信创适配验证流程", link: "/outputs/compliance/adaptation" },
-            { text: "整改与适配判定标准", link: "/outputs/compliance/acceptance-standard" },
+            {
+              text: "等保测评与整改流程",
+              link: "/outputs/compliance/rectification",
+            },
+            {
+              text: "信创适配验证流程",
+              link: "/outputs/compliance/adaptation",
+            },
+            {
+              text: "整改与适配判定标准",
+              link: "/outputs/compliance/acceptance-standard",
+            },
             { text: "整改与适配表", link: "/outputs/compliance/templates" },
           ],
         },
@@ -328,10 +393,22 @@ export default defineConfig({
           link: "/outputs/capability/",
           collapsed: true,
           items: [
-            { text: "技术人员分级评定流程", link: "/outputs/capability/assessment" },
-            { text: "技术等级能力标准", link: "/outputs/capability/capability-standard" },
-            { text: "新技术预研与引入流程", link: "/outputs/capability/research" },
-            { text: "技术引入准入门槛", link: "/outputs/capability/admission-standard" },
+            {
+              text: "技术人员分级评定流程",
+              link: "/outputs/capability/assessment",
+            },
+            {
+              text: "技术等级能力标准",
+              link: "/outputs/capability/capability-standard",
+            },
+            {
+              text: "新技术预研与引入流程",
+              link: "/outputs/capability/research",
+            },
+            {
+              text: "技术引入准入门槛",
+              link: "/outputs/capability/admission-standard",
+            },
             { text: "能力与预研模板", link: "/outputs/capability/templates" },
           ],
         },
@@ -340,9 +417,18 @@ export default defineConfig({
           link: "/outputs/resources/",
           collapsed: true,
           items: [
-            { text: "人月测算与资源调配", link: "/outputs/resources/allocation" },
-            { text: "人月单价与工时定额", link: "/outputs/resources/estimation-standard" },
-            { text: "外包协同与交付检查", link: "/outputs/resources/outsourcing" },
+            {
+              text: "人月测算与资源调配",
+              link: "/outputs/resources/allocation",
+            },
+            {
+              text: "人月单价与工时定额",
+              link: "/outputs/resources/estimation-standard",
+            },
+            {
+              text: "外包协同与交付检查",
+              link: "/outputs/resources/outsourcing",
+            },
             { text: "项目结算评价流程", link: "/outputs/resources/settlement" },
             { text: "资源测算与结算表", link: "/outputs/resources/templates" },
           ],

@@ -14,7 +14,7 @@
 
 | 流程 | 主要内容 |
 | --- | --- |
-| [技术路线规划流程](/outputs/technicalPlanning/roadmap) | 明确技术方向、验证方案、安排实施并检查效果 |
+| [技术路线规划流程](/outputs/technicalPlanning/flowchart) | 明确技术方向、验证方案、安排实施并检查效果 |
 | [架构设计与评审流程](/outputs/technicalPlanning/architecture-review) | 核对模块、数据与部署关系，形成架构基线 |
 
 ## 标准与表单

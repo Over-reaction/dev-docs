@@ -1,6 +1,6 @@
 # 研发体系 V1.0 交付说明
 
-本次按研发部范围完成 11 个模块的初稿，累计新增 65 份 Markdown，并补充根目录、技术规划、组件三个既有概览页，配套新增 23 份 Excalidraw 流程图。清单两表的 134 个来源条目均有对应去向，重复项合并到同一文档或章节。
+本次按研发部范围完成 11 个模块的初稿，累计新增 64 份 Markdown，并补充根目录、技术规划、组件三个既有概览页，配套新增 23 份 Excalidraw 流程图。清单两表的 134 个来源条目均有对应去向，重复项合并到同一文档或章节。
 
 根目录和 11 个一级模块均有自己的 `index.md`，包含版本号、修订人、修订时间、职责说明和快速导航。修订人尚未明确，统一保留“待确认”。
 
@@ -9,7 +9,7 @@
 | 模块 | 新增与补充的 Markdown 文件 |
 | --- | --- |
 | 导航与核对（5） | [总览 index](/outputs/)、[使用与模块导航](/outputs/rd-management)、[逐项对照](/outputs/coverage)、[待确认事项](/outputs/confirmations)、本交付说明 |
-| 技术规划与架构（6） | [index](/outputs/technicalPlanning/)、[roadmap](/outputs/technicalPlanning/roadmap)、[selection-standard](/outputs/technicalPlanning/selection-standard)、[architecture-review](/outputs/technicalPlanning/architecture-review)、[architecture-standard](/outputs/technicalPlanning/architecture-standard)、[templates](/outputs/technicalPlanning/templates) |
+| 技术规划与架构（5） | [index](/outputs/technicalPlanning/)、[selection-standard](/outputs/technicalPlanning/selection-standard)、[architecture-review](/outputs/technicalPlanning/architecture-review)、[architecture-standard](/outputs/technicalPlanning/architecture-standard)、[templates](/outputs/technicalPlanning/templates) |
 | 技术规范（5） | [index](/outputs/standards/)、[publishing](/outputs/standards/publishing)、[execution](/outputs/standards/execution)、[document-standard](/outputs/standards/document-standard)、[templates](/outputs/standards/templates) |
 | 组件（3） | [index](/outputs/component/)、[version-standard](/outputs/component/version-standard)、[quality-checklist](/outputs/component/quality-checklist) |
 | 项目方案（5） | [index](/outputs/solution/)、[preparation](/outputs/solution/preparation)、[review](/outputs/solution/review)、[acceptance-standard](/outputs/solution/acceptance-standard)、[templates](/outputs/solution/templates) |
@@ -45,7 +45,7 @@
 
 顶部“文档输出”进入根目录 `index.md`；侧边栏每个一级标题均可点击，进入自己的 `index.md`，右侧箭头单独展开或收起子菜单。顺序为：体系说明、技术规划、技术规范、组件、项目方案、开发、测试、交付运维、质量度量、合规适配、能力预研、资源结算。
 
-按补充要求完善了根目录、技术规划和组件三个既有概览页，并将技术规划页原有的组件链接改为本模块导航。其他原有正文、流程图、目录及地址保持不变，未改依赖和组件。菜单保留原流程入口，组件入库下的未完成占位文件仍保留。
+按补充要求完善了根目录、技术规划和组件三个既有概览页，并将技术规划页原有的组件链接改为本模块导航。技术路线规划直接复用原有流程图页面，已删除单独的补充说明页。其他原有正文、流程图、目录及地址保持不变，未改依赖和组件。菜单保留原流程入口，组件入库下的未完成占位文件仍保留。
 
 ## 待确认和未完成内容
 
@@ -60,6 +60,6 @@
 - 链接检查：体系文档的站内链接目标及章节锚点通过校验；23 份新增流程图均被对应文档引用。
 - 构建检查：`pnpm docs:build` 通过。存在第三方组件的 `use client` 和大包提示，未关闭链接检查或修改依赖。
 - 页面预览：已查看总览、架构流程图及其全屏展示、测试表单和章节跳转；已修正表单下划线被 Markdown 解析导致填写位置不清的问题。根目录及 11 个一级模块的标题点击跳转已逐一验证，均进入各自概览并显示版本、修订信息、职责及快速导航。
-- 保留检查：本次原有文件变更限于导航配置和用户要求补充的三个概览，原有工作流程、技术标准及工作区开发流程文件保留。
+- 保留检查：按用户要求补充概览、调整导航并删除多余的技术路线说明页，原有工作流程、技术标准及工作区开发流程文件保留。
 
 验证覆盖文档及站点呈现；公司制度确认、项目实际数据验证和流程试用仍按上方未完成事项处理。

@@ -8,7 +8,7 @@
 
 | 顺序 | 模块 | 先看什么 | 常用材料 |
 | --- | --- | --- | --- |
-| 1 | [技术规划与架构演进](/outputs/technicalPlanning/) | [技术路线规划](/outputs/technicalPlanning/roadmap)、[架构设计与评审](/outputs/technicalPlanning/architecture-review) | [规划与架构模板](/outputs/technicalPlanning/templates) |
+| 1 | [技术规划与架构演进](/outputs/technicalPlanning/) | [技术路线规划](/outputs/technicalPlanning/flowchart)、[架构设计与评审](/outputs/technicalPlanning/architecture-review) | [规划与架构模板](/outputs/technicalPlanning/templates) |
 | 2 | [技术标准与规范](/outputs/standards/) | [规范制定与发布](/outputs/standards/publishing)、[执行检查](/outputs/standards/execution) | [规范模板与检查表](/outputs/standards/templates) |
 | 3 | [复用与组件沉淀](/outputs/component/) | [组件识别](/outputs/component/identification/flowchart)、[组件入库与复用](/outputs/component/repository/flowchart) | [组件说明](/outputs/component/identification/template)、[入库申请](/outputs/component/repository/entryTemplate) |
 | 4 | [项目技术方案](/outputs/solution/) | [方案编制](/outputs/solution/preparation)、[方案评审](/outputs/solution/review) | [方案与评审模板](/outputs/solution/templates) |
