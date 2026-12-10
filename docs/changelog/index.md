@@ -1,3 +1,10 @@
+---
+documentInfo:
+  version: V1.0.0
+  revisedAt: "2026-11-09"
+  filename: 版本号管理规范.md
+---
+
 # 版本号管理规范
 
 ## 文档版本

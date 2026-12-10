@@ -1,3 +1,10 @@
+---
+documentInfo:
+  version: V1.0.1
+  revisedAt: "2026-11-09"
+  filename: 后端技术方案标准.md
+---
+
 # 后端技术方案标准
 
 ## 文档版本
