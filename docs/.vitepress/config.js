@@ -173,9 +173,10 @@ export default defineConfig({
           collapsed: false,
           items: [
             { text: "使用与模块导航", link: "/outputs/rd-management" },
-            { text: "清单逐项对照", link: "/outputs/coverage" },
-            { text: "待确认事项", link: "/outputs/confirmations" },
-            { text: "交付说明", link: "/outputs/delivery" },
+            // 暂时隐藏编制与核对入口，保留页面及正文引用。
+            // { text: "清单逐项对照", link: "/outputs/coverage" },
+            // { text: "待确认事项", link: "/outputs/confirmations" },
+            // { text: "交付说明", link: "/outputs/delivery" },
           ],
         },
         {
