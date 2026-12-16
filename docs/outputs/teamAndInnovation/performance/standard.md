@@ -16,4 +16,6 @@ import DocumentLink from "../../../.vitepress/components/DocumentLink.vue";
 
 按[研发绩效管理流程](/outputs/teamAndInnovation/performance/flowchart)执行，每周统计一次，每月汇总一次。
 
+前端月度汇总同时核对任务标准工时、基准工时、验收交付量及工作量系数，收集提测检查、代码审查与内部测试证据。前端评价由直属研发组长评分、研发负责人复核，其他岗位只提供事实材料，不组织同事互评。
+
 发现数据或计分差异时，回到原始记录核实，修正后重新统计或计分。
