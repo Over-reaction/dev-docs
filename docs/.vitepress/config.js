@@ -16,6 +16,7 @@ const frontendStandards = [
 const frontendOtherStandards = [
   { text: "技术方案标准", link: "/frontend/other/technical-design" },
   { text: "自测标准", link: "/frontend/other/self-test" },
+  { text: "工时拆分标准", link: "/frontend/other/effort-breakdown" },
   { text: "Vue 3 项目结构标准", link: "/frontend/other/project-structure" },
 ];
 
@@ -35,6 +36,7 @@ const backendOtherStandards = [
   { text: "接口文档标准", link: "/backend/other/api-standard" },
   { text: "技术方案标准", link: "/backend/other/technical-design" },
   { text: "接口权限标准", link: "/backend/other/api-permission-design" },
+  { text: "工时拆分标准", link: "/backend/other/effort-breakdown" },
   {
     text: "通用项目结构标准",
     link: "/backend/other/project-structure",
@@ -69,16 +71,23 @@ const performanceSidebar = [
     text: "绩效考核",
     items: [
       { text: "项目对接周期估算", link: newcomerFormulaPath },
-      { text: "后端绩效考核", link: "/performance/performance-backend" },
-      { text: "前端绩效考核", link: "/performance/performance-frontend" },
-      { text: "研发运维绩效考核", link: "/performance/performance-devops" },
+      { text: "研发绩效考核", link: "/performance/R&D" },
+      // 暂时隐藏原有三项绩效考核入口，保留页面及正文引用。
+      // { text: "后端绩效考核", link: "/performance/performance-backend" },
+      // { text: "前端绩效考核", link: "/performance/performance-frontend" },
+      // { text: "研发运维绩效考核", link: "/performance/performance-devops" },
     ],
   },
   {
     text: "评分依据",
     items: [
-      { text: "测试缺陷等级量化标准", link: "/performance/test-defect" },
-      { text: "问题清单类型合并", link: "/performance/question-list" },
+      { text: "生产环境缺陷", link: "/performance/production-defect" },
+      { text: "返工率系数", link: "/performance/rework-rate" },
+      { text: "工时系数", link: "/performance/work-hours-coefficient" },
+      { text: "管理人员评价", link: "/performance/management-evaluation" },
+      // 暂时隐藏以下评分依据入口，保留页面及正文引用。
+      // { text: "测试缺陷等级量化标准", link: "/performance/test-defect" },
+      // { text: "问题清单类型合并", link: "/performance/question-list" },
     ],
   },
 ];
