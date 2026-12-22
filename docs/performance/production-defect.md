@@ -1,5 +1,6 @@
 ---
 aside: false
+pageClass: production-defect-doc
 ---
 
 # 生产环境缺陷

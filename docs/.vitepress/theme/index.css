@@ -6,3 +6,42 @@
   padding: 0;
   border-radius: 0;
 }
+
+/* 生产环境缺陷页为多列表格释放正文宽度。 */
+@media (min-width: 60rem) {
+  .production-defect-doc .VPDoc:not(.has-aside) > .container > .content {
+    padding-inline: 0;
+  }
+}
+
+.production-defect-doc .vp-doc table {
+  width: 100%;
+}
+
+.production-defect-doc .vp-doc :is(th, td) {
+  vertical-align: top;
+}
+
+/* 等级、扣分与处理时限保持单行，避免短字段被挤成逐字换行。 */
+.production-defect-doc .vp-doc :is(th, td):is(:nth-child(1), :nth-child(5)) {
+  min-width: 7rem;
+  white-space: nowrap;
+}
+
+.production-defect-doc .vp-doc :is(th, td):nth-child(4) {
+  min-width: 8rem;
+  white-space: nowrap;
+}
+
+.production-defect-doc .vp-doc :is(th, td):is(:nth-child(2), :nth-child(3), :nth-child(6)) {
+  min-width: 12rem;
+}
+
+.production-defect-doc .vp-doc :is(th, td):nth-child(7) {
+  min-width: 22rem;
+}
+
+.rework-rate-doc .vp-doc :is(th, td):nth-child(2) {
+  min-width: 8rem;
+  white-space: nowrap;
+}

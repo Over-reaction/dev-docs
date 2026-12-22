@@ -30,7 +30,7 @@ export const rdPerformanceGroups = [
         name: "工时饱和度",
         weight: 100,
         scoring:
-          '根据<a href="/performance/work-hours-coefficient.html">工时系数</a>进行得分',
+          '日工时标准为 9.6 小时，周工时标准为 48 小时。\n根据<a href="/performance/work-hours-coefficient.html">工时系数</a>进行得分',
         period: "日",
       },
     ],
@@ -45,7 +45,7 @@ export const rdPerformanceGroups = [
         name: "返工率",
         weight: 40,
         scoring:
-          "本人责任导致的提测后返工实际工时÷对应任务的实际开发总工时（包含这部分返工）",
+          "产品测试出的问题导致的返工：\n本人责任导致的提测后返工实际工时÷对应任务的实际开发总工时（包含这部分返工）。",
         period: "周",
       },
       {
@@ -53,7 +53,7 @@ export const rdPerformanceGroups = [
         name: "bug处理",
         weight: 60,
         scoring:
-          '根据<a href="/performance/production-defect.html">生产环境缺陷</a>进行扣分',
+          '生产环境Bug：\n根据<a href="/performance/production-defect.html">生产环境缺陷</a>进行扣分',
         period: "日",
       },
     ],
