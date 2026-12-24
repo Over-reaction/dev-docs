@@ -45,7 +45,7 @@ export const rdPerformanceGroups = [
         name: "返工率",
         weight: 40,
         scoring:
-          "产品测试出的问题导致的返工：\n本人责任导致的提测后返工实际工时÷对应任务的实际开发总工时（包含这部分返工）。",
+          '产品测试出的问题导致的返工：\n本人责任导致的提测后返工实际工时÷对应任务的实际开发总工时（包含这部分返工）。\n根据<a href="/performance/rework-rate.html">返工率系数</a>进行得分。',
         period: "周",
       },
       {

@@ -72,6 +72,8 @@ const performanceSidebar = [
     items: [
       { text: "项目对接周期估算", link: newcomerFormulaPath },
       { text: "研发绩效考核", link: "/performance/R&D" },
+      { text: "研发绩效等级", link: "/performance/performance-levels" },
+      { text: "研发绩效预警", link: "/performance/performance-warning" },
       // 暂时隐藏原有三项绩效考核入口，保留页面及正文引用。
       // { text: "后端绩效考核", link: "/performance/performance-backend" },
       // { text: "前端绩效考核", link: "/performance/performance-frontend" },
@@ -1423,6 +1425,10 @@ export default defineConfig({
         {
           text: "岗位职责",
           items: [
+            {
+              text: "研发分组与项目分工",
+              link: "/responsibilities/team-projects",
+            },
             {
               text: "后端研发岗位生命线",
               link: "/responsibilities/lfeline-backend",
